@@ -1,0 +1,57 @@
+{
+  "id": "astro-starlight",
+  "version": "1.0.0",
+  "aliases": [
+    "starlight",
+    "starlight-docs"
+  ],
+  "name": "Astro Starlight",
+  "title": "Astro Starlight Documentation Site",
+  "description": "Astro 5 Starlight documentation starter with sidebar navigation, expressive code blocks, MDX guides, and Pagefind production search.",
+  "kind": "starter",
+  "framework": "astro-starlight",
+  "language": "TypeScript",
+  "languageVariant": "Astro 5 + Starlight + MDX",
+  "variants": [
+    "Starlight Docs"
+  ],
+  "variantGroup": "astro",
+  "category": "plain",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Popular",
+    "Fullstack"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/content/docs/index.mdx",
+  "icon": "starlight",
+  "iconKey": "starlight",
+  "badge": "Verified · WebContainer",
+  "tags": [
+    "astro",
+    "starlight",
+    "docs",
+    "mdx",
+    "pagefind"
+  ],
+  "runtimeNotes": "Runs Astro 5 + Starlight dev server on port 4321 with noop image service. Built-in Pagefind search index builds on `npm run build` (not active in dev server).",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4321,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

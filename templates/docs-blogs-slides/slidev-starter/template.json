@@ -1,0 +1,57 @@
+{
+  "id": "slidev-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "slidev",
+    "slides"
+  ],
+  "name": "Slidev",
+  "title": "Slidev Presentation Deck (Markdown + Vue)",
+  "description": "Developer presentation starter powered by Slidev with transitions, syntax-highlighted code blocks, Vue interactive slides, and presenter navigation.",
+  "kind": "starter",
+  "framework": "slidev",
+  "language": "Markdown",
+  "languageVariant": "Markdown + Vue 3 (Slidev)",
+  "variants": [
+    "Markdown + Vue"
+  ],
+  "variantGroup": "slidev",
+  "category": "vue",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Popular",
+    "Creative"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "slides.md",
+  "icon": "slidev",
+  "iconKey": "slidev",
+  "badge": "Verified · WebContainer",
+  "tags": [
+    "slidev",
+    "slides",
+    "presentation",
+    "markdown",
+    "vue"
+  ],
+  "runtimeNotes": "Runs Slidev dev server on port 3030 inside WebContainer. PDF/PNG export via Playwright requires a headless Chromium binary outside the browser sandbox.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3030,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

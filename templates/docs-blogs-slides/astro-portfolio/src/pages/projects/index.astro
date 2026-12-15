@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PORTFOLIO_PROJECTS } from '../../data/projects';
+---
+
+<BaseLayout title="Projects — Studio Portfolio">
+  <h1>All Projects</h1>
+  <div class="project-grid">
+    {PORTFOLIO_PROJECTS.map((project) => (
+      <article class="project-card">
+        <p class="year">{project.year}</p>
+        <h2>
+          <a href={`/projects/${project.slug}`}>{project.title}</a>
+        </h2>
+        <p>{project.summary}</p>
+        <p class="stack">{project.stack.join(' / ')}</p>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

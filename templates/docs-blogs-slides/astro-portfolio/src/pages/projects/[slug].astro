@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PORTFOLIO_PROJECTS } from '../../data/projects';
+
+export function getStaticPaths() {
+  return PORTFOLIO_PROJECTS.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+---
+
+<BaseLayout title={`${project.title} — Case Study`} description={project.summary}>
+  <article class="case-study">
+    <p class="year">{project.year}</p>
+    <h1>{project.title}</h1>
+    <p class="lead">{project.summary}</p>
+    <h2>Architecture &amp; Stack</h2>
+    <ul>
+      {project.stack.map((tech) => (
+        <li>{tech}</li>
+      ))}
+    </ul>
+    <h2>Outcome</h2>
+    <p>{project.outcome}</p>
+    <p><a href="/projects">Back to projects</a></p>
+  </article>
+</BaseLayout>

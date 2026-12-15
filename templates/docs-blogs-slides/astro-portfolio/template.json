@@ -1,0 +1,59 @@
+{
+  "id": "astro-portfolio",
+  "version": "1.0.0",
+  "aliases": [
+    "astro-portfolio-starter"
+  ],
+  "name": "Astro Portfolio",
+  "title": "Astro 5 Developer Portfolio",
+  "description": "Responsive Astro 5 portfolio workspace featuring home showcase, project case studies, about page, and TypeScript data models.",
+  "kind": "starter",
+  "framework": "astro",
+  "language": "TypeScript",
+  "languageVariant": "Astro 5 + TypeScript",
+  "variants": [
+    "Portfolio",
+    "Blog",
+    "Starlight Docs",
+    "Basics",
+    "Minimal"
+  ],
+  "variantGroup": "astro",
+  "category": "plain",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Frontend",
+    "Creative"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/pages/index.astro",
+  "icon": "astro",
+  "iconKey": "astro",
+  "badge": "Experimental · WebContainer",
+  "tags": [
+    "astro",
+    "portfolio",
+    "showcase",
+    "typescript"
+  ],
+  "runtimeNotes": "Runs Astro 5 portfolio dev server on port 4321 with noop image service and responsive CSS layout.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4321,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

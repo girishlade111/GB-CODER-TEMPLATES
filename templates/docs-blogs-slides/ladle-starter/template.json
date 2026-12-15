@@ -1,0 +1,56 @@
+{
+  "id": "ladle-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "ladle",
+    "ladle-stories"
+  ],
+  "name": "Ladle",
+  "title": "Ladle React Component Workbench",
+  "description": "Fast React component story explorer powered by Ladle and Vite with interactive controls and reusable TypeScript components.",
+  "kind": "starter",
+  "framework": "ladle",
+  "language": "TypeScript",
+  "languageVariant": "React 19 + TypeScript + Ladle",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "ladle",
+  "category": "react",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/components/Button.stories.tsx",
+  "icon": "ladle",
+  "iconKey": "ladle",
+  "badge": "Experimental · WebContainer",
+  "tags": [
+    "ladle",
+    "stories",
+    "react",
+    "components",
+    "design-system"
+  ],
+  "runtimeNotes": "Runs Ladle Vite workbench on port 61000 inside WebContainer for authoring isolated React component stories.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 61000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

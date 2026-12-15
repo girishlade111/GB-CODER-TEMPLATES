@@ -1,0 +1,21 @@
+---
+title: Authoring Interactive Guides in MDX
+description: Combining structured prose, callout cards, and clean typography in MDX posts.
+pubDate: 2026-12-08
+author: Editorial Team
+tags: [mdx, writing]
+---
+
+export const checklist = [
+  'Typed frontmatter validation in src/content.config.ts',
+  'Automated RSS syndication at /rss.xml',
+  'Accessible semantic article layouts',
+];
+
+MDX allows posts to reuse structured data directly alongside Markdown prose:
+
+<ul>
+  {checklist.map((item) => (
+    <li>{item}</li>
+  ))}
+</ul>

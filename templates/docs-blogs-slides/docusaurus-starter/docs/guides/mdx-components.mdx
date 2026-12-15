@@ -1,0 +1,23 @@
+---
+sidebar_position: 2
+---
+
+import { useState } from 'react';
+
+# MDX Components
+
+MDX lets documentation pages embed live React state alongside prose and code blocks.
+
+export function CalloutCounter() {
+  const [count, setCount] = useState(0);
+  return (
+    <div style={{ padding: '1rem', border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px' }}>
+      <p style={{ marginBottom: '0.5rem' }}>Interactive MDX counter state: <strong>{count}</strong></p>
+      <button type="button" className="button button--primary button--sm" onClick={() => setCount((c) => c + 1)}>
+        Increment
+      </button>
+    </div>
+  );
+}
+
+<CalloutCounter />

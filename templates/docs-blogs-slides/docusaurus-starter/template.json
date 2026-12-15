@@ -1,0 +1,57 @@
+{
+  "id": "docusaurus-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "docusaurus",
+    "docusaurus-docs"
+  ],
+  "name": "Docusaurus",
+  "title": "Docusaurus 3 Documentation & Blog",
+  "description": "Docusaurus 3 starter with sidebar docs, MDX pages, TypeScript config, syntax-highlighted code blocks, and blog.",
+  "kind": "starter",
+  "framework": "docusaurus",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + React + MDX",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "docusaurus",
+  "category": "react",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Popular",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "docs/intro.md",
+  "icon": "docusaurus",
+  "iconKey": "docusaurus",
+  "badge": "Verified · WebContainer",
+  "tags": [
+    "docusaurus",
+    "docs",
+    "mdx",
+    "react",
+    "blog"
+  ],
+  "runtimeNotes": "Runs Docusaurus 3 Webpack dev server on port 3000 inside WebContainer. Site search plugins (e.g. Algolia DocSearch) require external credentials and are not bundled.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

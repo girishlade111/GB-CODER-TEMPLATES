@@ -1,0 +1,57 @@
+{
+  "id": "eleventy-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "eleventy",
+    "11ty"
+  ],
+  "name": "Eleventy (11ty)",
+  "title": "Eleventy 3 Static Site & Blog",
+  "description": "Zero-client-JS Eleventy 3 starter with Nunjucks layouts, Markdown blog collections, and live reload server.",
+  "kind": "starter",
+  "framework": "eleventy",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + Nunjucks + Markdown",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "eleventy",
+  "category": "plain",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/index.md",
+  "icon": "eleventy",
+  "iconKey": "eleventy",
+  "badge": "Experimental · WebContainer",
+  "tags": [
+    "eleventy",
+    "11ty",
+    "markdown",
+    "nunjucks",
+    "blog",
+    "docs"
+  ],
+  "runtimeNotes": "Runs Eleventy 3 dev server on port 8080 inside WebContainer with live template reload.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 8080,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

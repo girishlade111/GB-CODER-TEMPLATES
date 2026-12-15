@@ -1,0 +1,59 @@
+{
+  "id": "astro-blog",
+  "version": "1.0.0",
+  "aliases": [
+    "astro-blog-starter"
+  ],
+  "name": "Astro Blog",
+  "title": "Astro 5 Editorial Blog (MDX + RSS)",
+  "description": "Content-first Astro 5 blog starter with typed content collections, MDX support, RSS feed, sitemap, and article metadata.",
+  "kind": "starter",
+  "framework": "astro",
+  "language": "TypeScript",
+  "languageVariant": "Astro 5 + MDX + RSS",
+  "variants": [
+    "Blog",
+    "Portfolio",
+    "Starlight Docs",
+    "Basics",
+    "Minimal"
+  ],
+  "variantGroup": "astro",
+  "category": "plain",
+  "categories": [
+    "Docs/Blogs/Slides",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/pages/index.astro",
+  "icon": "astro",
+  "iconKey": "astro",
+  "badge": "Experimental · WebContainer",
+  "tags": [
+    "astro",
+    "blog",
+    "mdx",
+    "rss",
+    "markdown"
+  ],
+  "runtimeNotes": "Runs Astro 5 dev server on port 4321 with content collections, MDX articles, /rss.xml feed, and noop WebContainer image service.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4321,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

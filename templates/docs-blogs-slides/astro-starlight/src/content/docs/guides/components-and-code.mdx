@@ -1,0 +1,23 @@
+---
+title: Components and Code
+description: Using Starlight tabs, callouts, and expressive code fences.
+---
+
+import { Aside, Tabs, TabItem } from '@astrojs/starlight/components';
+
+<Aside type="tip">
+Starlight components work cleanly without configuring extra MDX plugins.
+</Aside>
+
+<Tabs>
+  <TabItem label="npm">
+    ```bash
+    npm run dev
+    ```
+  </TabItem>
+  <TabItem label="build">
+    ```bash
+    npm run build
+    ```
+  </TabItem>
+</Tabs>
