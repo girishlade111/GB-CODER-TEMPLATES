@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-svelte",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-svelte/1.0.0/nativescript-svelte.zip",
+  "sha256": "62231afc721e6533ec054ab5a059d78b92b417c1b9feb9249d16c52907c77acd",
+  "archiveSize": 45925,
+  "uncompressedSize": 175855,
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "App_Resources/Android/app.gradle",
+      "size": 123
+    },
+    {
+      "path": "App_Resources/Android/src/main/AndroidManifest.xml",
+      "size": 556
+    },
+    {
+      "path": "App_Resources/iOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/iOS/Info.plist",
+      "size": 421
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 267
+    },
+    {
+      "path": "package-lock.json",
+      "size": 169941
+    },
+    {
+      "path": "package.json",
+      "size": 647
+    },
+    {
+      "path": "README.md",
+      "size": 699
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app.css",
+      "size": 201
+    },
+    {
+      "path": "src/App.svelte",
+      "size": 648
+    },
+    {
+      "path": "src/app.ts",
+      "size": 140
+    },
+    {
+      "path": "src/assets/brand-mark.svg",
+      "size": 316
+    },
+    {
+      "path": "src/pages/Details.svelte",
+      "size": 379
+    },
+    {
+      "path": "src/stores/appState.ts",
+      "size": 79
+    },
+    {
+      "path": "svelte.config.cjs",
+      "size": 238
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 383
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "434755189fc2374d33e30011533ac93c21eb1117"
+}

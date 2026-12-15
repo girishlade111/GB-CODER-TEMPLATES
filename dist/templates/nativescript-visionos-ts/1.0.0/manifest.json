@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-visionos-ts",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-visionos-ts/1.0.0/nativescript-visionos-ts.zip",
+  "sha256": "956551ac4f3668f53ac06876f35d1cb74576946d6231b54cb32f26f6ea5ddf13",
+  "archiveSize": 44538,
+  "uncompressedSize": 166674,
+  "fileCount": 22,
+  "files": [
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/AppIcon.solidimagestack/Contents.json",
+      "size": 198
+    },
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/Contents.json",
+      "size": 60
+    },
+    {
+      "path": "App_Resources/visionOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/visionOS/Info.plist",
+      "size": 922
+    },
+    {
+      "path": "App_Resources/visionOS/src/NativeScriptApp.swift",
+      "size": 120
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 254
+    },
+    {
+      "path": "package-lock.json",
+      "size": 159891
+    },
+    {
+      "path": "package.json",
+      "size": 431
+    },
+    {
+      "path": "README.md",
+      "size": 633
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app-root.xml",
+      "size": 34
+    },
+    {
+      "path": "src/app.css",
+      "size": 257
+    },
+    {
+      "path": "src/app.ts",
+      "size": 96
+    },
+    {
+      "path": "src/assets/spatial-emblem.svg",
+      "size": 390
+    },
+    {
+      "path": "src/main-page.ts",
+      "size": 251
+    },
+    {
+      "path": "src/main-page.xml",
+      "size": 475
+    },
+    {
+      "path": "src/main-view-model.ts",
+      "size": 610
+    },
+    {
+      "path": "src/spatial-detail.ts",
+      "size": 435
+    },
+    {
+      "path": "src/spatial-detail.xml",
+      "size": 325
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 475
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "085f09eccd90a117f9daa0c4cac5e2cf9d6e5af0"
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-angular",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-angular/1.0.0/nativescript-angular.zip",
+  "sha256": "e0ddedeeaeeef9efcec99c034bda127da247110710489e9e4b5be61ada6cbc63",
+  "archiveSize": 48304,
+  "uncompressedSize": 183028,
+  "fileCount": 22,
+  "files": [
+    {
+      "path": "App_Resources/Android/app.gradle",
+      "size": 123
+    },
+    {
+      "path": "App_Resources/Android/src/main/AndroidManifest.xml",
+      "size": 557
+    },
+    {
+      "path": "App_Resources/iOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/iOS/Info.plist",
+      "size": 422
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 268
+    },
+    {
+      "path": "package-lock.json",
+      "size": 174902
+    },
+    {
+      "path": "package.json",
+      "size": 818
+    },
+    {
+      "path": "README.md",
+      "size": 707
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app.css",
+      "size": 201
+    },
+    {
+      "path": "src/app/app-routing.module.ts",
+      "size": 590
+    },
+    {
+      "path": "src/app/app.component.ts",
+      "size": 193
+    },
+    {
+      "path": "src/app/app.module.ts",
+      "size": 558
+    },
+    {
+      "path": "src/app/detail/detail.component.ts",
+      "size": 666
+    },
+    {
+      "path": "src/app/home/home.component.html",
+      "size": 368
+    },
+    {
+      "path": "src/app/home/home.component.ts",
+      "size": 463
+    },
+    {
+      "path": "src/app/services/app-state.service.ts",
+      "size": 358
+    },
+    {
+      "path": "src/assets/brand-mark.svg",
+      "size": 316
+    },
+    {
+      "path": "src/main.ts",
+      "size": 247
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 454
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "a2095f2062fd013cac8fb33ec81ad5f5bb60c2d9"
+}

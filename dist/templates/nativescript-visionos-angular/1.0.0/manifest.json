@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-visionos-angular",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-visionos-angular/1.0.0/nativescript-visionos-angular.zip",
+  "sha256": "67165783efa23092a2255e0558fb7a0d29eb53b8db922e1398e7c60937a2f991",
+  "archiveSize": 47130,
+  "uncompressedSize": 181705,
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/AppIcon.solidimagestack/Contents.json",
+      "size": 198
+    },
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/Contents.json",
+      "size": 60
+    },
+    {
+      "path": "App_Resources/visionOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/visionOS/Info.plist",
+      "size": 932
+    },
+    {
+      "path": "App_Resources/visionOS/src/NativeScriptApp.swift",
+      "size": 120
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 251
+    },
+    {
+      "path": "package-lock.json",
+      "size": 175282
+    },
+    {
+      "path": "package.json",
+      "size": 851
+    },
+    {
+      "path": "README.md",
+      "size": 619
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app.css",
+      "size": 257
+    },
+    {
+      "path": "src/app/app.component.ts",
+      "size": 193
+    },
+    {
+      "path": "src/app/app.module.ts",
+      "size": 535
+    },
+    {
+      "path": "src/app/spatial/spatial.component.ts",
+      "size": 499
+    },
+    {
+      "path": "src/assets/spatial-emblem.svg",
+      "size": 390
+    },
+    {
+      "path": "src/main.ts",
+      "size": 247
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 454
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "0eb828dbc60abe42129fd2702dc8863a5768c6fe"
+}

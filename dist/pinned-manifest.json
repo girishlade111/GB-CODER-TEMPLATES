@@ -427,6 +427,102 @@
       "verificationStatus": "experimental"
     },
     {
+      "id": "nativescript-angular",
+      "version": "1.0.0",
+      "sha256": "e0ddedeeaeeef9efcec99c034bda127da247110710489e9e4b5be61ada6cbc63",
+      "archiveSize": 48304,
+      "archivePath": "templates/nativescript-angular/1.0.0/nativescript-angular.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-js",
+      "version": "1.0.0",
+      "sha256": "4accc76ede96dbe076f22fb602cd16b82728e0390a10f3a07ae77d9e7547fe78",
+      "archiveSize": 45422,
+      "archivePath": "templates/nativescript-js/1.0.0/nativescript-js.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-react",
+      "version": "1.0.0",
+      "sha256": "a92f5003c5bc4e8b6668d82e4e814bdd9ec37dfdd0fc1fb220702618f0914c3d",
+      "archiveSize": 46275,
+      "archivePath": "templates/nativescript-react/1.0.0/nativescript-react.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-svelte",
+      "version": "1.0.0",
+      "sha256": "62231afc721e6533ec054ab5a059d78b92b417c1b9feb9249d16c52907c77acd",
+      "archiveSize": 45925,
+      "archivePath": "templates/nativescript-svelte/1.0.0/nativescript-svelte.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-ts",
+      "version": "1.0.0",
+      "sha256": "737e0bb069ba81123ac04c627d2ddcad8b39c533c7131fe1ea4a4123a662e131",
+      "archiveSize": 44206,
+      "archivePath": "templates/nativescript-ts/1.0.0/nativescript-ts.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-angular",
+      "version": "1.0.0",
+      "sha256": "67165783efa23092a2255e0558fb7a0d29eb53b8db922e1398e7c60937a2f991",
+      "archiveSize": 47130,
+      "archivePath": "templates/nativescript-visionos-angular/1.0.0/nativescript-visionos-angular.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-react",
+      "version": "1.0.0",
+      "sha256": "10592644159deacfb5bae479ca5400f7a303c6a76ddc0832226c157ac75b0733",
+      "archiveSize": 46018,
+      "archivePath": "templates/nativescript-visionos-react/1.0.0/nativescript-visionos-react.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-solid",
+      "version": "1.0.0",
+      "sha256": "1fc49eed8b7e5510ea44ebbd67952348912fa22f9e793387533e5815cef66021",
+      "archiveSize": 57114,
+      "archivePath": "templates/nativescript-visionos-solid/1.0.0/nativescript-visionos-solid.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-svelte",
+      "version": "1.0.0",
+      "sha256": "1179dec58569cc46480c8615ee79e91de66a2be7e3b3096b70816bcff904f9c8",
+      "archiveSize": 45722,
+      "archivePath": "templates/nativescript-visionos-svelte/1.0.0/nativescript-visionos-svelte.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-ts",
+      "version": "1.0.0",
+      "sha256": "956551ac4f3668f53ac06876f35d1cb74576946d6231b54cb32f26f6ea5ddf13",
+      "archiveSize": 44538,
+      "archivePath": "templates/nativescript-visionos-ts/1.0.0/nativescript-visionos-ts.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-visionos-vue",
+      "version": "1.0.0",
+      "sha256": "b104f3fc27c2c78dde130de6223d947c0bf7b00be9bf33a19e9b212ac975009c",
+      "archiveSize": 44039,
+      "archivePath": "templates/nativescript-visionos-vue/1.0.0/nativescript-visionos-vue.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nativescript-vue",
+      "version": "1.0.0",
+      "sha256": "2e01c26f5be20d8032f1e7abfc04d8f9d996555ef7db6203346cdf3948bfcb9c",
+      "archiveSize": 43932,
+      "archivePath": "templates/nativescript-vue/1.0.0/nativescript-vue.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
       "id": "node-blank",
       "version": "1.0.0",
       "sha256": "bd10e226a4135f53022cecf8de531183878aaa44f6ab686ab59ac2ed13e76f24",

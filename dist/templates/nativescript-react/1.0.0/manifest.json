@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-react",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-react/1.0.0/nativescript-react.zip",
+  "sha256": "a92f5003c5bc4e8b6668d82e4e814bdd9ec37dfdd0fc1fb220702618f0914c3d",
+  "archiveSize": 46275,
+  "uncompressedSize": 174827,
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "App_Resources/Android/app.gradle",
+      "size": 123
+    },
+    {
+      "path": "App_Resources/Android/src/main/AndroidManifest.xml",
+      "size": 555
+    },
+    {
+      "path": "App_Resources/iOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/iOS/Info.plist",
+      "size": 420
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 266
+    },
+    {
+      "path": "package-lock.json",
+      "size": 167804
+    },
+    {
+      "path": "package.json",
+      "size": 579
+    },
+    {
+      "path": "README.md",
+      "size": 700
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app.css",
+      "size": 201
+    },
+    {
+      "path": "src/app.ts",
+      "size": 252
+    },
+    {
+      "path": "src/assets/brand-mark.svg",
+      "size": 316
+    },
+    {
+      "path": "src/components/MainStack.tsx",
+      "size": 754
+    },
+    {
+      "path": "src/components/ScreenOne.tsx",
+      "size": 610
+    },
+    {
+      "path": "src/components/ScreenTwo.tsx",
+      "size": 459
+    },
+    {
+      "path": "src/state/AppStateContext.tsx",
+      "size": 568
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 403
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "c57e8283f0578cc0443abbf2e01f47f3413a1057"
+}

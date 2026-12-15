@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "nativescript-visionos-svelte",
+  "version": "1.0.0",
+  "domain": "mobile-vr",
+  "archivePath": "templates/nativescript-visionos-svelte/1.0.0/nativescript-visionos-svelte.zip",
+  "sha256": "1179dec58569cc46480c8615ee79e91de66a2be7e3b3096b70816bcff904f9c8",
+  "archiveSize": 45722,
+  "uncompressedSize": 175820,
+  "fileCount": 18,
+  "files": [
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/AppIcon.solidimagestack/Contents.json",
+      "size": 198
+    },
+    {
+      "path": "App_Resources/visionOS/Assets.xcassets/Contents.json",
+      "size": 60
+    },
+    {
+      "path": "App_Resources/visionOS/build.xcconfig",
+      "size": 81
+    },
+    {
+      "path": "App_Resources/visionOS/Info.plist",
+      "size": 930
+    },
+    {
+      "path": "App_Resources/visionOS/src/NativeScriptApp.swift",
+      "size": 120
+    },
+    {
+      "path": "LICENSE",
+      "size": 528
+    },
+    {
+      "path": "nativescript.config.ts",
+      "size": 250
+    },
+    {
+      "path": "package-lock.json",
+      "size": 170321
+    },
+    {
+      "path": "package.json",
+      "size": 680
+    },
+    {
+      "path": "README.md",
+      "size": 610
+    },
+    {
+      "path": "references.d.ts",
+      "size": 71
+    },
+    {
+      "path": "src/app.css",
+      "size": 257
+    },
+    {
+      "path": "src/App.svelte",
+      "size": 426
+    },
+    {
+      "path": "src/app.ts",
+      "size": 140
+    },
+    {
+      "path": "src/assets/spatial-emblem.svg",
+      "size": 390
+    },
+    {
+      "path": "svelte.config.cjs",
+      "size": 238
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 383
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "22c6f8b97633972314468e69933e2314600699a5",
+  "sourceTreeSha": "88e7a529aa19608ff02f7640eec0f3d0633e27e2"
+}
