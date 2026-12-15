@@ -35,6 +35,7 @@ const VALID_EXECUTION_KINDS = new Set([
   'cli-only',
   'empty',
   'planned',
+  'unsupported',
 ]);
 
 const FORBIDDEN_DIRS = new Set([

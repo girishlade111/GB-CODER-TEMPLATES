@@ -1,0 +1,57 @@
+{
+  "id": "webcontainer-api-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "webcontainer-api",
+    "webcontainer-starter"
+  ],
+  "name": "WebContainer API",
+  "title": "WebContainer API Developer Starter",
+  "description": "Developer starter for @webcontainer/api with COOP/COEP headers, mount/spawn SDK sample, and honest nested-runtime detection.",
+  "kind": "starter",
+  "framework": "webcontainer-api",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + @webcontainer/api",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "webcontainer-api",
+  "category": "plain",
+  "categories": [
+    "Fullstack",
+    "Vanilla"
+  ],
+  "difficulty": "advanced",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.ts",
+  "icon": "webcontainer",
+  "iconKey": "webcontainer",
+  "badge": "Experimental · Nested Boot Unsupported",
+  "tags": [
+    "webcontainer",
+    "webcontainer-api",
+    "wasm",
+    "coop",
+    "coep",
+    "fullstack"
+  ],
+  "runtimeNotes": "Experimental: Vite dev server runs in GB Coder, but booting a nested WebContainer inside GB Coder's active WebContainer preview iframe is unsupported. Export and run standalone on a COOP/COEP host (StackBlitz commercial license terms apply for production apps).",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

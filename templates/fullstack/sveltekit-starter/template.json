@@ -1,0 +1,57 @@
+{
+  "id": "sveltekit-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "sveltekit",
+    "svelte-kit"
+  ],
+  "name": "SvelteKit (Fullstack)",
+  "title": "SvelteKit 2 Fullstack Starter",
+  "description": "SvelteKit 2 + Svelte 5 fullstack app with SSR load functions, file-based routing, and +server.ts API endpoints.",
+  "kind": "starter",
+  "framework": "sveltekit",
+  "language": "TypeScript",
+  "languageVariant": "Svelte 5 + TypeScript",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "sveltekit",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Fullstack",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/routes/+page.svelte",
+  "icon": "sveltekit",
+  "iconKey": "sveltekit",
+  "badge": "Verified · SvelteKit SSR",
+  "tags": [
+    "svelte",
+    "sveltekit",
+    "vite",
+    "ssr",
+    "fullstack"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: runs SvelteKit 2 + Svelte 5 SSR (+page.server.ts), +server.ts API routes, and Vite HMR on port 5173.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

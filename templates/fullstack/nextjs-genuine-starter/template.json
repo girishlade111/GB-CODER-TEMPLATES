@@ -1,0 +1,58 @@
+{
+  "id": "nextjs-genuine-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "nextjs-starter",
+    "nextjs",
+    "nextjs-app-router"
+  ],
+  "name": "Next.js 16 App Router",
+  "title": "Next.js 16 App Router (Node SSR)",
+  "description": "Genuine Next.js 16 App Router starter with React Server Components, Client Hydration, and Route Handlers in WebContainer.",
+  "kind": "starter",
+  "framework": "nextjs",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + App Router",
+  "variants": [
+    "App Router",
+    "Pages Router"
+  ],
+  "variantGroup": "nextjs",
+  "category": "nextjs",
+  "categories": [
+    "Popular",
+    "Fullstack"
+  ],
+  "difficulty": "advanced",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app/page.tsx",
+  "icon": "nextjs",
+  "iconKey": "nextjs",
+  "badge": "Verified · Node SSR",
+  "tags": [
+    "nextjs",
+    "ssr",
+    "app-router",
+    "webcontainer",
+    "fullstack"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: runs Next.js 16.4.4 App Router with Webpack, @next/swc-wasm-nodejs, RSC, hydration, and /api/health on port 3000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

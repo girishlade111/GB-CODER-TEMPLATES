@@ -1,0 +1,59 @@
+{
+  "id": "astro-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "astro",
+    "astro-basics"
+  ],
+  "name": "Astro Basics",
+  "title": "Astro Basics (Islands & SSR)",
+  "description": "Content-first Astro 5 starter with islands architecture, layouts, API JSON endpoint, and zero-JS defaults.",
+  "kind": "starter",
+  "framework": "astro",
+  "language": "TypeScript",
+  "languageVariant": "Astro + TypeScript",
+  "variants": [
+    "Basics",
+    "Minimal"
+  ],
+  "variantGroup": "astro",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Fullstack",
+    "Frontend",
+    "Docs/Blogs/Slides"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/pages/index.astro",
+  "icon": "astro",
+  "iconKey": "astro",
+  "badge": "Verified · WebContainer",
+  "tags": [
+    "astro",
+    "astro-basics",
+    "islands",
+    "ssr",
+    "fullstack"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: runs Astro 5 dev server on port 4321 with noop image service and /api/health.json endpoint.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4321,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

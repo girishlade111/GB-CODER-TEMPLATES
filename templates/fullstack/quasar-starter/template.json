@@ -1,0 +1,57 @@
+{
+  "id": "quasar-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "quasar",
+    "quasar-vite"
+  ],
+  "name": "Quasar Framework",
+  "title": "Quasar Framework v2 (Vue 3 + Vite)",
+  "description": "Quasar v2 SPA/PWA/SSR-ready Vue 3 workspace powered by @quasar/app-vite and Material UI components.",
+  "kind": "starter",
+  "framework": "quasar",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Vue 3 + Quasar",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "quasar",
+  "category": "vue",
+  "categories": [
+    "Fullstack",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/pages/IndexPage.vue",
+  "icon": "quasar",
+  "iconKey": "quasar",
+  "badge": "Experimental · Quasar Vite",
+  "tags": [
+    "quasar",
+    "vue",
+    "vue3",
+    "vite",
+    "typescript",
+    "fullstack"
+  ],
+  "runtimeNotes": "Experimental: runs @quasar/app-vite dev server inside WebContainer on port 9000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 9000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

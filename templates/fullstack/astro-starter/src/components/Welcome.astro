@@ -1,0 +1,118 @@
+---
+interface Props {
+  serverTime: string;
+}
+const { serverTime } = Astro.props;
+---
+
+<div class="welcome-card">
+  <h1>Welcome to <span class="text-gradient">Astro</span></h1>
+  <p class="subtitle">
+    Genuine Astro content-focused architecture running inside WebContainer.
+  </p>
+  <div class="meta-box">
+    <p><strong>Server Render Time:</strong> {serverTime}</p>
+    <p><strong>Default Port:</strong> 4321</p>
+    <p><strong>Island Architecture:</strong> Zero JS by default</p>
+  </div>
+  <div class="actions">
+    <a class="link-btn" href="/about">About Route</a>
+    <button id="check-api" class="api-btn" type="button">Check /api/health.json</button>
+  </div>
+  <pre id="api-output" class="api-output" hidden></pre>
+</div>
+
+<script>
+  const btn = document.getElementById('check-api');
+  const out = document.getElementById('api-output');
+  btn?.addEventListener('click', async () => {
+    if (!out) return;
+    out.hidden = false;
+    out.textContent = 'Loading...';
+    try {
+      const res = await fetch('/api/health.json');
+      const data = await res.json();
+      out.textContent = JSON.stringify(data, null, 2);
+    } catch (err) {
+      out.textContent = String(err);
+    }
+  });
+</script>
+
+<style>
+  .welcome-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 2.5rem;
+    text-align: center;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  }
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+  }
+  .text-gradient {
+    background-image: var(--bg-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 400%;
+    background-position: 0%;
+  }
+  .subtitle {
+    color: #94a3b8;
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+  }
+  .meta-box {
+    background: #0b1120;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    padding: 1.25rem;
+    text-align: left;
+    font-family: monospace;
+    font-size: 0.9rem;
+    color: #38bdf8;
+  }
+  .meta-box p {
+    margin: 0.4rem 0;
+  }
+  .actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .link-btn,
+  .api-btn {
+    padding: 0.55rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .link-btn {
+    background: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+  }
+  .api-btn {
+    background: #7c3aed;
+    color: #ffffff;
+    border: none;
+  }
+  .api-output {
+    margin-top: 1rem;
+    background: #0b1120;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #a5f3fc;
+    overflow-x: auto;
+  }
+</style>

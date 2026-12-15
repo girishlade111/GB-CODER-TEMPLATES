@@ -1,0 +1,59 @@
+{
+  "id": "nuxt-3",
+  "version": "1.0.0",
+  "aliases": [
+    "nuxt",
+    "nuxt3",
+    "nuxt-starter"
+  ],
+  "name": "Nuxt 3",
+  "title": "Nuxt 3 Fullstack (Vue 3 + Nitro)",
+  "description": "Nuxt 3 fullstack application with Vue 3 file-based pages, SSR, and Nitro server API routes.",
+  "kind": "starter",
+  "framework": "nuxt",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Vue 3",
+  "variants": [
+    "Nuxt 3",
+    "Nuxt 2 (Legacy)"
+  ],
+  "variantGroup": "nuxt",
+  "category": "plain",
+  "categories": [
+    "Fullstack",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app.vue",
+  "icon": "nuxt",
+  "iconKey": "nuxt",
+  "badge": "Experimental · Nuxt SSR",
+  "tags": [
+    "nuxt",
+    "nuxt3",
+    "vue",
+    "nitro",
+    "ssr",
+    "fullstack"
+  ],
+  "runtimeNotes": "Experimental: runs Nuxt 3.21.x with Nitro dev server on port 3000 inside WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

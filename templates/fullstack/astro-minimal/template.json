@@ -1,0 +1,55 @@
+{
+  "id": "astro-minimal",
+  "version": "1.0.0",
+  "aliases": [
+    "astro-min"
+  ],
+  "name": "Astro Minimal",
+  "title": "Astro Minimal Starter",
+  "description": "Minimal Astro 5 workspace with single-page entry, TypeScript strict config, and noop image service.",
+  "kind": "starter",
+  "framework": "astro",
+  "language": "TypeScript",
+  "languageVariant": "Astro + TypeScript",
+  "variants": [
+    "Minimal",
+    "Basics"
+  ],
+  "variantGroup": "astro",
+  "category": "plain",
+  "categories": [
+    "Fullstack",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/pages/index.astro",
+  "icon": "astro",
+  "iconKey": "astro",
+  "badge": "Experimental · WebContainer",
+  "tags": [
+    "astro",
+    "astro-minimal",
+    "minimal",
+    "fullstack"
+  ],
+  "runtimeNotes": "Runs minimal Astro 5 dev server inside WebContainer on port 4321.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4321,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

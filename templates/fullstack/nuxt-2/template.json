@@ -1,0 +1,56 @@
+{
+  "id": "nuxt-2",
+  "version": "1.0.0",
+  "aliases": [
+    "nuxt2",
+    "nuxt-legacy"
+  ],
+  "name": "Nuxt 2 (Legacy)",
+  "title": "Nuxt 2 Legacy Reference (Edit Only)",
+  "description": "Legacy Nuxt 2 (Vue 2, EOL) template preserved for code inspection and migration to Nuxt 3. Edit-only in GB Coder.",
+  "kind": "starter",
+  "framework": "nuxt",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + Vue 2 (EOL)",
+  "variants": [
+    "Nuxt 2 (Legacy)",
+    "Nuxt 3"
+  ],
+  "variantGroup": "nuxt",
+  "category": "plain",
+  "categories": [
+    "Fullstack"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "deprecated",
+  "verificationStatus": "unsupported",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "pages/index.vue",
+  "icon": "nuxt",
+  "iconKey": "nuxt",
+  "badge": "Edit Only · Legacy EOL",
+  "tags": [
+    "nuxt",
+    "nuxt2",
+    "legacy",
+    "vue2",
+    "edit-only"
+  ],
+  "runtimeNotes": "Nuxt 2 reached End-of-Life (June 2024) and relies on Webpack 4 and Node 14-18/OpenSSL legacy internals incompatible with WebContainer Node v22. Opened in edit-only mode; use Nuxt 3 for live preview.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

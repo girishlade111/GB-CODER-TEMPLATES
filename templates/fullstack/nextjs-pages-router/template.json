@@ -1,0 +1,56 @@
+{
+  "id": "nextjs-pages-router",
+  "version": "1.0.0",
+  "aliases": [
+    "nextjs-pages",
+    "next-pages"
+  ],
+  "name": "Next.js 16 Pages Router",
+  "title": "Next.js 16 Pages Router (SSR & API Routes)",
+  "description": "Genuine Next.js 16 Pages Router starter with getServerSideProps, client navigation, and /api/health endpoint.",
+  "kind": "starter",
+  "framework": "nextjs",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Pages Router",
+  "variants": [
+    "Pages Router",
+    "App Router"
+  ],
+  "variantGroup": "nextjs",
+  "category": "nextjs",
+  "categories": [
+    "Fullstack"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "pages/index.tsx",
+  "icon": "nextjs",
+  "iconKey": "nextjs",
+  "badge": "Experimental · Pages SSR",
+  "tags": [
+    "nextjs",
+    "pages-router",
+    "ssr",
+    "api-routes",
+    "fullstack"
+  ],
+  "runtimeNotes": "Experimental: runs Next.js 16.4.4 Pages Router with Webpack and @next/swc-wasm-nodejs on port 3000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}
