@@ -1,0 +1,12 @@
+{
+  "name": "gb-egg-js-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "egg": "^3.34.0"
+  }
+}

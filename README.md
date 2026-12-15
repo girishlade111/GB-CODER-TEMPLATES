@@ -6,7 +6,7 @@ Official external template repository for [GB Coder](https://github.com/girishla
 
 - `templates/frontend/` - Frontend framework starters (React TS, Vue TS, Preact, Lit, Svelte, Qwik, SolidJS, Ember, Effector, Bootstrap 5)
 - `templates/vanilla/` - Vanilla JavaScript, TypeScript, Node.js, Nodemon, Vitest, Webpack, and RxJS starters
-- `templates/backend/` - Reserved for Backend runtimes (Phase 15+)
+- `templates/backend/` - Backend runtimes (Express.js JS/TS, NestJS TS, Koa.js JS, Egg.js JS, FeathersJS TS, GraphQL Yoga TS, JSON Server, JSON GraphQL Server, H3 TS, Nitro TS)
 - `templates/fullstack/` - Reserved for Fullstack runtimes (Phase 15+)
 - `templates/docs-blogs-slides/` - Reserved for Docs, Blogs & Slides generators (Phase 16+)
 - `templates/creative/` - Reserved for Creative & Visual coding frameworks (Phase 16+)

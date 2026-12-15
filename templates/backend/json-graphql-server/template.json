@@ -1,0 +1,56 @@
+{
+  "id": "json-graphql-server",
+  "version": "1.0.0",
+  "aliases": [
+    "json-graphql",
+    "mock-graphql-api"
+  ],
+  "name": "JSON GraphQL Server",
+  "title": "JSON GraphQL Server Mock API",
+  "description": "Instant GraphQL schema & CRUD resolvers generated from db.json using json-graphql-server.",
+  "kind": "starter",
+  "framework": "json-graphql-server",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + GraphQL",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "json-graphql-server",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "server.js",
+  "icon": "json-graphql-server",
+  "iconKey": "database",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "json-graphql-server",
+    "graphql",
+    "mock",
+    "json",
+    "api",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: wraps json-graphql-server middleware on /graphql with a self-contained root explorer on port 3000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

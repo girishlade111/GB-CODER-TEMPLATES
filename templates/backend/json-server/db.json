@@ -1,0 +1,14 @@
+{
+  "posts": [
+    { "id": 1, "title": "Getting Started with JSON Server", "author": "Ada", "views": 142 },
+    { "id": 2, "title": "Rapid API Prototyping", "author": "Linus", "views": 98 }
+  ],
+  "comments": [
+    { "id": 1, "body": "Zero-config REST endpoints!", "postId": 1 },
+    { "id": 2, "body": "Supports GET, POST, PUT, PATCH, DELETE.", "postId": 2 }
+  ],
+  "profile": {
+    "name": "GB Coder API Sandbox",
+    "version": "1.0.0"
+  }
+}

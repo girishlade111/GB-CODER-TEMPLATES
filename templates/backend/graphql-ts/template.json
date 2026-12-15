@@ -1,0 +1,57 @@
+{
+  "id": "graphql-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "graphql",
+    "graphql-api",
+    "graphql-yoga"
+  ],
+  "name": "GraphQL API (TypeScript)",
+  "title": "GraphQL Yoga API Server (TypeScript)",
+  "description": "Type-safe GraphQL API server powered by GraphQL Yoga 5 with queries, mutations, and interactive explorer.",
+  "kind": "starter",
+  "framework": "graphql",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + GraphQL",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "graphql",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/server.ts",
+  "icon": "graphql",
+  "iconKey": "webhook",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "graphql",
+    "graphql-yoga",
+    "api",
+    "schema",
+    "typescript",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: configured for GraphQL Yoga 5 HTTP server on port 3000; individual browser verification pending.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

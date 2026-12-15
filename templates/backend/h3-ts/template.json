@@ -1,0 +1,57 @@
+{
+  "id": "h3-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "h3",
+    "h3-starter"
+  ],
+  "name": "H3 (TypeScript)",
+  "title": "UnJS H3 HTTP Server (TypeScript)",
+  "description": "Minimal high-performance UnJS H3 HTTP server with typed router, event handlers, and Node HTTP adapter.",
+  "kind": "starter",
+  "framework": "h3",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + UnJS H3",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "h3",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/server.ts",
+  "icon": "h3",
+  "iconKey": "zap",
+  "badge": "Verified · Web Server",
+  "tags": [
+    "h3",
+    "unjs",
+    "http",
+    "api",
+    "typescript",
+    "backend"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: runs UnJS H3 v1 + Node HTTP adapter with tsx watch on port 3000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "posts": [
+    { "id": 1, "title": "Instant GraphQL from JSON", "views": 254, "user_id": 123 },
+    { "id": 2, "title": "Query Filtering & Relations", "views": 65, "user_id": 456 }
+  ],
+  "users": [
+    { "id": 123, "name": "John Doe" },
+    { "id": 456, "name": "Jane Doe" }
+  ],
+  "comments": [
+    { "id": 987, "post_id": 1, "body": "Works out of the box", "date": "2026-01-15" }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "egg-js",
+  "version": "1.0.0",
+  "aliases": [
+    "egg",
+    "eggjs",
+    "egg-starter"
+  ],
+  "name": "Egg.js (JavaScript)",
+  "title": "Egg.js Enterprise MVC API (JavaScript)",
+  "description": "Egg.js 3 MVC backend with convention-based routing, controllers, and single-process WebContainer startup.",
+  "kind": "starter",
+  "framework": "egg",
+  "language": "JavaScript",
+  "languageVariant": "Node.js CommonJS",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "egg",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app/router.js",
+  "icon": "egg",
+  "iconKey": "server",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "egg",
+    "eggjs",
+    "mvc",
+    "koa",
+    "api",
+    "javascript",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: starts Egg 3 via single-process egg.start() to avoid multi-worker cluster forks inside browser WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

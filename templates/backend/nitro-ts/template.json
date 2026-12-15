@@ -1,0 +1,58 @@
+{
+  "id": "nitro-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "nitro",
+    "nitropack",
+    "nitro-starter"
+  ],
+  "name": "Nitro (TypeScript)",
+  "title": "UnJS Nitro Server Engine (TypeScript)",
+  "description": "File-routed UnJS Nitro 2 TypeScript server with auto-imported H3 handlers, HMR dev server, and API routes.",
+  "kind": "starter",
+  "framework": "nitro",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Nitro",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "nitro",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "server/routes/index.ts",
+  "icon": "nitro",
+  "iconKey": "zap",
+  "badge": "Experimental · Dev Server",
+  "tags": [
+    "nitro",
+    "nitropack",
+    "unjs",
+    "h3",
+    "typescript",
+    "api",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: uses nitropack v2 dev server with Rollup/esbuild bundling inside WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

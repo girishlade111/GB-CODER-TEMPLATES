@@ -1,0 +1,57 @@
+{
+  "id": "express-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "express-typescript"
+  ],
+  "name": "Express.js (TypeScript)",
+  "title": "Express.js REST API (TypeScript)",
+  "description": "Type-safe Express 4 REST API with TypeScript, tsx watch reload, and interactive API docs.",
+  "kind": "starter",
+  "framework": "express",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Node.js",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "express",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/server.ts",
+  "icon": "express",
+  "iconKey": "server",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "express",
+    "expressjs",
+    "typescript",
+    "rest",
+    "api",
+    "node",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: configured for Express 4 + tsx watch on port 3000 in WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

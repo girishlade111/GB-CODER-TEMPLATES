@@ -1,0 +1,58 @@
+{
+  "id": "feathers-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "feathers",
+    "feathersjs",
+    "feathers-starter"
+  ],
+  "name": "FeathersJS (TypeScript)",
+  "title": "FeathersJS v5 Service API (TypeScript)",
+  "description": "FeathersJS v5 (Dove) service-oriented REST API with Koa transport, in-memory service, and TypeScript.",
+  "kind": "starter",
+  "framework": "feathers",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Feathers v5",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "feathers",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/app.ts",
+  "icon": "feathers",
+  "iconKey": "server",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "feathers",
+    "feathersjs",
+    "koa",
+    "rest",
+    "services",
+    "typescript",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: configured for FeathersJS v5 Koa REST transport on port 3000 with @feathersjs/memory.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "express-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "express",
+    "express-js",
+    "express-rest-api"
+  ],
+  "name": "Express.js (JavaScript)",
+  "title": "Express.js REST API (JavaScript)",
+  "description": "Modular Express 4 REST API with CORS, JSON routes, in-memory data, and interactive API docs.",
+  "kind": "starter",
+  "framework": "express",
+  "language": "JavaScript",
+  "languageVariant": "Node.js ESM",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "express",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "server.js",
+  "icon": "express",
+  "iconKey": "server",
+  "badge": "Verified · Web Server",
+  "tags": [
+    "express",
+    "expressjs",
+    "rest",
+    "api",
+    "node",
+    "javascript",
+    "backend"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: runs Express 4 HTTP server on port 3000 with live API explorer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

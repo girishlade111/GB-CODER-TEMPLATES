@@ -6,7 +6,6 @@ import {
   mkdirSync,
   readdirSync,
   readFileSync,
-  rmSync,
   statSync,
   writeFileSync,
 } from 'node:fs';
@@ -104,29 +103,37 @@ function createDeterministicZip(fileEntries) {
   return Buffer.concat([...localChunks, centralDirBuf, eocd]);
 }
 
-function getCommitSha() {
+function runGit(args) {
   try {
-    return execSync('git rev-parse HEAD', { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] })
+    return execSync(`git ${args}`, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] })
       .toString('utf8')
       .trim();
   } catch {
-    return 'uncommitted';
+    return null;
   }
+}
+
+function getSourceRevisionSha() {
+  return process.env.TEMPLATE_SOURCE_SHA || runGit('log -n 1 --format=%H -- templates') || 'uncommitted';
+}
+
+function getSourceTreeSha(subPath = 'templates') {
+  return runGit(`rev-parse HEAD:${subPath}`);
 }
 
 export function buildCatalog() {
   const discovered = validateAllTemplates();
-  if (existsSync(DIST_DIR)) {
-    rmSync(DIST_DIR, { recursive: true, force: true });
-  }
   mkdirSync(DIST_DIR, { recursive: true });
 
-  const commitSha = process.env.TEMPLATE_COMMIT_SHA || getCommitSha();
+  const sourceCommitSha = getSourceRevisionSha();
+  const sourceTreeSha = getSourceTreeSha('templates');
+  const publicationCommitSha = process.env.TEMPLATE_COMMIT_SHA || null;
   const rootPkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
   const catalogEntries = [];
   const pinnedEntries = [];
+  const activeTemplateDirs = new Set();
 
-  for (const { domain, dirPath, manifestPath } of discovered) {
+  for (const { domain, dirName, dirPath, manifestPath } of discovered) {
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
     const pkgPath = join(dirPath, 'package.json');
     const pkg = existsSync(pkgPath) ? JSON.parse(readFileSync(pkgPath, 'utf8')) : null;
@@ -139,23 +146,46 @@ export function buildCatalog() {
     const manifestRelPath = `templates/${manifest.id}/${manifest.version}/manifest.json`;
 
     const targetDir = join(DIST_DIR, 'templates', manifest.id, manifest.version);
+    const zipDestPath = join(DIST_DIR, archiveRelPath);
+    const manifestDestPath = join(DIST_DIR, manifestRelPath);
+    activeTemplateDirs.add(`${manifest.id}/${manifest.version}`);
     mkdirSync(targetDir, { recursive: true });
-    writeFileSync(join(DIST_DIR, archiveRelPath), zipBuffer);
 
-    const perTemplateManifest = {
-      schemaVersion: 1,
-      id: manifest.id,
-      version: manifest.version,
-      domain,
-      archivePath: archiveRelPath,
-      sha256,
-      archiveSize: zipBuffer.length,
-      uncompressedSize: uncompressedBytes,
-      fileCount: files.length,
-      files: files.map((f) => ({ path: f.path, size: f.data.length })),
-      commitSha,
-    };
-    writeFileSync(join(DIST_DIR, manifestRelPath), JSON.stringify(perTemplateManifest, null, 2) + '\n');
+    // Preserve existing immutable artifacts if archive bytes & checksum already match
+    const existingMatches =
+      existsSync(zipDestPath) &&
+      existsSync(manifestDestPath) &&
+      createHash('sha256').update(readFileSync(zipDestPath)).digest('hex') === sha256;
+
+    if (!existingMatches) {
+      writeFileSync(zipDestPath, zipBuffer);
+      const itemSourceSha =
+        runGit(`log -n 1 --format=%H -- templates/${domain}/${dirName}`) || sourceCommitSha;
+      const itemTreeSha = getSourceTreeSha(`templates/${domain}/${dirName}`);
+      const perTemplateManifest = {
+        schemaVersion: 1,
+        id: manifest.id,
+        version: manifest.version,
+        domain,
+        archivePath: archiveRelPath,
+        sha256,
+        archiveSize: zipBuffer.length,
+        uncompressedSize: uncompressedBytes,
+        fileCount: files.length,
+        files: files.map((f) => ({ path: f.path, size: f.data.length })),
+        sourceCommitSha: itemSourceSha,
+        ...(itemTreeSha ? { sourceTreeSha: itemTreeSha } : {}),
+        ...(publicationCommitSha ? { publicationCommitSha } : {}),
+      };
+      writeFileSync(manifestDestPath, JSON.stringify(perTemplateManifest, null, 2) + '\n');
+    }
+
+    // Verify written ZIP checksum & size match before publishing catalog metadata
+    const writtenZip = readFileSync(zipDestPath);
+    const verifiedSha = createHash('sha256').update(writtenZip).digest('hex');
+    if (verifiedSha !== sha256 || writtenZip.length !== zipBuffer.length) {
+      throw new Error(`Checksum/size verification failed for ${archiveRelPath}`);
+    }
 
     catalogEntries.push({
       id: manifest.id,
@@ -215,7 +245,10 @@ export function buildCatalog() {
     schemaVersion: 1,
     catalogVersion: rootPkg.version,
     repository: 'girishlade111/GB-CODER-TEMPLATES',
-    commitSha,
+    sourceCommitSha,
+    ...(sourceTreeSha ? { sourceTreeSha } : {}),
+    ...(publicationCommitSha ? { publicationCommitSha } : {}),
+    commitSha: publicationCommitSha || sourceCommitSha,
     templateCount: catalogEntries.length,
     templates: catalogEntries,
   };
@@ -226,7 +259,7 @@ export function buildCatalog() {
     JSON.stringify({ schemaVersion: 1, catalogVersion: rootPkg.version, templates: pinnedEntries }, null, 2) + '\n',
   );
 
-  console.log(`Built ${catalogEntries.length} versioned ZIP artifacts and dist/catalog.json (${commitSha}).`);
+  console.log(`Built ${catalogEntries.length} versioned ZIP artifacts and dist/catalog.json (source=${sourceCommitSha}).`);
   return catalog;
 }
 

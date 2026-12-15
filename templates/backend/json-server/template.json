@@ -1,0 +1,56 @@
+{
+  "id": "json-server",
+  "version": "1.0.0",
+  "aliases": [
+    "json-server-starter",
+    "mock-rest-api"
+  ],
+  "name": "JSON Server",
+  "title": "JSON Server Mock REST API",
+  "description": "Zero-code REST API powered by json-server 0.17 and db.json with live file watching and CRUD routes.",
+  "kind": "starter",
+  "framework": "json-server",
+  "language": "JavaScript",
+  "languageVariant": "JSON + CLI",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "json-server",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "db.json",
+  "icon": "json-server",
+  "iconKey": "database",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "json-server",
+    "mock",
+    "rest",
+    "api",
+    "json",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: runs stable json-server 0.17.4 watching db.json on port 3000 in WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

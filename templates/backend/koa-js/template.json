@@ -1,0 +1,57 @@
+{
+  "id": "koa-js",
+  "version": "1.0.0",
+  "aliases": [
+    "koa",
+    "koa-starter"
+  ],
+  "name": "Koa.js (JavaScript)",
+  "title": "Koa 2 Middleware API (JavaScript)",
+  "description": "Lightweight Koa 2 HTTP API with @koa/router, CORS, body parsing, and interactive root docs.",
+  "kind": "starter",
+  "framework": "koa",
+  "language": "JavaScript",
+  "languageVariant": "Node.js ESM",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "koa",
+  "category": "plain",
+  "categories": [
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "server.js",
+  "icon": "koa",
+  "iconKey": "server",
+  "badge": "Experimental · Web Server",
+  "tags": [
+    "koa",
+    "koajs",
+    "router",
+    "middleware",
+    "api",
+    "javascript",
+    "backend"
+  ],
+  "runtimeNotes": "Experimental: configured for Koa 2 HTTP server on port 3000; individual browser verification pending.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

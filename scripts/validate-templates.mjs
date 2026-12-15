@@ -51,6 +51,15 @@ const FORBIDDEN_DIRS = new Set([
 
 const FORBIDDEN_FILE_PATTERNS = [/^\.env($|\.(?!example$|sample$|template$))/i, /\.log$/i, /^\.DS_Store$/i];
 
+const SECRET_PATTERNS = [
+  /-----BEGIN (?:RSA |EC |OPENSSH |PGP )?PRIVATE KEY-----/,
+  /\bghp_[A-Za-z0-9]{20,}\b/,
+  /\bgithub_pat_[A-Za-z0-9_]{20,}\b/,
+  /\bAKIA[0-9A-Z]{16}\b/,
+  /\bsk_(?:live|test)_[A-Za-z0-9]{16,}\b/,
+  /\bAIza[0-9A-Za-z_-]{30,}\b/,
+];
+
 function walkFiles(dir, files = []) {
   for (const entry of readdirSync(dir)) {
     const full = join(dir, entry);
@@ -161,6 +170,8 @@ export function validateAllTemplates() {
     }
     if (!existsSync(join(dirPath, 'LICENSE'))) {
       issues.push(`${id}: missing LICENSE file`);
+    } else if (!readFileSync(join(dirPath, 'LICENSE'), 'utf8').trim()) {
+      issues.push(`${id}: empty LICENSE file`);
     }
     if (!existsSync(join(dirPath, 'README.md'))) {
       issues.push(`${id}: missing README.md file`);
@@ -205,6 +216,12 @@ export function validateAllTemplates() {
         const rel = relative(dirPath, f).replace(/\\/g, '/');
         if (rel.includes('..') || rel.startsWith('/')) {
           issues.push(`${id}: unsafe path ${rel}`);
+        }
+        const content = readFileSync(f, 'utf8');
+        for (const pat of SECRET_PATTERNS) {
+          if (pat.test(content)) {
+            issues.push(`${id}: potential secret pattern matched in ${rel}`);
+          }
         }
       }
     } catch (err) {

@@ -1,0 +1,17 @@
+{
+  "name": "gb-nitro-ts-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nitro dev --port 3000",
+    "build": "nitro build",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "nitropack": "^2.10.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

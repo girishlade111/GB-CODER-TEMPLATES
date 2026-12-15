@@ -1,0 +1,59 @@
+{
+  "id": "nestjs-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "nestjs",
+    "nest",
+    "nestjs-starter"
+  ],
+  "name": "NestJS (TypeScript)",
+  "title": "NestJS 10 Modular API (TypeScript)",
+  "description": "Structured NestJS 10 backend with dependency injection, controllers, services, and TypeScript compilation.",
+  "kind": "starter",
+  "framework": "nestjs",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Decorators",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "nestjs",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Backend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.ts",
+  "icon": "nestjs",
+  "iconKey": "server",
+  "badge": "Verified · Web Server",
+  "tags": [
+    "nestjs",
+    "nest",
+    "typescript",
+    "decorators",
+    "di",
+    "api",
+    "backend"
+  ],
+  "runtimeNotes": "Verified in browser WebContainer: compiles TypeScript with decorator metadata (tsc) and boots NestJS Express adapter on port 3000.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}
