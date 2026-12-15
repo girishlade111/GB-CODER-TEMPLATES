@@ -1,0 +1,64 @@
+{
+  "id": "gsap-nextjs",
+  "version": "1.0.0",
+  "aliases": [
+    "gsap-next",
+    "gsap-nextjs-starter"
+  ],
+  "name": "GSAP + Next.js",
+  "title": "GSAP Motion Studio (Next.js 16 App Router)",
+  "description": "GSAP 3.15 + @gsap/react starter for Next.js 16 App Router with SSR-safe client initialization, timelines, stagger grids, ScrollTrigger, matchMedia, and automatic cleanup.",
+  "kind": "starter",
+  "framework": "nextjs",
+  "language": "TypeScript",
+  "languageVariant": "Next.js 16 + TypeScript + GSAP",
+  "variants": [
+    "React",
+    "Vue 3",
+    "Svelte",
+    "Next.js",
+    "Nuxt 3",
+    "SvelteKit"
+  ],
+  "variantGroup": "gsap",
+  "category": "nextjs",
+  "categories": [
+    "Creative",
+    "Fullstack",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT (Starter Code) + GSAP Standard License",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app/components/GsapShowcase.tsx",
+  "icon": "gsap",
+  "iconKey": "gsap",
+  "badge": "Experimental · GSAP + Next.js",
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "nextjs",
+    "ssr",
+    "react",
+    "animation",
+    "creative"
+  ],
+  "runtimeNotes": "Experimental: Next.js 16.4.4 App Router with Webpack, @next/swc-wasm-nodejs, and client-only GSAP initialization ('use client') on port 3000; browser WebContainer smoke pending.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

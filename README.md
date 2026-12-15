@@ -9,7 +9,7 @@ Official external template repository for [GB Coder](https://github.com/girishla
 - `templates/backend/` - Backend runtimes (Express.js JS/TS, NestJS TS, Koa.js JS, Egg.js JS, FeathersJS TS, GraphQL Yoga TS, JSON Server, JSON GraphQL Server, H3 TS, Nitro TS)
 - `templates/fullstack/` - Reserved for Fullstack runtimes (Phase 15+)
 - `templates/docs-blogs-slides/` - Reserved for Docs, Blogs & Slides generators (Phase 16+)
-- `templates/creative/` - Reserved for Creative & Visual coding frameworks (Phase 16+)
+- `templates/creative/` - Creative, 3D, video, and motion starters (TresJS Vue, Remotion React TS, GSAP React/Vue/Svelte/Next.js/Nuxt 3/SvelteKit)
 - `templates/mobile-vr/` - Reserved for Mobile & WebXR templates (Phase 17+)
 - `templates/native/` - Reserved for Native & WASM templates (Phase 18+)
 - `templates/websites/` - Reserved for migrated Ready-Made Website ZIP archives (Phase 14+)

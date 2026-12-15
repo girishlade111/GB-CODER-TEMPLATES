@@ -1,0 +1,63 @@
+{
+  "id": "gsap-vue",
+  "version": "1.0.0",
+  "aliases": [
+    "gsap-vue3",
+    "gsap-vue-starter"
+  ],
+  "name": "GSAP + Vue 3",
+  "title": "GSAP Motion Studio (Vue 3 + TypeScript)",
+  "description": "GSAP 3.15 + Vue 3 Composition API starter with sequenced timelines, stagger grids, ScrollTrigger, responsive matchMedia, reduced-motion handling, and unmount/HMR cleanup.",
+  "kind": "starter",
+  "framework": "vue-vite",
+  "language": "TypeScript",
+  "languageVariant": "Vue 3 + TypeScript + GSAP",
+  "variants": [
+    "React",
+    "Vue 3",
+    "Svelte",
+    "Next.js",
+    "Nuxt 3",
+    "SvelteKit"
+  ],
+  "variantGroup": "gsap",
+  "category": "vue",
+  "categories": [
+    "Creative",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT (Starter Code) + GSAP Standard License",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/App.vue",
+  "icon": "gsap",
+  "iconKey": "gsap",
+  "badge": "Experimental · GSAP + Vue",
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "animation",
+    "vue",
+    "vue3",
+    "typescript",
+    "creative"
+  ],
+  "runtimeNotes": "Experimental: configured for Vite + Vue 3 + GSAP 3.15 (port 5173) with gsap.context() unmount/HMR cleanup; browser WebContainer smoke pending.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

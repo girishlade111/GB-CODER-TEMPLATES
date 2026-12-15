@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="20" fill="#0B1220" stroke="#1E293B" stroke-width="2" />
+  <g stroke="#1E293B" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="360" />
+    <line x1="160" y1="0" x2="160" y2="360" />
+    <line x1="240" y1="0" x2="240" y2="360" />
+    <line x1="320" y1="0" x2="320" y2="360" />
+    <line x1="400" y1="0" x2="400" y2="360" />
+    <line x1="480" y1="0" x2="480" y2="360" />
+    <line x1="560" y1="0" x2="560" y2="360" />
+    <line x1="0" y1="90" x2="640" y2="90" />
+    <line x1="0" y1="180" x2="640" y2="180" />
+    <line x1="0" y1="270" x2="640" y2="270" />
+  </g>
+  <path d="M40 260 C160 120, 280 300, 400 160 C480 80, 560 180, 600 110" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+  <circle cx="160" cy="182" r="7" fill="#38BDF8" />
+  <circle cx="400" cy="160" r="7" fill="#A855F7" />
+  <circle cx="600" cy="110" r="7" fill="#10B981" />
+</svg>

@@ -1,0 +1,64 @@
+{
+  "id": "gsap-react",
+  "version": "1.0.0",
+  "aliases": [
+    "gsap",
+    "gsap-react-starter"
+  ],
+  "name": "GSAP + React",
+  "title": "GSAP Motion Studio (React + TypeScript)",
+  "description": "GSAP 3.15 + @gsap/react starter featuring sequenced timelines, stagger grids, ScrollTrigger panels, responsive matchMedia, reduced-motion handling, and automatic context cleanup.",
+  "kind": "starter",
+  "framework": "react-vite",
+  "language": "TypeScript",
+  "languageVariant": "React 18 + TypeScript + GSAP",
+  "variants": [
+    "React",
+    "Vue 3",
+    "Svelte",
+    "Next.js",
+    "Nuxt 3",
+    "SvelteKit"
+  ],
+  "variantGroup": "gsap",
+  "category": "react",
+  "categories": [
+    "Creative",
+    "Popular",
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT (Starter Code) + GSAP Standard License",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/App.tsx",
+  "icon": "gsap",
+  "iconKey": "gsap",
+  "badge": "Verified · GSAP + Vite",
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "animation",
+    "timeline",
+    "react",
+    "typescript",
+    "creative"
+  ],
+  "runtimeNotes": "Runs GSAP 3.15 + @gsap/react + ScrollTrigger on Vite dev server (port 5173) with useGSAP scope cleanup, matchMedia responsiveness, and prefers-reduced-motion support.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

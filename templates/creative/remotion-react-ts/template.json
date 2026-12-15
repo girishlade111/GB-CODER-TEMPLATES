@@ -1,0 +1,60 @@
+{
+  "id": "remotion-react-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "remotion",
+    "remotion-starter",
+    "remotion-ts"
+  ],
+  "name": "Remotion (React + TypeScript)",
+  "title": "Remotion Video Composition Studio (React + TypeScript)",
+  "description": "Programmatic video composition starter powered by Remotion and @remotion/player with multi-sequence timelines, spring typography, local media assets, and live browser preview.",
+  "kind": "starter",
+  "framework": "remotion",
+  "language": "TypeScript",
+  "languageVariant": "React 18 + TypeScript + Remotion",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "remotion",
+  "category": "react",
+  "categories": [
+    "Creative",
+    "Popular",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Remotion License (Free for Individuals & Teams <= 3; Starter Code MIT)",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/remotion/ShowcaseVideo.tsx",
+  "icon": "remotion",
+  "iconKey": "remotion",
+  "badge": "Verified · Browser Preview",
+  "tags": [
+    "remotion",
+    "video",
+    "motion",
+    "timeline",
+    "react",
+    "typescript",
+    "creative"
+  ],
+  "runtimeNotes": "Runs interactive composition preview via @remotion/player on Vite dev server (port 5173). Native Remotion Studio bundling (@remotion/bundler) and headless Chromium / FFmpeg MP4 video export require a native Node.js environment outside browser WebContainers.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

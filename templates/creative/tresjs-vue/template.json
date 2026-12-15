@@ -1,0 +1,61 @@
+{
+  "id": "tresjs-vue",
+  "version": "1.0.0",
+  "aliases": [
+    "tresjs",
+    "tres",
+    "vue-threejs",
+    "tresjs-starter"
+  ],
+  "name": "TresJS (Vue 3 + Three.js)",
+  "title": "TresJS 3D Scene Studio (Vue 3 + Three.js)",
+  "description": "Interactive 3D creative starter powered by TresJS v5, Vue 3, and Three.js with lighting, orbit controls, delta-time animation, WebGL fallback, and reduced-motion support.",
+  "kind": "starter",
+  "framework": "tresjs",
+  "language": "TypeScript",
+  "languageVariant": "Vue 3 + TypeScript + Three.js",
+  "variants": [
+    "TypeScript"
+  ],
+  "variantGroup": "tresjs",
+  "category": "vue",
+  "categories": [
+    "Creative",
+    "Popular",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/App.vue",
+  "icon": "tresjs",
+  "iconKey": "tresjs",
+  "badge": "Verified · WebGL 3D",
+  "tags": [
+    "tresjs",
+    "threejs",
+    "webgl",
+    "3d",
+    "vue",
+    "creative",
+    "animation"
+  ],
+  "runtimeNotes": "Runs TresJS v5 + Vue 3 + Three.js on Vite dev server (port 5173). Detects WebGL availability/context loss with graceful fallback UI and respects prefers-reduced-motion.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}
