@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "docusaurus-starter",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/docusaurus-starter/1.0.0/docusaurus-starter.zip",
+  "sha256": "49173ec2de81c7e40ceab541cc4afc296b11304138c216e19d49d9b66d1936b2",
+  "archiveSize": 141427,
+  "uncompressedSize": 696398,
+  "fileCount": 14,
+  "files": [
+    {
+      "path": "blog/2026-12-01-launch.md",
+      "size": 366
+    },
+    {
+      "path": "docs/guides/getting-started.md",
+      "size": 256
+    },
+    {
+      "path": "docs/guides/mdx-components.mdx",
+      "size": 655
+    },
+    {
+      "path": "docs/intro.md",
+      "size": 523
+    },
+    {
+      "path": "docusaurus.config.ts",
+      "size": 1307
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 688974
+    },
+    {
+      "path": "package.json",
+      "size": 793
+    },
+    {
+      "path": "README.md",
+      "size": 443
+    },
+    {
+      "path": "sidebars.ts",
+      "size": 307
+    },
+    {
+      "path": "src/css/custom.css",
+      "size": 440
+    },
+    {
+      "path": "src/pages/index.tsx",
+      "size": 916
+    },
+    {
+      "path": "static/img/favicon.svg",
+      "size": 214
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 126
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "eleventy-starter",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/eleventy-starter/1.0.0/eleventy-starter.zip",
+  "sha256": "7d2e05cd52f380f2f59bf3bc939bf1a4632146e6e2e0d94f194a74c92b72da82",
+  "archiveSize": 18582,
+  "uncompressedSize": 63162,
+  "fileCount": 11,
+  "files": [
+    {
+      "path": "eleventy.config.js",
+      "size": 421
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 58486
+    },
+    {
+      "path": "package.json",
+      "size": 243
+    },
+    {
+      "path": "README.md",
+      "size": 281
+    },
+    {
+      "path": "src/_includes/base.njk",
+      "size": 662
+    },
+    {
+      "path": "src/index.md",
+      "size": 433
+    },
+    {
+      "path": "src/posts/collections-guide.md",
+      "size": 349
+    },
+    {
+      "path": "src/posts/posts.json",
+      "size": 45
+    },
+    {
+      "path": "src/posts/welcome-to-eleventy.md",
+      "size": 430
+    },
+    {
+      "path": "src/styles/main.css",
+      "size": 734
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

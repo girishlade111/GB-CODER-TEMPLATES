@@ -91,6 +91,70 @@
       "verificationStatus": "experimental"
     },
     {
+      "id": "astro-blog",
+      "version": "1.0.0",
+      "sha256": "f4dc95d7b391ae903c728d59e7d2784250bd4d7323b53c01ca79ca2af614f425",
+      "archiveSize": 55513,
+      "archivePath": "templates/astro-blog/1.0.0/astro-blog.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "astro-portfolio",
+      "version": "1.0.0",
+      "sha256": "4cc3ff09eaecb2423073d20ffc7f18437b7b70a219e04f3923a1db7010f2e221",
+      "archiveSize": 47533,
+      "archivePath": "templates/astro-portfolio/1.0.0/astro-portfolio.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "astro-starlight",
+      "version": "1.0.0",
+      "sha256": "72f60ed5fc5a3b31bb7721f5446d016307e62c633591e6d926d148c657ab76c1",
+      "archiveSize": 56850,
+      "archivePath": "templates/astro-starlight/1.0.0/astro-starlight.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "docusaurus-starter",
+      "version": "1.0.0",
+      "sha256": "49173ec2de81c7e40ceab541cc4afc296b11304138c216e19d49d9b66d1936b2",
+      "archiveSize": 141427,
+      "archivePath": "templates/docusaurus-starter/1.0.0/docusaurus-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "eleventy-starter",
+      "version": "1.0.0",
+      "sha256": "7d2e05cd52f380f2f59bf3bc939bf1a4632146e6e2e0d94f194a74c92b72da82",
+      "archiveSize": 18582,
+      "archivePath": "templates/eleventy-starter/1.0.0/eleventy-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "ladle-starter",
+      "version": "1.0.0",
+      "sha256": "c10c02acb49cde9f2312b2b1edebbce0ce19a450da8a768f07805ca5d0246f9c",
+      "archiveSize": 57094,
+      "archivePath": "templates/ladle-starter/1.0.0/ladle-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "slidev-starter",
+      "version": "1.0.0",
+      "sha256": "fc8c78b1e61aa31f87048485ee0a04ac6ba5b5567dbe8fdb8b9c2716e777d513",
+      "archiveSize": 80507,
+      "archivePath": "templates/slidev-starter/1.0.0/slidev-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "vitepress-starter",
+      "version": "1.0.0",
+      "sha256": "b76f4ca3630116586d3ea8b18995d03790a84524e87a95563e43e6301eacbd14",
+      "archiveSize": 22520,
+      "archivePath": "templates/vitepress-starter/1.0.0/vitepress-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
       "id": "bootstrap5-js",
       "version": "1.0.0",
       "sha256": "40f46ca37ce200808a5e5380059e3f03842029d8d5d4c56823511fc306f391f9",

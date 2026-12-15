@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "astro-blog",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/astro-blog/1.0.0/astro-blog.zip",
+  "sha256": "f4dc95d7b391ae903c728d59e7d2784250bd4d7323b53c01ca79ca2af614f425",
+  "archiveSize": 55513,
+  "uncompressedSize": 240274,
+  "fileCount": 16,
+  "files": [
+    {
+      "path": "astro.config.mjs",
+      "size": 354
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 231287
+    },
+    {
+      "path": "package.json",
+      "size": 349
+    },
+    {
+      "path": "README.md",
+      "size": 302
+    },
+    {
+      "path": "src/content.config.ts",
+      "size": 442
+    },
+    {
+      "path": "src/content/blog/interactive-mdx-guide.mdx",
+      "size": 525
+    },
+    {
+      "path": "src/content/blog/shipping-with-astro.md",
+      "size": 655
+    },
+    {
+      "path": "src/layouts/BaseLayout.astro",
+      "size": 780
+    },
+    {
+      "path": "src/pages/about.astro",
+      "size": 309
+    },
+    {
+      "path": "src/pages/blog/[slug].astro",
+      "size": 702
+    },
+    {
+      "path": "src/pages/blog/index.astro",
+      "size": 827
+    },
+    {
+      "path": "src/pages/index.astro",
+      "size": 942
+    },
+    {
+      "path": "src/pages/rss.xml.js",
+      "size": 494
+    },
+    {
+      "path": "src/styles/global.css",
+      "size": 1186
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 42
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

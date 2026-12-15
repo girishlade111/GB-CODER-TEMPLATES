@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "slidev-starter",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/slidev-starter/1.0.0/slidev-starter.zip",
+  "sha256": "fc8c78b1e61aa31f87048485ee0a04ac6ba5b5567dbe8fdb8b9c2716e777d513",
+  "archiveSize": 80507,
+  "uncompressedSize": 342298,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "components/Counter.vue",
+      "size": 503
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 338738
+    },
+    {
+      "path": "package.json",
+      "size": 301
+    },
+    {
+      "path": "README.md",
+      "size": 439
+    },
+    {
+      "path": "slides.md",
+      "size": 1239
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

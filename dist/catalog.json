@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalogVersion": "1.0.0",
   "repository": "girishlade111/GB-CODER-TEMPLATES",
-  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac",
-  "sourceTreeSha": "df4de128e815f8e5daab7e1dcdfb5cc3fb434a6e",
-  "commitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac",
-  "templateCount": 44,
+  "sourceCommitSha": "832e85ab04347f442bff17f0ee7e9e3e2af7d55a",
+  "sourceTreeSha": "5ffd306079f0b01efbefe1a71d3275220e02c66f",
+  "commitSha": "832e85ab04347f442bff17f0ee7e9e3e2af7d55a",
+  "templateCount": 52,
   "templates": [
     {
       "id": "egg-js",
@@ -820,6 +820,593 @@
       "sha256": "7fa21a2d45e96091e49598c281293fcb282be3bc12288a59b0d83706cb8981c3",
       "archiveSize": 42623,
       "uncompressedSize": 164169,
+      "fileCount": 9
+    },
+    {
+      "id": "astro-blog",
+      "version": "1.0.0",
+      "aliases": [
+        "astro-blog-starter"
+      ],
+      "name": "Astro Blog",
+      "title": "Astro 5 Editorial Blog (MDX + RSS)",
+      "description": "Content-first Astro 5 blog starter with typed content collections, MDX support, RSS feed, sitemap, and article metadata.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "astro",
+      "language": "TypeScript",
+      "languageVariant": "Astro 5 + MDX + RSS",
+      "variants": [
+        "Blog",
+        "Portfolio",
+        "Starlight Docs",
+        "Basics",
+        "Minimal"
+      ],
+      "variantGroup": "astro",
+      "category": "plain",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/pages/index.astro",
+      "dependencies": {
+        "@astrojs/mdx": "^4.3.14",
+        "@astrojs/rss": "^4.0.20",
+        "@astrojs/sitemap": "^3.2.1",
+        "astro": "^5.5.0"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 4321,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "astro",
+      "iconKey": "astro",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "astro",
+        "blog",
+        "mdx",
+        "rss",
+        "markdown"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Astro 5 dev server on port 4321 with content collections, MDX articles, /rss.xml feed, and noop WebContainer image service.",
+      "archivePath": "templates/astro-blog/1.0.0/astro-blog.zip",
+      "manifestPath": "templates/astro-blog/1.0.0/manifest.json",
+      "sha256": "f4dc95d7b391ae903c728d59e7d2784250bd4d7323b53c01ca79ca2af614f425",
+      "archiveSize": 55513,
+      "uncompressedSize": 240274,
+      "fileCount": 16
+    },
+    {
+      "id": "astro-portfolio",
+      "version": "1.0.0",
+      "aliases": [
+        "astro-portfolio-starter"
+      ],
+      "name": "Astro Portfolio",
+      "title": "Astro 5 Developer Portfolio",
+      "description": "Responsive Astro 5 portfolio workspace featuring home showcase, project case studies, about page, and TypeScript data models.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "astro",
+      "language": "TypeScript",
+      "languageVariant": "Astro 5 + TypeScript",
+      "variants": [
+        "Portfolio",
+        "Blog",
+        "Starlight Docs",
+        "Basics",
+        "Minimal"
+      ],
+      "variantGroup": "astro",
+      "category": "plain",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Frontend",
+        "Creative"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/pages/index.astro",
+      "dependencies": {
+        "astro": "^5.5.0"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 4321,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "astro",
+      "iconKey": "astro",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "astro",
+        "portfolio",
+        "showcase",
+        "typescript"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Astro 5 portfolio dev server on port 4321 with noop image service and responsive CSS layout.",
+      "archivePath": "templates/astro-portfolio/1.0.0/astro-portfolio.zip",
+      "manifestPath": "templates/astro-portfolio/1.0.0/manifest.json",
+      "sha256": "4cc3ff09eaecb2423073d20ffc7f18437b7b70a219e04f3923a1db7010f2e221",
+      "archiveSize": 47533,
+      "uncompressedSize": 204095,
+      "fileCount": 13
+    },
+    {
+      "id": "astro-starlight",
+      "version": "1.0.0",
+      "aliases": [
+        "starlight",
+        "starlight-docs"
+      ],
+      "name": "Astro Starlight",
+      "title": "Astro Starlight Documentation Site",
+      "description": "Astro 5 Starlight documentation starter with sidebar navigation, expressive code blocks, MDX guides, and Pagefind production search.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "astro-starlight",
+      "language": "TypeScript",
+      "languageVariant": "Astro 5 + Starlight + MDX",
+      "variants": [
+        "Starlight Docs"
+      ],
+      "variantGroup": "astro",
+      "category": "plain",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Popular",
+        "Fullstack"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/content/docs/index.mdx",
+      "dependencies": {
+        "@astrojs/starlight": "^0.34.8",
+        "astro": "^5.5.0"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 4321,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "starlight",
+      "iconKey": "starlight",
+      "badge": "Verified · WebContainer",
+      "tags": [
+        "astro",
+        "starlight",
+        "docs",
+        "mdx",
+        "pagefind"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Astro 5 + Starlight dev server on port 4321 with noop image service. Built-in Pagefind search index builds on `npm run build` (not active in dev server).",
+      "archivePath": "templates/astro-starlight/1.0.0/astro-starlight.zip",
+      "manifestPath": "templates/astro-starlight/1.0.0/manifest.json",
+      "sha256": "72f60ed5fc5a3b31bb7721f5446d016307e62c633591e6d926d148c657ab76c1",
+      "archiveSize": 56850,
+      "uncompressedSize": 255028,
+      "fileCount": 11
+    },
+    {
+      "id": "docusaurus-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "docusaurus",
+        "docusaurus-docs"
+      ],
+      "name": "Docusaurus",
+      "title": "Docusaurus 3 Documentation & Blog",
+      "description": "Docusaurus 3 starter with sidebar docs, MDX pages, TypeScript config, syntax-highlighted code blocks, and blog.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "docusaurus",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + React + MDX",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "docusaurus",
+      "category": "react",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Popular",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "react",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "docs/intro.md",
+      "dependencies": {
+        "@docusaurus/core": "3.10.2",
+        "@docusaurus/preset-classic": "3.10.2",
+        "@mdx-js/react": "^3.0.0",
+        "clsx": "^2.1.1",
+        "prism-react-renderer": "^2.4.1",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+      },
+      "devDependencies": {
+        "@docusaurus/module-type-aliases": "3.10.2",
+        "@docusaurus/types": "3.10.2",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "typescript": "^5.7.2"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 3000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "docusaurus",
+      "iconKey": "docusaurus",
+      "badge": "Verified · WebContainer",
+      "tags": [
+        "docusaurus",
+        "docs",
+        "mdx",
+        "react",
+        "blog"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Docusaurus 3 Webpack dev server on port 3000 inside WebContainer. Site search plugins (e.g. Algolia DocSearch) require external credentials and are not bundled.",
+      "archivePath": "templates/docusaurus-starter/1.0.0/docusaurus-starter.zip",
+      "manifestPath": "templates/docusaurus-starter/1.0.0/manifest.json",
+      "sha256": "49173ec2de81c7e40ceab541cc4afc296b11304138c216e19d49d9b66d1936b2",
+      "archiveSize": 141427,
+      "uncompressedSize": 696398,
+      "fileCount": 14
+    },
+    {
+      "id": "eleventy-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "eleventy",
+        "11ty"
+      ],
+      "name": "Eleventy (11ty)",
+      "title": "Eleventy 3 Static Site & Blog",
+      "description": "Zero-client-JS Eleventy 3 starter with Nunjucks layouts, Markdown blog collections, and live reload server.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "eleventy",
+      "language": "JavaScript",
+      "languageVariant": "JavaScript + Nunjucks + Markdown",
+      "variants": [
+        "JavaScript"
+      ],
+      "variantGroup": "eleventy",
+      "category": "plain",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/index.md",
+      "dependencies": {},
+      "devDependencies": {
+        "@11ty/eleventy": "^3.1.8"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 8080,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "eleventy",
+      "iconKey": "eleventy",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "eleventy",
+        "11ty",
+        "markdown",
+        "nunjucks",
+        "blog",
+        "docs"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Eleventy 3 dev server on port 8080 inside WebContainer with live template reload.",
+      "archivePath": "templates/eleventy-starter/1.0.0/eleventy-starter.zip",
+      "manifestPath": "templates/eleventy-starter/1.0.0/manifest.json",
+      "sha256": "7d2e05cd52f380f2f59bf3bc939bf1a4632146e6e2e0d94f194a74c92b72da82",
+      "archiveSize": 18582,
+      "uncompressedSize": 63162,
+      "fileCount": 11
+    },
+    {
+      "id": "ladle-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "ladle",
+        "ladle-stories"
+      ],
+      "name": "Ladle",
+      "title": "Ladle React Component Workbench",
+      "description": "Fast React component story explorer powered by Ladle and Vite with interactive controls and reusable TypeScript components.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "ladle",
+      "language": "TypeScript",
+      "languageVariant": "React 19 + TypeScript + Ladle",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "ladle",
+      "category": "react",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "react",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/components/Button.stories.tsx",
+      "dependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+      },
+      "devDependencies": {
+        "@ladle/react": "^5.1.1",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "typescript": "^5.7.2"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 61000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "ladle",
+      "iconKey": "ladle",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "ladle",
+        "stories",
+        "react",
+        "components",
+        "design-system"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Ladle Vite workbench on port 61000 inside WebContainer for authoring isolated React component stories.",
+      "archivePath": "templates/ladle-starter/1.0.0/ladle-starter.zip",
+      "manifestPath": "templates/ladle-starter/1.0.0/manifest.json",
+      "sha256": "c10c02acb49cde9f2312b2b1edebbce0ce19a450da8a768f07805ca5d0246f9c",
+      "archiveSize": 57094,
+      "uncompressedSize": 256965,
+      "fileCount": 10
+    },
+    {
+      "id": "slidev-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "slidev",
+        "slides"
+      ],
+      "name": "Slidev",
+      "title": "Slidev Presentation Deck (Markdown + Vue)",
+      "description": "Developer presentation starter powered by Slidev with transitions, syntax-highlighted code blocks, Vue interactive slides, and presenter navigation.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "slidev",
+      "language": "Markdown",
+      "languageVariant": "Markdown + Vue 3 (Slidev)",
+      "variants": [
+        "Markdown + Vue"
+      ],
+      "variantGroup": "slidev",
+      "category": "vue",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Popular",
+        "Creative"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "vue",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "slides.md",
+      "dependencies": {
+        "@slidev/cli": "^51.8.2",
+        "@slidev/theme-default": "^0.25.0",
+        "vue": "^3.5.13"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 3030,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "slidev",
+      "iconKey": "slidev",
+      "badge": "Verified · WebContainer",
+      "tags": [
+        "slidev",
+        "slides",
+        "presentation",
+        "markdown",
+        "vue"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs Slidev dev server on port 3030 inside WebContainer. PDF/PNG export via Playwright requires a headless Chromium binary outside the browser sandbox.",
+      "archivePath": "templates/slidev-starter/1.0.0/slidev-starter.zip",
+      "manifestPath": "templates/slidev-starter/1.0.0/manifest.json",
+      "sha256": "fc8c78b1e61aa31f87048485ee0a04ac6ba5b5567dbe8fdb8b9c2716e777d513",
+      "archiveSize": 80507,
+      "uncompressedSize": 342298,
+      "fileCount": 6
+    },
+    {
+      "id": "vitepress-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "vitepress",
+        "vitepress-docs"
+      ],
+      "name": "VitePress",
+      "title": "VitePress Documentation Site (Vue + Vite)",
+      "description": "VitePress starter with sidebar navigation, Markdown extensions, code highlighting, and built-in local search.",
+      "kind": "starter",
+      "domain": "docs-blogs-slides",
+      "framework": "vitepress",
+      "language": "Markdown",
+      "languageVariant": "Markdown + Vue 3 + VitePress",
+      "variants": [
+        "Markdown + Vue"
+      ],
+      "variantGroup": "vitepress",
+      "category": "vue",
+      "categories": [
+        "Docs/Blogs/Slides",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "vue",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "docs/index.md",
+      "dependencies": {},
+      "devDependencies": {
+        "vitepress": "^1.6.4",
+        "vue": "^3.5.13"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 5173,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "vitepress",
+      "iconKey": "vitepress",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "vitepress",
+        "vue",
+        "docs",
+        "markdown",
+        "vite"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs VitePress Vite dev server on port 5173 inside WebContainer with native local MiniSearch enabled.",
+      "archivePath": "templates/vitepress-starter/1.0.0/vitepress-starter.zip",
+      "manifestPath": "templates/vitepress-starter/1.0.0/manifest.json",
+      "sha256": "b76f4ca3630116586d3ea8b18995d03790a84524e87a95563e43e6301eacbd14",
+      "archiveSize": 22520,
+      "uncompressedSize": 92740,
       "fileCount": 9
     },
     {
@@ -2673,7 +3260,8 @@
       "category": "plain",
       "categories": [
         "Fullstack",
-        "Vanilla"
+        "Vanilla",
+        "Docs/Blogs/Slides"
       ],
       "difficulty": "advanced",
       "author": "GB Coder",

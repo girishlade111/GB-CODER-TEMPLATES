@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "ladle-starter",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/ladle-starter/1.0.0/ladle-starter.zip",
+  "sha256": "c10c02acb49cde9f2312b2b1edebbce0ce19a450da8a768f07805ca5d0246f9c",
+  "archiveSize": 57094,
+  "uncompressedSize": 256965,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": ".ladle/config.mjs",
+      "size": 154
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 251074
+    },
+    {
+      "path": "package.json",
+      "size": 454
+    },
+    {
+      "path": "README.md",
+      "size": 259
+    },
+    {
+      "path": "src/components/Badge.stories.tsx",
+      "size": 1049
+    },
+    {
+      "path": "src/components/Badge.tsx",
+      "size": 831
+    },
+    {
+      "path": "src/components/Button.stories.tsx",
+      "size": 791
+    },
+    {
+      "path": "src/components/Button.tsx",
+      "size": 1050
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 225
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

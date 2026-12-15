@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "astro-starlight",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/astro-starlight/1.0.0/astro-starlight.zip",
+  "sha256": "72f60ed5fc5a3b31bb7721f5446d016307e62c633591e6d926d148c657ab76c1",
+  "archiveSize": 56850,
+  "uncompressedSize": 255028,
+  "fileCount": 11,
+  "files": [
+    {
+      "path": "astro.config.mjs",
+      "size": 771
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 249668
+    },
+    {
+      "path": "package.json",
+      "size": 295
+    },
+    {
+      "path": "README.md",
+      "size": 372
+    },
+    {
+      "path": "src/content.config.ts",
+      "size": 281
+    },
+    {
+      "path": "src/content/docs/guides/components-and-code.mdx",
+      "size": 447
+    },
+    {
+      "path": "src/content/docs/guides/getting-started.md",
+      "size": 493
+    },
+    {
+      "path": "src/content/docs/index.mdx",
+      "size": 1157
+    },
+    {
+      "path": "src/content/docs/reference/configuration.md",
+      "size": 424
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 42
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}

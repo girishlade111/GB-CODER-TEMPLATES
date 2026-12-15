@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "vitepress-starter",
+  "version": "1.0.0",
+  "domain": "docs-blogs-slides",
+  "archivePath": "templates/vitepress-starter/1.0.0/vitepress-starter.zip",
+  "sha256": "b76f4ca3630116586d3ea8b18995d03790a84524e87a95563e43e6301eacbd14",
+  "archiveSize": 22520,
+  "uncompressedSize": 92740,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "docs/.vitepress/config.mts",
+      "size": 746
+    },
+    {
+      "path": "docs/guide/getting-started.md",
+      "size": 301
+    },
+    {
+      "path": "docs/guide/markdown-features.md",
+      "size": 331
+    },
+    {
+      "path": "docs/index.md",
+      "size": 765
+    },
+    {
+      "path": "docs/reference/api.md",
+      "size": 253
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 88610
+    },
+    {
+      "path": "package.json",
+      "size": 323
+    },
+    {
+      "path": "README.md",
+      "size": 333
+    }
+  ],
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac"
+}
