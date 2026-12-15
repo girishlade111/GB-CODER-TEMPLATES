@@ -1,0 +1,9 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+  <ActionBar title="NativeScript TS" />
+  <StackLayout class="card">
+    <Label text="NativeScript Mobile (TS)" class="h2" />
+    <Label text="{{ message }}" textWrap="true" />
+    <Button text="Increment Counter" tap="{{ onTap }}" class="btn-primary" />
+    <Button text="Open Details" tap="{{ onOpenDetails }}" />
+  </StackLayout>
+</Page>

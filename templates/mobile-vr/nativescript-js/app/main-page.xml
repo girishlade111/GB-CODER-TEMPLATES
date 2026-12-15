@@ -1,0 +1,16 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+  <ActionBar title="NativeScript JS" />
+  <ScrollView>
+    <StackLayout class="card">
+      <Label text="NativeScript Mobile (JS)" class="h2" />
+      <Label text="{{ message }}" textWrap="true" />
+      <Button text="Increment Native State" tap="{{ onTap }}" class="btn-primary" />
+      <Button text="Navigate to Details" tap="{{ onOpenDetails }}" />
+      <ListView items="{{ items }}" height="160">
+        <ListView.itemTemplate>
+          <Label text="{{ $value }}" padding="8" />
+        </ListView.itemTemplate>
+      </ListView>
+    </StackLayout>
+  </ScrollView>
+</Page>

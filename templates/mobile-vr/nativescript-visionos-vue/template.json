@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-visionos-vue",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision-vue"
+  ],
+  "name": "NativeScript + visionOS (Vue 3)",
+  "title": "NativeScript visionOS (Vue 3)",
+  "description": "NativeScript 9 + @nativescript/visionos + Vue 3 starter with SwiftUI window scenes, $navigateTo routing, and spatial UI styling.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + Vue 3",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/components/Home.vue",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "vue",
+    "vue3",
+    "spatial",
+    "vision-pro",
+    "vr"
+  ],
+  "runtimeNotes": "Native Apple visionOS Vue 3 project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

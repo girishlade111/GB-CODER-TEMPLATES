@@ -1,0 +1,60 @@
+{
+  "id": "nativescript-visionos-react",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision-react"
+  ],
+  "name": "NativeScript + visionOS (React)",
+  "title": "NativeScript visionOS (React)",
+  "description": "NativeScript 9 + @nativescript/visionos + react-nativescript starter with spatial SwiftUI lifecycle and React navigation.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + React",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "react",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/components/SpatialHome.tsx",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "react",
+    "spatial",
+    "vision-pro",
+    "vr"
+  ],
+  "runtimeNotes": "Native Apple visionOS React project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-vue",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vue",
+    "nativescript-vue3"
+  ],
+  "name": "NativeScript (Vue 3)",
+  "title": "NativeScript Mobile (Vue 3)",
+  "description": "NativeScript 9 + Vue 3 starter using nativescript-vue 3.1, <script setup>, $navigateTo routing, and reactive composable state.",
+  "kind": "starter",
+  "framework": "nativescript",
+  "language": "TypeScript",
+  "languageVariant": "NativeScript 9 + Vue 3",
+  "variants": [
+    "JavaScript",
+    "TypeScript",
+    "Angular",
+    "Vue",
+    "Svelte",
+    "React"
+  ],
+  "variantGroup": "nativescript-mobile",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "vue",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/components/Home.vue",
+  "icon": "nativescript",
+  "iconKey": "nativescript",
+  "badge": "Native Only · Vue 3",
+  "tags": [
+    "nativescript",
+    "vue",
+    "vue3",
+    "mobile",
+    "android",
+    "ios"
+  ],
+  "runtimeNotes": "Native mobile Vue 3 project (Edit-Only in browser). Requires local NativeScript CLI, Android SDK, or macOS + Xcode.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

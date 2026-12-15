@@ -1,0 +1,7 @@
+<ActionBar title="NativeScript Angular"></ActionBar>
+<StackLayout padding="16">
+  <Label text="NativeScript + Angular" class="h2"></Label>
+  <Label [text]="'Count: ' + (state.count$ | async)"></Label>
+  <Button text="Increment State" (tap)="state.increment()" class="btn-primary"></Button>
+  <Button text="Go to Details" (tap)="openDetails()"></Button>
+</StackLayout>

@@ -1,0 +1,12 @@
+Apache License 2.0 / MIT License
+
+Starter application code in this template is licensed under the MIT License.
+NativeScript Core (@nativescript/core), @nativescript/visionos, and @nativescript/webpack
+are licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+Framework integrations:
+- @nativescript/angular: MIT License
+- nativescript-vue: MIT License
+- @nativescript-community/svelte-native: MIT License
+- react-nativescript: MIT License
+- @nativescript-community/solid-js: MIT License

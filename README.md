@@ -10,7 +10,7 @@ Official external template repository for [GB Coder](https://github.com/girishla
 - `templates/fullstack/` - Reserved for Fullstack runtimes (Phase 15+)
 - `templates/docs-blogs-slides/` - Reserved for Docs, Blogs & Slides generators (Phase 16+)
 - `templates/creative/` - Creative, 3D, video, and motion starters (TresJS Vue, Remotion React TS, GSAP React/Vue/Svelte/Next.js/Nuxt 3/SvelteKit)
-- `templates/mobile-vr/` - Reserved for Mobile & WebXR templates (Phase 17+)
+- `templates/mobile-vr/` - NativeScript Mobile (JS, TS, Angular, Vue, Svelte, React) & visionOS (TS, Angular, React, SolidJS, Svelte, Vue) starters
 - `templates/native/` - Reserved for Native & WASM templates (Phase 18+)
 - `templates/websites/` - Reserved for migrated Ready-Made Website ZIP archives (Phase 14+)
 - `dist/` - Versioned static ZIP artifacts (`templates/<id>/<version>/<id>.zip`) and `catalog.json` with SHA-256 digests and archive byte sizes

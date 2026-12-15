@@ -1,0 +1,7 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+  <ActionBar title="Spatial Window Detail" />
+  <StackLayout class="spatial-panel">
+    <Label text="{{ detailText }}" textWrap="true" />
+    <Button text="Return to Main Window" tap="onBack" class="btn-spatial" />
+  </StackLayout>
+</Page>

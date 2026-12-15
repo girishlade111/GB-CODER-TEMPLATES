@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-ts",
+    "nativescript-typescript"
+  ],
+  "name": "NativeScript (TypeScript)",
+  "title": "NativeScript Mobile (TypeScript)",
+  "description": "NativeScript 9 TypeScript starter with typed Observable view models, XML layouts, Frame navigation, and native Android/iOS config.",
+  "kind": "starter",
+  "framework": "nativescript",
+  "language": "TypeScript",
+  "languageVariant": "NativeScript 9 + TypeScript",
+  "variants": [
+    "JavaScript",
+    "TypeScript",
+    "Angular",
+    "Vue",
+    "Svelte",
+    "React"
+  ],
+  "variantGroup": "nativescript-mobile",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main-page.ts",
+  "icon": "nativescript",
+  "iconKey": "nativescript",
+  "badge": "Native Only · Mobile",
+  "tags": [
+    "nativescript",
+    "mobile",
+    "android",
+    "ios",
+    "typescript",
+    "xml"
+  ],
+  "runtimeNotes": "Native mobile project (Edit-Only in browser). Requires local NativeScript CLI, Android SDK (JDK + API 23+), or macOS + Xcode for native builds and simulators.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

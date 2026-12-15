@@ -1,0 +1,9 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+  <ActionBar title="Detail Route">
+    <NavigationButton text="Back" />
+  </ActionBar>
+  <StackLayout class="card">
+    <Label text="{{ detailText }}" textWrap="true" />
+    <Button text="Go Back" tap="onGoBack" class="btn-primary" />
+  </StackLayout>
+</Page>

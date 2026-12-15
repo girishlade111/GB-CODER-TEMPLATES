@@ -1,0 +1,9 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo">
+  <ActionBar title="visionOS Spatial TS" />
+  <StackLayout class="spatial-panel">
+    <Label text="Apple Vision Pro · NativeScript" class="h2" />
+    <Label text="{{ statusText }}" textWrap="true" />
+    <Button text="Cycle Spatial Depth" tap="{{ toggleElevation }}" class="btn-spatial" />
+    <Button text="Inspect Spatial Scene" tap="{{ openSpatialModule }}" />
+  </StackLayout>
+</Page>

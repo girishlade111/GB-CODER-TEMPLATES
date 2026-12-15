@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-visionos-solid",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision-solid"
+  ],
+  "name": "NativeScript + visionOS (SolidJS)",
+  "title": "NativeScript visionOS (SolidJS)",
+  "description": "NativeScript 9 + @nativescript/visionos + @nativescript-community/solid-js starter with dominative elements, Solid signals, and spatial SwiftUI scenes.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + SolidJS",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/routes/home.tsx",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "solid",
+    "solidjs",
+    "dominative",
+    "spatial",
+    "vr"
+  ],
+  "runtimeNotes": "Native Apple visionOS SolidJS project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

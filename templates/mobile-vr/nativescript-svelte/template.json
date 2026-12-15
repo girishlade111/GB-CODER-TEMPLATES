@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-svelte",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-svelte",
+    "svelte-native"
+  ],
+  "name": "NativeScript (Svelte)",
+  "title": "NativeScript Mobile (Svelte Native)",
+  "description": "NativeScript mobile starter powered by @nativescript-community/svelte-native with Svelte stores, native UI tags, and screen navigation.",
+  "kind": "starter",
+  "framework": "nativescript",
+  "language": "TypeScript",
+  "languageVariant": "NativeScript + Svelte Native",
+  "variants": [
+    "JavaScript",
+    "TypeScript",
+    "Angular",
+    "Vue",
+    "Svelte",
+    "React"
+  ],
+  "variantGroup": "nativescript-mobile",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/App.svelte",
+  "icon": "nativescript",
+  "iconKey": "nativescript",
+  "badge": "Native Only · Svelte",
+  "tags": [
+    "nativescript",
+    "svelte",
+    "svelte-native",
+    "mobile",
+    "android",
+    "ios"
+  ],
+  "runtimeNotes": "Native mobile Svelte Native project (Edit-Only in browser). Requires local NativeScript CLI, Android SDK, or macOS + Xcode.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

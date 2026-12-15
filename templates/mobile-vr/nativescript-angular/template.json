@@ -1,0 +1,62 @@
+{
+  "id": "nativescript-angular",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-ng",
+    "ns-angular",
+    "nativescript-ng"
+  ],
+  "name": "NativeScript (Angular)",
+  "title": "NativeScript Mobile (Angular)",
+  "description": "NativeScript 9 + Angular mobile starter with NativeScriptRouterModule, DI state service, and native iOS/Android views.",
+  "kind": "starter",
+  "framework": "nativescript",
+  "language": "TypeScript",
+  "languageVariant": "NativeScript 9 + Angular",
+  "variants": [
+    "JavaScript",
+    "TypeScript",
+    "Angular",
+    "Vue",
+    "Svelte",
+    "React"
+  ],
+  "variantGroup": "nativescript-mobile",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/app/home/home.component.ts",
+  "icon": "nativescript",
+  "iconKey": "nativescript",
+  "badge": "Native Only · Angular",
+  "tags": [
+    "nativescript",
+    "angular",
+    "mobile",
+    "android",
+    "ios",
+    "typescript"
+  ],
+  "runtimeNotes": "Native mobile Angular project (Edit-Only in browser). Requires local NativeScript CLI, Android SDK, or macOS + Xcode.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

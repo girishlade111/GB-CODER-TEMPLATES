@@ -1,0 +1,60 @@
+{
+  "id": "nativescript-visionos-svelte",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision-svelte"
+  ],
+  "name": "NativeScript + visionOS (Svelte)",
+  "title": "NativeScript visionOS (Svelte Native)",
+  "description": "NativeScript 9 + @nativescript/visionos + Svelte Native starter with SwiftUI window scenes, Svelte stores, and spatial navigation.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + Svelte",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/App.svelte",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "svelte",
+    "svelte-native",
+    "spatial",
+    "vr"
+  ],
+  "runtimeNotes": "Native Apple visionOS Svelte project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

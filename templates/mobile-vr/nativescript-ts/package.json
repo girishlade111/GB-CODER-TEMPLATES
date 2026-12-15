@@ -1,0 +1,20 @@
+{
+  "name": "gb-nativescript-ts",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/app.ts",
+  "scripts": {
+    "android": "ns run android",
+    "ios": "ns run ios",
+    "preview": "ns preview"
+  },
+  "dependencies": {
+    "@nativescript/core": "~9.1.0",
+    "@nativescript/theme": "^3.1.0"
+  },
+  "devDependencies": {
+    "@nativescript/types": "~9.0.0",
+    "@nativescript/webpack": "~5.0.25",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "nativescript-visionos-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision",
+    "ns-visionos",
+    "nativescript-visionos"
+  ],
+  "name": "NativeScript + visionOS (TypeScript)",
+  "title": "NativeScript visionOS (TypeScript)",
+  "description": "NativeScript 9 + @nativescript/visionos TypeScript starter with SwiftUI NativeScriptApp lifecycle, spatial window scenes, and glassmorphic layout.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + TypeScript",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main-page.ts",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "vision-pro",
+    "spatial",
+    "swiftui",
+    "vr",
+    "typescript"
+  ],
+  "runtimeNotes": "Native Apple visionOS project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, Vision Pro Simulator, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

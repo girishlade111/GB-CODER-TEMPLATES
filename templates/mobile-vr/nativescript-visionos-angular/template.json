@@ -1,0 +1,61 @@
+{
+  "id": "nativescript-visionos-angular",
+  "version": "1.0.0",
+  "aliases": [
+    "ns-vision-ng",
+    "nativescript-visionos-ng"
+  ],
+  "name": "NativeScript + visionOS (Angular)",
+  "title": "NativeScript visionOS (Angular)",
+  "description": "NativeScript 9 + @nativescript/visionos + Angular starter with spatial SwiftUI lifecycle, router navigation, and reactive RxJS state.",
+  "kind": "starter",
+  "framework": "nativescript-visionos",
+  "language": "TypeScript",
+  "languageVariant": "visionOS + Angular",
+  "variants": [
+    "TypeScript",
+    "Angular",
+    "React",
+    "SolidJS",
+    "Svelte",
+    "Vue"
+  ],
+  "variantGroup": "nativescript-visionos",
+  "category": "plain",
+  "categories": [
+    "Mobile/VR"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "Apache-2.0 / MIT",
+  "supportStatus": "native_only",
+  "verificationStatus": "unsupported",
+  "runtimeType": "native-toolchain",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/app/spatial/spatial.component.ts",
+  "icon": "visionos",
+  "iconKey": "visionos",
+  "badge": "Native Only · visionOS",
+  "tags": [
+    "nativescript",
+    "visionos",
+    "angular",
+    "spatial",
+    "vision-pro",
+    "vr"
+  ],
+  "runtimeNotes": "Native Apple visionOS Angular project (Edit-Only in browser). Requires macOS, Xcode 15.2+, visionOS SDK, and NativeScript CLI 8.7+ (`ns run vision --no-hmr`).",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": null,
+    "executionKind": "unsupported",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

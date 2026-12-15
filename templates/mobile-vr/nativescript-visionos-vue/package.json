@@ -1,0 +1,21 @@
+{
+  "name": "gb-nativescript-visionos-vue",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/app.ts",
+  "scripts": {
+    "visionos": "ns run vision --no-hmr",
+    "preview": "ns preview"
+  },
+  "dependencies": {
+    "@nativescript/core": "~9.1.0",
+    "@nativescript/visionos": "~9.1.1",
+    "nativescript-vue": "^3.1.2"
+  },
+  "devDependencies": {
+    "@nativescript/types": "~9.0.0",
+    "@nativescript/webpack": "~5.0.25",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.7.2"
+  }
+}
