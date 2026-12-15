@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "gsap-react",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/gsap-react/1.0.0/gsap-react.zip",
+  "sha256": "80545b3952831a46090e4d9ee9b64fc368e9c1f17f7eb1a6d323114f3da48ed0",
+  "archiveSize": 18852,
+  "uncompressedSize": 72021,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 313
+    },
+    {
+      "path": "LICENSE",
+      "size": 1237
+    },
+    {
+      "path": "package-lock.json",
+      "size": 60006
+    },
+    {
+      "path": "package.json",
+      "size": 541
+    },
+    {
+      "path": "README.md",
+      "size": 263
+    },
+    {
+      "path": "src/App.tsx",
+      "size": 6015
+    },
+    {
+      "path": "src/index.css",
+      "size": 2768
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 285
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 408
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 185
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "4d321f20b45569ac7321fcb8a6f869a18adcab87"
+}

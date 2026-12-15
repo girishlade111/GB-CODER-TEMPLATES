@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "gsap-nuxt",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/gsap-nuxt/1.0.0/gsap-nuxt.zip",
+  "sha256": "e4cd17284b99eecb1106d10993250b2f60eeea7fc40d77b5d7d3f1715eb21c6b",
+  "archiveSize": 85146,
+  "uncompressedSize": 371377,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "app.vue",
+      "size": 371
+    },
+    {
+      "path": "LICENSE",
+      "size": 1224
+    },
+    {
+      "path": "nuxt.config.ts",
+      "size": 162
+    },
+    {
+      "path": "package-lock.json",
+      "size": 361054
+    },
+    {
+      "path": "package.json",
+      "size": 364
+    },
+    {
+      "path": "pages/index.vue",
+      "size": 7772
+    },
+    {
+      "path": "README.md",
+      "size": 271
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 159
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "9dc7bebd66f7811ed69628527b6eb3bda0c535b6"
+}

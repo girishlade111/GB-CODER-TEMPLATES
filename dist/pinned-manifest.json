@@ -91,6 +91,70 @@
       "verificationStatus": "experimental"
     },
     {
+      "id": "gsap-nextjs",
+      "version": "1.0.0",
+      "sha256": "b17890f08812c7237237a57290ddc1d68f835fe3fe946af7db41736498379ff8",
+      "archiveSize": 13621,
+      "archivePath": "templates/gsap-nextjs/1.0.0/gsap-nextjs.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "gsap-nuxt",
+      "version": "1.0.0",
+      "sha256": "e4cd17284b99eecb1106d10993250b2f60eeea7fc40d77b5d7d3f1715eb21c6b",
+      "archiveSize": 85146,
+      "archivePath": "templates/gsap-nuxt/1.0.0/gsap-nuxt.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "gsap-react",
+      "version": "1.0.0",
+      "sha256": "80545b3952831a46090e4d9ee9b64fc368e9c1f17f7eb1a6d323114f3da48ed0",
+      "archiveSize": 18852,
+      "archivePath": "templates/gsap-react/1.0.0/gsap-react.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "gsap-svelte",
+      "version": "1.0.0",
+      "sha256": "06fdb55657f35c0e175125432d10e9442a950ecd9d908a832a88e0edeb4b8660",
+      "archiveSize": 14983,
+      "archivePath": "templates/gsap-svelte/1.0.0/gsap-svelte.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "gsap-sveltekit",
+      "version": "1.0.0",
+      "sha256": "24b73ba40c22c11362f9218a3212592d5cc2215efb75da083596f44519fe1710",
+      "archiveSize": 16242,
+      "archivePath": "templates/gsap-sveltekit/1.0.0/gsap-sveltekit.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "gsap-vue",
+      "version": "1.0.0",
+      "sha256": "d50ea2eca854cc9376e22869f3e14a61c97cbb65bf91922638402ad24d82babf",
+      "archiveSize": 14492,
+      "archivePath": "templates/gsap-vue/1.0.0/gsap-vue.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "remotion-react-ts",
+      "version": "1.0.0",
+      "sha256": "90ad9377b2036483ea9a75f06a3137c76949967c29a22a4e65ae0c69f6f7119e",
+      "archiveSize": 22175,
+      "archivePath": "templates/remotion-react-ts/1.0.0/remotion-react-ts.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tresjs-vue",
+      "version": "1.0.0",
+      "sha256": "d0a1519b6d289f2c08457c76ad55e147894f31ba832c5e6b5d1e967a276f0a46",
+      "archiveSize": 19558,
+      "archivePath": "templates/tresjs-vue/1.0.0/tresjs-vue.zip",
+      "verificationStatus": "verified"
+    },
+    {
       "id": "astro-blog",
       "version": "1.0.0",
       "sha256": "f4dc95d7b391ae903c728d59e7d2784250bd4d7323b53c01ca79ca2af614f425",

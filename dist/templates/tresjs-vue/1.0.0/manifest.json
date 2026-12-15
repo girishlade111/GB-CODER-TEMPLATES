@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "tresjs-vue",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/tresjs-vue/1.0.0/tresjs-vue.zip",
+  "sha256": "d0a1519b6d289f2c08457c76ad55e147894f31ba832c5e6b5d1e967a276f0a46",
+  "archiveSize": 19558,
+  "uncompressedSize": 69054,
+  "fileCount": 12,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 307
+    },
+    {
+      "path": "LICENSE",
+      "size": 1202
+    },
+    {
+      "path": "package-lock.json",
+      "size": 53959
+    },
+    {
+      "path": "package.json",
+      "size": 496
+    },
+    {
+      "path": "README.md",
+      "size": 543
+    },
+    {
+      "path": "src/App.vue",
+      "size": 6299
+    },
+    {
+      "path": "src/components/SceneContent.vue",
+      "size": 2816
+    },
+    {
+      "path": "src/env.d.ts",
+      "size": 231
+    },
+    {
+      "path": "src/main.ts",
+      "size": 115
+    },
+    {
+      "path": "src/style.css",
+      "size": 2430
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 371
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 285
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "8f06ab0eacd78a43f5f073e24f75f858a7d36f77"
+}

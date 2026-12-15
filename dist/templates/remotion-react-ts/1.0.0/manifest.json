@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "remotion-react-ts",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/remotion-react-ts/1.0.0/remotion-react-ts.zip",
+  "sha256": "90ad9377b2036483ea9a75f06a3137c76949967c29a22a4e65ae0c69f6f7119e",
+  "archiveSize": 22175,
+  "uncompressedSize": 81522,
+  "fileCount": 14,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 314
+    },
+    {
+      "path": "LICENSE",
+      "size": 1342
+    },
+    {
+      "path": "package-lock.json",
+      "size": 60168
+    },
+    {
+      "path": "package.json",
+      "size": 558
+    },
+    {
+      "path": "public/brand-badge.svg",
+      "size": 363
+    },
+    {
+      "path": "public/studio-grid.svg",
+      "size": 1002
+    },
+    {
+      "path": "README.md",
+      "size": 640
+    },
+    {
+      "path": "src/App.tsx",
+      "size": 6330
+    },
+    {
+      "path": "src/index.css",
+      "size": 2615
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 285
+    },
+    {
+      "path": "src/remotion/Root.tsx",
+      "size": 666
+    },
+    {
+      "path": "src/remotion/ShowcaseVideo.tsx",
+      "size": 6646
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 408
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 185
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "43bb6655890ab6b7806b04bb5f887767630d058e"
+}

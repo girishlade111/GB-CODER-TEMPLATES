@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "gsap-nextjs",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/gsap-nextjs/1.0.0/gsap-nextjs.zip",
+  "sha256": "b17890f08812c7237237a57290ddc1d68f835fe3fe946af7db41736498379ff8",
+  "archiveSize": 13621,
+  "uncompressedSize": 47602,
+  "fileCount": 11,
+  "files": [
+    {
+      "path": "app/components/GsapShowcase.tsx",
+      "size": 5731
+    },
+    {
+      "path": "app/globals.css",
+      "size": 2664
+    },
+    {
+      "path": "app/layout.tsx",
+      "size": 417
+    },
+    {
+      "path": "app/page.tsx",
+      "size": 180
+    },
+    {
+      "path": "LICENSE",
+      "size": 1237
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 288
+    },
+    {
+      "path": "next.config.mjs",
+      "size": 293
+    },
+    {
+      "path": "package-lock.json",
+      "size": 35324
+    },
+    {
+      "path": "package.json",
+      "size": 536
+    },
+    {
+      "path": "README.md",
+      "size": 233
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 699
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "e6c66fa9d7c1525e0737cf624affa088b1b6e54f"
+}

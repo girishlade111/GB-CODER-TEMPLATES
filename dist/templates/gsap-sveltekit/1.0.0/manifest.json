@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gsap-sveltekit",
+  "version": "1.0.0",
+  "domain": "creative",
+  "archivePath": "templates/gsap-sveltekit/1.0.0/gsap-sveltekit.zip",
+  "sha256": "24b73ba40c22c11362f9218a3212592d5cc2215efb75da083596f44519fe1710",
+  "archiveSize": 16242,
+  "uncompressedSize": 60401,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1224
+    },
+    {
+      "path": "package-lock.json",
+      "size": 48851
+    },
+    {
+      "path": "package.json",
+      "size": 490
+    },
+    {
+      "path": "README.md",
+      "size": 288
+    },
+    {
+      "path": "src/app.html",
+      "size": 348
+    },
+    {
+      "path": "src/routes/+page.svelte",
+      "size": 8409
+    },
+    {
+      "path": "svelte.config.js",
+      "size": 270
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 326
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 195
+    }
+  ],
+  "sourceCommitSha": "e80ecaf0a937faa14fab2e6f92fe02d3b97fade2",
+  "sourceTreeSha": "f93ce27ed5e7c8fec413e9e0d810a4ac85c4a971"
+}
