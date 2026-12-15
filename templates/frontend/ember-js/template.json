@@ -1,0 +1,55 @@
+{
+  "id": "ember-js",
+  "version": "1.0.0",
+  "aliases": [
+    "ember"
+  ],
+  "name": "Ember.js (JavaScript)",
+  "title": "Ember.js 5 (JavaScript)",
+  "description": "Official Ember 5 CLI starter structure with Glimmer components and routes.",
+  "kind": "starter",
+  "framework": "ember",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + Handlebars",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "ember",
+  "category": "plain",
+  "categories": [
+    "Frontend"
+  ],
+  "difficulty": "advanced",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app/app.js",
+  "icon": "ember",
+  "iconKey": "layers",
+  "badge": "Experimental",
+  "tags": [
+    "ember",
+    "emberjs",
+    "glimmer",
+    "javascript",
+    "frontend"
+  ],
+  "runtimeNotes": "Experimental: Ember CLI Broccoli builds can be heavy inside WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm start",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4200,
+    "executionKind": "dev-server",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

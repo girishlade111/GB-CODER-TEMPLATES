@@ -1,0 +1,55 @@
+{
+  "id": "qwik-js",
+  "version": "1.0.0",
+  "aliases": [
+    "qwik"
+  ],
+  "name": "Qwik (JavaScript)",
+  "title": "Qwik + Vite + JavaScript",
+  "description": "Resumable Qwik SPA starter configured for browser WebContainer execution.",
+  "kind": "starter",
+  "framework": "qwik",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + JSX",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "qwik",
+  "category": "react",
+  "categories": [
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.jsx",
+  "icon": "qwik",
+  "iconKey": "rocket",
+  "badge": "Experimental",
+  "tags": [
+    "qwik",
+    "vite",
+    "javascript",
+    "resumable",
+    "frontend"
+  ],
+  "runtimeNotes": "Experimental: uses @builder.io/qwik CSR mode with Vite in WebContainer.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

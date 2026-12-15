@@ -1,0 +1,54 @@
+{
+  "id": "ember-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "ember-typescript"
+  ],
+  "name": "Ember.js (TypeScript)",
+  "title": "Ember.js 5 (TypeScript)",
+  "description": "Official Ember 5 TypeScript application configuration with Ember CLI.",
+  "kind": "starter",
+  "framework": "ember",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Handlebars",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "ember",
+  "category": "plain",
+  "categories": [
+    "Frontend"
+  ],
+  "difficulty": "advanced",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "app/app.ts",
+  "icon": "ember",
+  "iconKey": "layers",
+  "badge": "Experimental",
+  "tags": [
+    "ember",
+    "emberjs",
+    "typescript",
+    "frontend"
+  ],
+  "runtimeNotes": "Experimental: Ember CLI with ember-cli-babel TypeScript pipeline.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm start",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 4200,
+    "executionKind": "dev-server",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

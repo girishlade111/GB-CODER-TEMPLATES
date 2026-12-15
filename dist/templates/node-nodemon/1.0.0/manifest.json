@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "node-nodemon",
+  "version": "1.0.0",
+  "domain": "vanilla",
+  "archivePath": "templates/node-nodemon/1.0.0/node-nodemon.zip",
+  "sha256": "c7af99f2877fb0370e676eb8f49ed1b9000b22eda1ea14aa97c145f6ee4680c5",
+  "archiveSize": 1810,
+  "uncompressedSize": 2334,
+  "fileCount": 4,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 256
+    },
+    {
+      "path": "README.md",
+      "size": 73
+    },
+    {
+      "path": "server.js",
+      "size": 927
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

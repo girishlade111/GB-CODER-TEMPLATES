@@ -1,0 +1,32 @@
+# GB Coder Templates
+
+Official external template repository for [GB Coder](https://github.com/girishlade111/GB-CODER-PUBLIC-ALPHA).
+
+## Monorepo Layout
+
+- `templates/frontend/` - Frontend framework starters (React TS, Vue TS, Preact, Lit, Svelte, Qwik, SolidJS, Ember, Effector, Bootstrap 5)
+- `templates/vanilla/` - Vanilla JavaScript, TypeScript, Node.js, Nodemon, Vitest, Webpack, and RxJS starters
+- `templates/backend/` - Reserved for Backend runtimes (Phase 15+)
+- `templates/fullstack/` - Reserved for Fullstack runtimes (Phase 15+)
+- `templates/docs-blogs-slides/` - Reserved for Docs, Blogs & Slides generators (Phase 16+)
+- `templates/creative/` - Reserved for Creative & Visual coding frameworks (Phase 16+)
+- `templates/mobile-vr/` - Reserved for Mobile & WebXR templates (Phase 17+)
+- `templates/native/` - Reserved for Native & WASM templates (Phase 18+)
+- `templates/websites/` - Reserved for migrated Ready-Made Website ZIP archives (Phase 14+)
+- `dist/` - Versioned static ZIP artifacts (`templates/<id>/<version>/<id>.zip`) and `catalog.json` with SHA-256 digests and archive byte sizes
+
+## Delivery Architecture
+
+Templates are served as static immutable artifacts over HTTPS with CORS/CORP headers (`raw.githubusercontent.com/<owner>/GB-CODER-TEMPLATES/<sha>/dist/...`, jsDelivr CDN, GitHub Pages, or a configured Cloudflare R2 bucket). Each template archive is downloaded individually on selection and verified against its SHA-256 digest before extraction.
+
+## Scripts
+
+```bash
+npm run validate   # Validate template manifests, IDs, aliases, path safety, and excluded artifacts
+npm run build      # Build deterministic ZIP archives, per-template manifests, checksums, and dist/catalog.json
+npm run check      # Run both validate and build
+```
+
+## License
+
+MIT unless explicitly noted in an individual template's `LICENSE` file.

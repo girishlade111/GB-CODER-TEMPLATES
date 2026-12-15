@@ -1,0 +1,56 @@
+{
+  "id": "vanilla-js",
+  "version": "1.0.0",
+  "aliases": [
+    "vite-vanilla",
+    "vanilla-javascript"
+  ],
+  "name": "Vanilla JavaScript",
+  "title": "Vanilla JS + Vite",
+  "description": "Modern ES module JavaScript workspace bundled with Vite HMR.",
+  "kind": "starter",
+  "framework": "vanilla",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript (ESM)",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "vanilla",
+  "category": "plain",
+  "categories": [
+    "Popular",
+    "Vanilla"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.js",
+  "icon": "javascript",
+  "iconKey": "file-code",
+  "badge": "Verified",
+  "tags": [
+    "vanilla",
+    "javascript",
+    "vite",
+    "esm"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer via Vite dev server.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

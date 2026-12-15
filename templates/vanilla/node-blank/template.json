@@ -1,0 +1,55 @@
+{
+  "id": "node-blank",
+  "version": "1.0.0",
+  "aliases": [
+    "nodejs-blank",
+    "node-starter"
+  ],
+  "name": "Node.js Blank",
+  "title": "Node.js Blank CLI",
+  "description": "Clean Node.js ES module entrypoint for scripts and CLI utilities.",
+  "kind": "starter",
+  "framework": "node-cli",
+  "language": "JavaScript",
+  "languageVariant": "Node.js ESM",
+  "variants": [
+    "JavaScript"
+  ],
+  "category": "plain",
+  "categories": [
+    "Vanilla",
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "cli-only",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "index.js",
+  "icon": "node",
+  "iconKey": "terminal",
+  "badge": "CLI Only",
+  "tags": [
+    "node",
+    "nodejs",
+    "cli",
+    "esm",
+    "vanilla"
+  ],
+  "runtimeNotes": "CLI-only starter without HTTP port. Run node index.js in WebContainer Terminal.",
+  "startupConfig": {
+    "requiresInstall": false,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": "node index.js",
+    "defaultPort": null,
+    "executionKind": "cli-only",
+    "autoInstall": false,
+    "autoStart": false
+  }
+}

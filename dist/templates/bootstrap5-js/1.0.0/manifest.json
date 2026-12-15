@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "bootstrap5-js",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/bootstrap5-js/1.0.0/bootstrap5-js.zip",
+  "sha256": "40f46ca37ce200808a5e5380059e3f03842029d8d5d4c56823511fc306f391f9",
+  "archiveSize": 2269,
+  "uncompressedSize": 3228,
+  "fileCount": 5,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 1069
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 331
+    },
+    {
+      "path": "README.md",
+      "size": 71
+    },
+    {
+      "path": "src/main.js",
+      "size": 679
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

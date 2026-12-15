@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "svelte-js",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/svelte-js/1.0.0/svelte-js.zip",
+  "sha256": "1f6df6b7c29586d4ce9e31714915bc7384df0f2b5f9d46d0ef832ca91e672d5d",
+  "archiveSize": 2879,
+  "uncompressedSize": 3214,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 306
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 314
+    },
+    {
+      "path": "README.md",
+      "size": 63
+    },
+    {
+      "path": "src/app.css",
+      "size": 669
+    },
+    {
+      "path": "src/App.svelte",
+      "size": 341
+    },
+    {
+      "path": "src/main.js",
+      "size": 177
+    },
+    {
+      "path": "svelte.config.js",
+      "size": 116
+    },
+    {
+      "path": "vite.config.js",
+      "size": 150
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

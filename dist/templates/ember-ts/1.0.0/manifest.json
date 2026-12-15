@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "ember-ts",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/ember-ts/1.0.0/ember-ts.zip",
+  "sha256": "35d5e972a9badc5e65aba44402e6cde9c25d475fc22e12101de4be820956a354",
+  "archiveSize": 2786,
+  "uncompressedSize": 2831,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "app/app.ts",
+      "size": 201
+    },
+    {
+      "path": "app/index.html",
+      "size": 329
+    },
+    {
+      "path": "app/templates/application.hbs",
+      "size": 188
+    },
+    {
+      "path": "config/environment.js",
+      "size": 180
+    },
+    {
+      "path": "ember-cli-build.js",
+      "size": 184
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 384
+    },
+    {
+      "path": "README.md",
+      "size": 79
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 208
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

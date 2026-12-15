@@ -1,0 +1,57 @@
+{
+  "id": "bootstrap5-js",
+  "version": "1.0.0",
+  "aliases": [
+    "bootstrap5",
+    "bootstrap"
+  ],
+  "name": "Bootstrap 5 (JavaScript)",
+  "title": "Bootstrap 5 + Vite + JavaScript",
+  "description": "Responsive Bootstrap 5.3 UI starter bundled cleanly with Vite and Popper.",
+  "kind": "starter",
+  "framework": "bootstrap",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript + CSS",
+  "variants": [
+    "JavaScript"
+  ],
+  "variantGroup": "bootstrap",
+  "category": "plain",
+  "categories": [
+    "Frontend",
+    "Vanilla"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.js",
+  "icon": "bootstrap",
+  "iconKey": "layout",
+  "badge": "Verified",
+  "tags": [
+    "bootstrap",
+    "bootstrap5",
+    "css",
+    "vite",
+    "javascript",
+    "frontend"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer using Bootstrap 5 ES modules and Vite.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "solid-js",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/solid-js/1.0.0/solid-js.zip",
+  "sha256": "e06e214b6b8436c78617eef0ed25056020095e9149aa6e047028c23e2ffebd1c",
+  "archiveSize": 2754,
+  "uncompressedSize": 3242,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 308
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 328
+    },
+    {
+      "path": "README.md",
+      "size": 61
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 510
+    },
+    {
+      "path": "src/index.css",
+      "size": 669
+    },
+    {
+      "path": "src/index.jsx",
+      "size": 143
+    },
+    {
+      "path": "vite.config.js",
+      "size": 145
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

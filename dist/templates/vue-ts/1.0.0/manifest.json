@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "vue-ts",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/vue-ts/1.0.0/vue-ts.zip",
+  "sha256": "1cfa5fb27e324fa2fb7c5ee6a421ffa72e26aab9c6a68be69e3000f5936493c9",
+  "archiveSize": 3019,
+  "uncompressedSize": 3561,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 303
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 350
+    },
+    {
+      "path": "README.md",
+      "size": 70
+    },
+    {
+      "path": "src/App.vue",
+      "size": 434
+    },
+    {
+      "path": "src/main.ts",
+      "size": 115
+    },
+    {
+      "path": "src/style.css",
+      "size": 669
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 412
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 130
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

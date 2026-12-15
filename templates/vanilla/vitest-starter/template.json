@@ -1,0 +1,54 @@
+{
+  "id": "vitest-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "vitest",
+    "vitest-ts"
+  ],
+  "name": "Vitest",
+  "title": "Vitest Unit Testing Starter",
+  "description": "Fast unit testing workspace using Vitest with TypeScript math/logic examples.",
+  "kind": "starter",
+  "framework": "vitest",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Vitest",
+  "variants": [
+    "TypeScript"
+  ],
+  "category": "plain",
+  "categories": [
+    "Vanilla"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "cli-only",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/math.test.ts",
+  "icon": "vitest",
+  "iconKey": "wrench",
+  "badge": "Test Runner",
+  "tags": [
+    "vitest",
+    "testing",
+    "unit-tests",
+    "typescript",
+    "vanilla"
+  ],
+  "runtimeNotes": "Test-runner starter without HTTP dev server. Run npm test in Terminal.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": null,
+    "buildCommand": null,
+    "testCommand": "npm test",
+    "defaultPort": null,
+    "executionKind": "test-runner",
+    "autoInstall": true,
+    "autoStart": false
+  }
+}

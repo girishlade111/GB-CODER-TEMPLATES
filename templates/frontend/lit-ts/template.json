@@ -1,0 +1,55 @@
+{
+  "id": "lit-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "lit-typescript"
+  ],
+  "name": "Lit (TypeScript)",
+  "title": "Lit 3 Web Components (TypeScript)",
+  "description": "Type-safe Lit 3 custom elements with reactive properties and Vite.",
+  "kind": "starter",
+  "framework": "lit",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + Decorators",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "lit",
+  "category": "plain",
+  "categories": [
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/my-element.ts",
+  "icon": "lit",
+  "iconKey": "blocks",
+  "badge": "Verified",
+  "tags": [
+    "lit",
+    "web-components",
+    "vite",
+    "typescript",
+    "frontend"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer using Vite esbuild decorator support.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

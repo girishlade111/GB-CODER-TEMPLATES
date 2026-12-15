@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "effector-ts",
+  "version": "1.0.0",
+  "domain": "frontend",
+  "archivePath": "templates/effector-ts/1.0.0/effector-ts.zip",
+  "sha256": "1393cd3f7577ef51c514503005a04eb195097c0139cef709734057d04406f3e7",
+  "archiveSize": 3277,
+  "uncompressedSize": 4292,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 308
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 530
+    },
+    {
+      "path": "README.md",
+      "size": 84
+    },
+    {
+      "path": "src/index.css",
+      "size": 760
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 926
+    },
+    {
+      "path": "src/model.ts",
+      "size": 238
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 232
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 136
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

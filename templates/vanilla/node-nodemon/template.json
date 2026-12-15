@@ -1,0 +1,55 @@
+{
+  "id": "node-nodemon",
+  "version": "1.0.0",
+  "aliases": [
+    "nodemon",
+    "nodejs-nodemon"
+  ],
+  "name": "Node.js + Nodemon",
+  "title": "Node.js HTTP Server + Nodemon",
+  "description": "Auto-reloading Node.js HTTP web server powered by nodemon.",
+  "kind": "starter",
+  "framework": "node-server",
+  "language": "JavaScript",
+  "languageVariant": "Node.js ESM",
+  "variants": [
+    "JavaScript"
+  ],
+  "category": "plain",
+  "categories": [
+    "Vanilla",
+    "Backend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "server.js",
+  "icon": "node",
+  "iconKey": "terminal",
+  "badge": "Web Server",
+  "tags": [
+    "node",
+    "nodemon",
+    "http",
+    "server",
+    "vanilla"
+  ],
+  "runtimeNotes": "Web server runtime: nodemon watches server.js and exposes live HTTP preview.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": false,
+    "devCommand": "npm run dev",
+    "buildCommand": null,
+    "testCommand": null,
+    "defaultPort": 3000,
+    "executionKind": "web-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

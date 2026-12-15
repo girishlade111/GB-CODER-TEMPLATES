@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "vitest-starter",
+  "version": "1.0.0",
+  "domain": "vanilla",
+  "archivePath": "templates/vitest-starter/1.0.0/vitest-starter.zip",
+  "sha256": "a338a957aba6300409429bf9ee6e68be21807bccc9af371998a04f22760dbe70",
+  "archiveSize": 1654,
+  "uncompressedSize": 1898,
+  "fileCount": 5,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package.json",
+      "size": 246
+    },
+    {
+      "path": "README.md",
+      "size": 61
+    },
+    {
+      "path": "src/math.test.ts",
+      "size": 321
+    },
+    {
+      "path": "src/math.ts",
+      "size": 192
+    }
+  ],
+  "commitSha": "e03326fd67853cdb05f8211513ca6b485b939c0b"
+}

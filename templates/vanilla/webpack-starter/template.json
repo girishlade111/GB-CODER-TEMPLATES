@@ -1,0 +1,55 @@
+{
+  "id": "webpack-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "webpack",
+    "webpack5"
+  ],
+  "name": "Webpack 5",
+  "title": "Webpack 5 + Dev Server",
+  "description": "Module bundler starter configured with Webpack 5, HtmlWebpackPlugin, and webpack-dev-server.",
+  "kind": "starter",
+  "framework": "webpack",
+  "language": "JavaScript",
+  "languageVariant": "JavaScript (CommonJS/ESM)",
+  "variants": [
+    "JavaScript"
+  ],
+  "category": "plain",
+  "categories": [
+    "Vanilla",
+    "Frontend"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/index.js",
+  "icon": "webpack",
+  "iconKey": "blocks",
+  "badge": "Verified",
+  "tags": [
+    "webpack",
+    "bundler",
+    "dev-server",
+    "javascript",
+    "vanilla"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer using webpack-dev-server.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 8080,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "rxjs-starter",
+  "version": "1.0.0",
+  "aliases": [
+    "rxjs",
+    "rxjs-ts"
+  ],
+  "name": "RxJS (TypeScript)",
+  "title": "RxJS 7 Observables + Vite",
+  "description": "Reactive programming workspace using RxJS 7 streams, operators, and Vite.",
+  "kind": "starter",
+  "framework": "rxjs",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + RxJS",
+  "variants": [
+    "TypeScript"
+  ],
+  "category": "plain",
+  "categories": [
+    "Vanilla"
+  ],
+  "difficulty": "intermediate",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.ts",
+  "icon": "rxjs",
+  "iconKey": "rocket",
+  "badge": "Verified",
+  "tags": [
+    "rxjs",
+    "reactive",
+    "observables",
+    "typescript",
+    "vite",
+    "vanilla"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer via Vite dev server.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

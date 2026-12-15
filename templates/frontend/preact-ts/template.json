@@ -1,0 +1,55 @@
+{
+  "id": "preact-ts",
+  "version": "1.0.0",
+  "aliases": [
+    "preact-typescript"
+  ],
+  "name": "Preact (TypeScript)",
+  "title": "Preact + Vite + TypeScript",
+  "description": "Type-safe Preact starter using @preact/preset-vite and TypeScript.",
+  "kind": "starter",
+  "framework": "preact",
+  "language": "TypeScript",
+  "languageVariant": "TypeScript + TSX",
+  "variants": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "variantGroup": "preact",
+  "category": "react",
+  "categories": [
+    "Frontend"
+  ],
+  "difficulty": "beginner",
+  "author": "GB Coder",
+  "license": "MIT",
+  "supportStatus": "ready",
+  "verificationStatus": "verified",
+  "runtimeType": "webcontainer",
+  "projectType": "plain",
+  "recommendedEditor": "vscode",
+  "packageManager": "npm",
+  "entry": "src/main.tsx",
+  "icon": "preact",
+  "iconKey": "atom",
+  "badge": "Verified",
+  "tags": [
+    "preact",
+    "vite",
+    "typescript",
+    "tsx",
+    "frontend"
+  ],
+  "runtimeNotes": "Runs natively in WebContainer using @preact/preset-vite.",
+  "startupConfig": {
+    "requiresInstall": true,
+    "requiresBuildStep": true,
+    "devCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "defaultPort": 5173,
+    "executionKind": "dev-server",
+    "autoInstall": true,
+    "autoStart": true
+  }
+}

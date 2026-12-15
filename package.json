@@ -1,0 +1,13 @@
+{
+  "name": "gb-coder-templates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "External monorepo template catalog and versioned ZIP artifacts for GB Coder IDE.",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate-templates.mjs",
+    "build": "node scripts/build-catalog.mjs",
+    "check": "npm run validate && npm run build"
+  }
+}
