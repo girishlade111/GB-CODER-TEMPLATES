@@ -24,8 +24,8 @@
   "difficulty": "beginner",
   "author": "GB Coder",
   "license": "MIT",
-  "supportStatus": "ready",
-  "verificationStatus": "verified",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
   "runtimeType": "webcontainer",
   "projectType": "plain",
   "recommendedEditor": "vscode",
@@ -33,7 +33,7 @@
   "entry": "src/index.tsx",
   "icon": "solid",
   "iconKey": "layers",
-  "badge": "Verified",
+  "badge": "Experimental",
   "tags": [
     "solid",
     "solidjs",
@@ -42,7 +42,7 @@
     "tsx",
     "frontend"
   ],
-  "runtimeNotes": "Runs natively in WebContainer using vite-plugin-solid.",
+  "runtimeNotes": "Experimental: configured for Vite/WebContainer execution; individual browser runtime verification pending.",
   "startupConfig": {
     "requiresInstall": true,
     "requiresBuildStep": true,

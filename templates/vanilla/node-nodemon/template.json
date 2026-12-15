@@ -23,8 +23,8 @@
   "difficulty": "beginner",
   "author": "GB Coder",
   "license": "MIT",
-  "supportStatus": "ready",
-  "verificationStatus": "verified",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
   "runtimeType": "webcontainer",
   "projectType": "plain",
   "recommendedEditor": "vscode",
@@ -32,7 +32,7 @@
   "entry": "server.js",
   "icon": "node",
   "iconKey": "terminal",
-  "badge": "Web Server",
+  "badge": "Experimental · Web Server",
   "tags": [
     "node",
     "nodemon",
@@ -40,7 +40,7 @@
     "server",
     "vanilla"
   ],
-  "runtimeNotes": "Web server runtime: nodemon watches server.js and exposes live HTTP preview.",
+  "runtimeNotes": "Experimental: configured for nodemon HTTP web server in WebContainer; individual browser runtime verification pending.",
   "startupConfig": {
     "requiresInstall": true,
     "requiresBuildStep": false,

@@ -22,8 +22,8 @@
   "difficulty": "intermediate",
   "author": "GB Coder",
   "license": "MIT",
-  "supportStatus": "ready",
-  "verificationStatus": "verified",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
   "runtimeType": "webcontainer",
   "projectType": "plain",
   "recommendedEditor": "vscode",
@@ -31,7 +31,7 @@
   "entry": "src/main.ts",
   "icon": "rxjs",
   "iconKey": "rocket",
-  "badge": "Verified",
+  "badge": "Experimental",
   "tags": [
     "rxjs",
     "reactive",
@@ -40,7 +40,7 @@
     "vite",
     "vanilla"
   ],
-  "runtimeNotes": "Runs natively in WebContainer via Vite dev server.",
+  "runtimeNotes": "Experimental: configured for Vite/WebContainer execution; individual browser runtime verification pending.",
   "startupConfig": {
     "requiresInstall": true,
     "requiresBuildStep": true,

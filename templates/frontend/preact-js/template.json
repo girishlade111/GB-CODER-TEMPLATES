@@ -23,8 +23,8 @@
   "difficulty": "beginner",
   "author": "GB Coder",
   "license": "MIT",
-  "supportStatus": "ready",
-  "verificationStatus": "verified",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
   "runtimeType": "webcontainer",
   "projectType": "plain",
   "recommendedEditor": "vscode",
@@ -32,7 +32,7 @@
   "entry": "src/main.jsx",
   "icon": "preact",
   "iconKey": "atom",
-  "badge": "Verified",
+  "badge": "Experimental",
   "tags": [
     "preact",
     "vite",
@@ -40,7 +40,7 @@
     "jsx",
     "frontend"
   ],
-  "runtimeNotes": "Runs natively in WebContainer using @preact/preset-vite.",
+  "runtimeNotes": "Experimental: configured for Vite/WebContainer execution; individual browser runtime verification pending.",
   "startupConfig": {
     "requiresInstall": true,
     "requiresBuildStep": true,

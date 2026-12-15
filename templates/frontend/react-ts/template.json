@@ -25,8 +25,8 @@
   "difficulty": "beginner",
   "author": "GB Coder",
   "license": "MIT",
-  "supportStatus": "ready",
-  "verificationStatus": "verified",
+  "supportStatus": "experimental",
+  "verificationStatus": "experimental",
   "runtimeType": "webcontainer",
   "projectType": "react",
   "recommendedEditor": "vscode",
@@ -34,7 +34,7 @@
   "entry": "src/main.tsx",
   "icon": "react",
   "iconKey": "react",
-  "badge": "TypeScript",
+  "badge": "Experimental · TypeScript",
   "tags": [
     "react",
     "vite",
@@ -43,7 +43,7 @@
     "frontend",
     "hmr"
   ],
-  "runtimeNotes": "Runs natively in WebContainer via Vite React dev server.",
+  "runtimeNotes": "Experimental: configured for Vite/WebContainer execution; individual browser runtime verification pending.",
   "startupConfig": {
     "requiresInstall": true,
     "requiresBuildStep": true,
