@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "nestjs-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/nestjs-ts/1.0.0/nestjs-ts.zip",
+  "sha256": "238189b634bfc427d1ab60144f68c37dd41a6d256c3e8dd91be8e39ef0311a1f",
+  "archiveSize": 19492,
+  "uncompressedSize": 64404,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 56618
+    },
+    {
+      "path": "package.json",
+      "size": 500
+    },
+    {
+      "path": "README.md",
+      "size": 794
+    },
+    {
+      "path": "src/app.controller.ts",
+      "size": 3031
+    },
+    {
+      "path": "src/app.module.ts",
+      "size": 249
+    },
+    {
+      "path": "src/app.service.ts",
+      "size": 1322
+    },
+    {
+      "path": "src/main.ts",
+      "size": 380
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 432
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

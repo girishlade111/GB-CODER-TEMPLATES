@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "h3-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/h3-ts/1.0.0/h3-ts.zip",
+  "sha256": "fe1cc68e1205ad3a5b5f313b0011f57465fa1688bcdaf63873b2a7214e371781",
+  "archiveSize": 8158,
+  "uncompressedSize": 26052,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 20003
+    },
+    {
+      "path": "package.json",
+      "size": 361
+    },
+    {
+      "path": "README.md",
+      "size": 615
+    },
+    {
+      "path": "src/server.ts",
+      "size": 3730
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 265
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

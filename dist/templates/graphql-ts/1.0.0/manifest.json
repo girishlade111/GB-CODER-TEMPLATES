@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "graphql-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/graphql-ts/1.0.0/graphql-ts.zip",
+  "sha256": "5f12653e19f086ff66d1eec2db27ee63349d1db519f597093f42bca21ab39fb1",
+  "archiveSize": 10753,
+  "uncompressedSize": 38958,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 31600
+    },
+    {
+      "path": "package.json",
+      "size": 402
+    },
+    {
+      "path": "README.md",
+      "size": 764
+    },
+    {
+      "path": "src/schema.ts",
+      "size": 1334
+    },
+    {
+      "path": "src/server.ts",
+      "size": 3515
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 265
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

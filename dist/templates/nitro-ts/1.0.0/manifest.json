@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "nitro-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/nitro-ts/1.0.0/nitro-ts.zip",
+  "sha256": "7fa21a2d45e96091e49598c281293fcb282be3bc12288a59b0d83706cb8981c3",
+  "archiveSize": 42623,
+  "uncompressedSize": 164169,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "nitro.config.ts",
+      "size": 94
+    },
+    {
+      "path": "package-lock.json",
+      "size": 159354
+    },
+    {
+      "path": "package.json",
+      "size": 333
+    },
+    {
+      "path": "README.md",
+      "size": 593
+    },
+    {
+      "path": "server/api/health.get.ts",
+      "size": 229
+    },
+    {
+      "path": "server/api/items.get.ts",
+      "size": 287
+    },
+    {
+      "path": "server/routes/index.ts",
+      "size": 2042
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 159
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

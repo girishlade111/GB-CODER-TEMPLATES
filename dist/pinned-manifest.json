@@ -3,6 +3,94 @@
   "catalogVersion": "1.0.0",
   "templates": [
     {
+      "id": "egg-js",
+      "version": "1.0.0",
+      "sha256": "491a6ab16560e8934d4897d85febf2423ffc49992a43d592b915696839c88578",
+      "archiveSize": 40457,
+      "archivePath": "templates/egg-js/1.0.0/egg-js.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "express-starter",
+      "version": "1.0.0",
+      "sha256": "07c8788a16ce2b00a1d40dec0617477462668fec32c5852a606488e4baad2342",
+      "archiveSize": 11826,
+      "archivePath": "templates/express-starter/1.0.0/express-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "express-ts",
+      "version": "1.0.0",
+      "sha256": "98b0472c0b45204f12c7166869ccef0d32bd8ccce154596282c7801667c3448a",
+      "archiveSize": 16568,
+      "archivePath": "templates/express-ts/1.0.0/express-ts.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "feathers-ts",
+      "version": "1.0.0",
+      "sha256": "711e545256cce6ea260396657405b067f8bfb65c9f00fd22ce56fe402cdc35ec",
+      "archiveSize": 23380,
+      "archivePath": "templates/feathers-ts/1.0.0/feathers-ts.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "graphql-ts",
+      "version": "1.0.0",
+      "sha256": "5f12653e19f086ff66d1eec2db27ee63349d1db519f597093f42bca21ab39fb1",
+      "archiveSize": 10753,
+      "archivePath": "templates/graphql-ts/1.0.0/graphql-ts.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "h3-ts",
+      "version": "1.0.0",
+      "sha256": "fe1cc68e1205ad3a5b5f313b0011f57465fa1688bcdaf63873b2a7214e371781",
+      "archiveSize": 8158,
+      "archivePath": "templates/h3-ts/1.0.0/h3-ts.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "json-graphql-server",
+      "version": "1.0.0",
+      "sha256": "4fa14c41d97c7130c77a39eaba50a2b736f8b009d2bde4aeaac2c7eca2886f33",
+      "archiveSize": 15131,
+      "archivePath": "templates/json-graphql-server/1.0.0/json-graphql-server.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "json-server",
+      "version": "1.0.0",
+      "sha256": "83b460f3c723c53fda52eb193ecb046e04886d2a6a01cb41c4c8192e16b486dd",
+      "archiveSize": 15036,
+      "archivePath": "templates/json-server/1.0.0/json-server.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "koa-js",
+      "version": "1.0.0",
+      "sha256": "bbe9b54f202d864e2ef3eba9876d91e0166756392f160839c59fe5b71d592428",
+      "archiveSize": 12255,
+      "archivePath": "templates/koa-js/1.0.0/koa-js.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "nestjs-ts",
+      "version": "1.0.0",
+      "sha256": "238189b634bfc427d1ab60144f68c37dd41a6d256c3e8dd91be8e39ef0311a1f",
+      "archiveSize": 19492,
+      "archivePath": "templates/nestjs-ts/1.0.0/nestjs-ts.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nitro-ts",
+      "version": "1.0.0",
+      "sha256": "7fa21a2d45e96091e49598c281293fcb282be3bc12288a59b0d83706cb8981c3",
+      "archiveSize": 42623,
+      "archivePath": "templates/nitro-ts/1.0.0/nitro-ts.zip",
+      "verificationStatus": "experimental"
+    },
+    {
       "id": "bootstrap5-js",
       "version": "1.0.0",
       "sha256": "40f46ca37ce200808a5e5380059e3f03842029d8d5d4c56823511fc306f391f9",

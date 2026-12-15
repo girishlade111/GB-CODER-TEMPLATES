@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "koa-js",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/koa-js/1.0.0/koa-js.zip",
+  "sha256": "bbe9b54f202d864e2ef3eba9876d91e0166756392f160839c59fe5b71d592428",
+  "archiveSize": 12255,
+  "uncompressedSize": 40400,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 34804
+    },
+    {
+      "path": "package.json",
+      "size": 317
+    },
+    {
+      "path": "README.md",
+      "size": 580
+    },
+    {
+      "path": "server.js",
+      "size": 404
+    },
+    {
+      "path": "src/router.js",
+      "size": 3217
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

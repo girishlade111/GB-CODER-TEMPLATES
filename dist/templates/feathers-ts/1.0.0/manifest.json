@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "feathers-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/feathers-ts/1.0.0/feathers-ts.zip",
+  "sha256": "711e545256cce6ea260396657405b067f8bfb65c9f00fd22ce56fe402cdc35ec",
+  "archiveSize": 23380,
+  "uncompressedSize": 88969,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 82825
+    },
+    {
+      "path": "package.json",
+      "size": 486
+    },
+    {
+      "path": "README.md",
+      "size": 686
+    },
+    {
+      "path": "src/app.ts",
+      "size": 3088
+    },
+    {
+      "path": "src/services/tasks.ts",
+      "size": 541
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 265
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

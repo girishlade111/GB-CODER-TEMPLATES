@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "express-starter",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/express-starter/1.0.0/express-starter.zip",
+  "sha256": "07c8788a16ce2b00a1d40dec0617477462668fec32c5852a606488e4baad2342",
+  "archiveSize": 11826,
+  "uncompressedSize": 37687,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 30624
+    },
+    {
+      "path": "package.json",
+      "size": 258
+    },
+    {
+      "path": "README.md",
+      "size": 725
+    },
+    {
+      "path": "server.js",
+      "size": 2987
+    },
+    {
+      "path": "src/data.js",
+      "size": 281
+    },
+    {
+      "path": "src/routes/items.js",
+      "size": 1734
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

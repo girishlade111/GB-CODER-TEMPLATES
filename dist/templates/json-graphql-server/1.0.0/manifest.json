@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "json-graphql-server",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/json-graphql-server/1.0.0/json-graphql-server.zip",
+  "sha256": "4fa14c41d97c7130c77a39eaba50a2b736f8b009d2bde4aeaac2c7eca2886f33",
+  "archiveSize": 15131,
+  "uncompressedSize": 52950,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "db.json",
+      "size": 393
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 47291
+    },
+    {
+      "path": "package.json",
+      "size": 303
+    },
+    {
+      "path": "README.md",
+      "size": 636
+    },
+    {
+      "path": "server.js",
+      "size": 3249
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

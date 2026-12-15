@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "egg-js",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/egg-js/1.0.0/egg-js.zip",
+  "sha256": "491a6ab16560e8934d4897d85febf2423ffc49992a43d592b915696839c88578",
+  "archiveSize": 40457,
+  "uncompressedSize": 153312,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "app/controller/home.js",
+      "size": 2385
+    },
+    {
+      "path": "app/controller/items.js",
+      "size": 1046
+    },
+    {
+      "path": "app/router.js",
+      "size": 285
+    },
+    {
+      "path": "config/config.default.js",
+      "size": 237
+    },
+    {
+      "path": "config/plugin.js",
+      "size": 44
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 146880
+    },
+    {
+      "path": "package.json",
+      "size": 200
+    },
+    {
+      "path": "README.md",
+      "size": 767
+    },
+    {
+      "path": "server.js",
+      "size": 390
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "express-ts",
+  "version": "1.0.0",
+  "domain": "backend",
+  "archivePath": "templates/express-ts/1.0.0/express-ts.zip",
+  "sha256": "98b0472c0b45204f12c7166869ccef0d32bd8ccce154596282c7801667c3448a",
+  "archiveSize": 16568,
+  "uncompressedSize": 59562,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 51878
+    },
+    {
+      "path": "package.json",
+      "size": 456
+    },
+    {
+      "path": "README.md",
+      "size": 661
+    },
+    {
+      "path": "src/data.ts",
+      "size": 400
+    },
+    {
+      "path": "src/routes/items.ts",
+      "size": 2043
+    },
+    {
+      "path": "src/server.ts",
+      "size": 2750
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 296
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4"
+}
