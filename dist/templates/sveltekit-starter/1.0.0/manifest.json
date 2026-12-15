@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "sveltekit-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/sveltekit-starter/1.0.0/sveltekit-starter.zip",
+  "sha256": "f9345abbbf357b6c2a499169ae010d0f1903679bb07a07d39ec0a8fbf6a22e0e",
+  "archiveSize": 15180,
+  "uncompressedSize": 54348,
+  "fileCount": 12,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 48448
+    },
+    {
+      "path": "package.json",
+      "size": 438
+    },
+    {
+      "path": "README.md",
+      "size": 219
+    },
+    {
+      "path": "src/app.html",
+      "size": 348
+    },
+    {
+      "path": "src/routes/+page.server.ts",
+      "size": 113
+    },
+    {
+      "path": "src/routes/+page.svelte",
+      "size": 2426
+    },
+    {
+      "path": "src/routes/about/+page.svelte",
+      "size": 328
+    },
+    {
+      "path": "src/routes/api/health/+server.ts",
+      "size": 203
+    },
+    {
+      "path": "svelte.config.js",
+      "size": 270
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 282
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 195
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "astro-minimal",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/astro-minimal/1.0.0/astro-minimal.zip",
+  "sha256": "4ba6a14d9e3c110c4c5d0511e1de92ef2500add3c636ff80dc62b73209d879be",
+  "archiveSize": 43896,
+  "uncompressedSize": 198173,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "astro.config.mjs",
+      "size": 215
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 195967
+    },
+    {
+      "path": "package.json",
+      "size": 278
+    },
+    {
+      "path": "README.md",
+      "size": 149
+    },
+    {
+      "path": "src/pages/index.astro",
+      "size": 444
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 42
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

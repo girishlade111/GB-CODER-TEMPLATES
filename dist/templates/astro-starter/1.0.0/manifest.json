@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "astro-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/astro-starter/1.0.0/astro-starter.zip",
+  "sha256": "85f7fa05ac12d6c3ebaeed82a413b7d4c8055bd2f8c041e71c066920a7c916a7",
+  "archiveSize": 47244,
+  "uncompressedSize": 203311,
+  "fileCount": 13,
+  "files": [
+    {
+      "path": "astro.config.mjs",
+      "size": 245
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 195945
+    },
+    {
+      "path": "package.json",
+      "size": 267
+    },
+    {
+      "path": "public/favicon.svg",
+      "size": 203
+    },
+    {
+      "path": "README.md",
+      "size": 370
+    },
+    {
+      "path": "src/components/Welcome.astro",
+      "size": 2756
+    },
+    {
+      "path": "src/layouts/Layout.astro",
+      "size": 898
+    },
+    {
+      "path": "src/pages/about.astro",
+      "size": 495
+    },
+    {
+      "path": "src/pages/api/health.json.ts",
+      "size": 344
+    },
+    {
+      "path": "src/pages/index.astro",
+      "size": 450
+    },
+    {
+      "path": "src/styles/global.css",
+      "size": 168
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 92
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

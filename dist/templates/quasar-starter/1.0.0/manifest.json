@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "quasar-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/quasar-starter/1.0.0/quasar-starter.zip",
+  "sha256": "0879a3dda808ad51750a00dd7348f8cfd087a7218f0597c6fd693b69ac47d6aa",
+  "archiveSize": 53956,
+  "uncompressedSize": 234491,
+  "fileCount": 13,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 298
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 229972
+    },
+    {
+      "path": "package.json",
+      "size": 397
+    },
+    {
+      "path": "quasar.config.ts",
+      "size": 414
+    },
+    {
+      "path": "README.md",
+      "size": 183
+    },
+    {
+      "path": "src/App.vue",
+      "size": 76
+    },
+    {
+      "path": "src/css/app.css",
+      "size": 38
+    },
+    {
+      "path": "src/layouts/MainLayout.vue",
+      "size": 429
+    },
+    {
+      "path": "src/pages/IndexPage.vue",
+      "size": 686
+    },
+    {
+      "path": "src/router/index.ts",
+      "size": 545
+    },
+    {
+      "path": "src/router/routes.ts",
+      "size": 276
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 99
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

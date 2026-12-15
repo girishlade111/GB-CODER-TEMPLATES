@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "nextjs-pages-router",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/nextjs-pages-router/1.0.0/nextjs-pages-router.zip",
+  "sha256": "c6f3325bcc9660c84031629900875447b5baf6a8bc3211eb24dd56b62176cdd6",
+  "archiveSize": 11406,
+  "uncompressedSize": 39990,
+  "fileCount": 12,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 81
+    },
+    {
+      "path": "next.config.mjs",
+      "size": 293
+    },
+    {
+      "path": "package-lock.json",
+      "size": 34511
+    },
+    {
+      "path": "package.json",
+      "size": 474
+    },
+    {
+      "path": "pages/_app.tsx",
+      "size": 182
+    },
+    {
+      "path": "pages/about.tsx",
+      "size": 312
+    },
+    {
+      "path": "pages/api/health.ts",
+      "size": 309
+    },
+    {
+      "path": "pages/index.tsx",
+      "size": 1365
+    },
+    {
+      "path": "README.md",
+      "size": 313
+    },
+    {
+      "path": "styles/globals.css",
+      "size": 603
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 469
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

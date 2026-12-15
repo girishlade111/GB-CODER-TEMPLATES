@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "remix-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/remix-starter/1.0.0/remix-starter.zip",
+  "sha256": "170fce1b9f0fd0b01ddea6dee24b57aedc2d06dc4fd921d62c2c01f2fd7cd0e1",
+  "archiveSize": 75397,
+  "uncompressedSize": 324889,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "app/root.tsx",
+      "size": 715
+    },
+    {
+      "path": "app/routes/_index.tsx",
+      "size": 1110
+    },
+    {
+      "path": "app/routes/api.health.ts",
+      "size": 181
+    },
+    {
+      "path": "app/styles.css",
+      "size": 585
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 319528
+    },
+    {
+      "path": "package.json",
+      "size": 689
+    },
+    {
+      "path": "README.md",
+      "size": 181
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 559
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 263
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

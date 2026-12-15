@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "webcontainer-api-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/webcontainer-api-starter/1.0.0/webcontainer-api-starter.zip",
+  "sha256": "74740b3b51f8f92f642789053111393f73427e24f2a8a63ae750d78baae7e29b",
+  "archiveSize": 10932,
+  "uncompressedSize": 39765,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 937
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 32620
+    },
+    {
+      "path": "package.json",
+      "size": 376
+    },
+    {
+      "path": "README.md",
+      "size": 920
+    },
+    {
+      "path": "src/main.ts",
+      "size": 2444
+    },
+    {
+      "path": "src/style.css",
+      "size": 750
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 247
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 393
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

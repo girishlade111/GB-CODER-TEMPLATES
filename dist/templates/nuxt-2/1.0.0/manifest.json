@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "nuxt-2",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/nuxt-2/1.0.0/nuxt-2.zip",
+  "sha256": "6de368436afeaa6dc6efd3097a2d6b36f8fc72b00c8be6411e058cf9922a504e",
+  "archiveSize": 146715,
+  "uncompressedSize": 659656,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "layouts/default.vue",
+      "size": 74
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "nuxt.config.js",
+      "size": 196
+    },
+    {
+      "path": "package-lock.json",
+      "size": 657278
+    },
+    {
+      "path": "package.json",
+      "size": 213
+    },
+    {
+      "path": "pages/index.vue",
+      "size": 434
+    },
+    {
+      "path": "README.md",
+      "size": 383
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

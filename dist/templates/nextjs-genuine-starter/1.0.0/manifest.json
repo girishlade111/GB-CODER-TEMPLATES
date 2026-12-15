@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "nextjs-genuine-starter",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/nextjs-genuine-starter/1.0.0/nextjs-genuine-starter.zip",
+  "sha256": "c47b3f395568dbe8ea2230d80e5cb665c50aa1d41f1fda9672e96f687913c24e",
+  "archiveSize": 12306,
+  "uncompressedSize": 42550,
+  "fileCount": 12,
+  "files": [
+    {
+      "path": "app/api/health/route.ts",
+      "size": 211
+    },
+    {
+      "path": "app/components/Counter.tsx",
+      "size": 1065
+    },
+    {
+      "path": "app/globals.css",
+      "size": 2018
+    },
+    {
+      "path": "app/layout.tsx",
+      "size": 383
+    },
+    {
+      "path": "app/page.tsx",
+      "size": 1341
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 201
+    },
+    {
+      "path": "next.config.mjs",
+      "size": 293
+    },
+    {
+      "path": "package-lock.json",
+      "size": 34487
+    },
+    {
+      "path": "package.json",
+      "size": 487
+    },
+    {
+      "path": "README.md",
+      "size": 448
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 538
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

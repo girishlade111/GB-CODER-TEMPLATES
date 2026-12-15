@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "nuxt-3",
+  "version": "1.0.0",
+  "domain": "fullstack",
+  "archivePath": "templates/nuxt-3/1.0.0/nuxt-3.zip",
+  "sha256": "70673f513e90a42c32c72fae49fa86a6985d7b5958736683e31e5adc51be9055",
+  "archiveSize": 83330,
+  "uncompressedSize": 364360,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "app.vue",
+      "size": 533
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "nuxt.config.ts",
+      "size": 162
+    },
+    {
+      "path": "package-lock.json",
+      "size": 360687
+    },
+    {
+      "path": "package.json",
+      "size": 338
+    },
+    {
+      "path": "pages/about.vue",
+      "size": 178
+    },
+    {
+      "path": "pages/index.vue",
+      "size": 876
+    },
+    {
+      "path": "README.md",
+      "size": 191
+    },
+    {
+      "path": "server/api/health.get.ts",
+      "size": 158
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 159
+    }
+  ],
+  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1"
+}

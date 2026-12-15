@@ -219,6 +219,86 @@
       "verificationStatus": "experimental"
     },
     {
+      "id": "astro-minimal",
+      "version": "1.0.0",
+      "sha256": "4ba6a14d9e3c110c4c5d0511e1de92ef2500add3c636ff80dc62b73209d879be",
+      "archiveSize": 43896,
+      "archivePath": "templates/astro-minimal/1.0.0/astro-minimal.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "astro-starter",
+      "version": "1.0.0",
+      "sha256": "85f7fa05ac12d6c3ebaeed82a413b7d4c8055bd2f8c041e71c066920a7c916a7",
+      "archiveSize": 47244,
+      "archivePath": "templates/astro-starter/1.0.0/astro-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nextjs-genuine-starter",
+      "version": "1.0.0",
+      "sha256": "c47b3f395568dbe8ea2230d80e5cb665c50aa1d41f1fda9672e96f687913c24e",
+      "archiveSize": 12306,
+      "archivePath": "templates/nextjs-genuine-starter/1.0.0/nextjs-genuine-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nextjs-pages-router",
+      "version": "1.0.0",
+      "sha256": "c6f3325bcc9660c84031629900875447b5baf6a8bc3211eb24dd56b62176cdd6",
+      "archiveSize": 11406,
+      "archivePath": "templates/nextjs-pages-router/1.0.0/nextjs-pages-router.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "nuxt-2",
+      "version": "1.0.0",
+      "sha256": "6de368436afeaa6dc6efd3097a2d6b36f8fc72b00c8be6411e058cf9922a504e",
+      "archiveSize": 146715,
+      "archivePath": "templates/nuxt-2/1.0.0/nuxt-2.zip",
+      "verificationStatus": "unsupported"
+    },
+    {
+      "id": "nuxt-3",
+      "version": "1.0.0",
+      "sha256": "70673f513e90a42c32c72fae49fa86a6985d7b5958736683e31e5adc51be9055",
+      "archiveSize": 83330,
+      "archivePath": "templates/nuxt-3/1.0.0/nuxt-3.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "quasar-starter",
+      "version": "1.0.0",
+      "sha256": "0879a3dda808ad51750a00dd7348f8cfd087a7218f0597c6fd693b69ac47d6aa",
+      "archiveSize": 53956,
+      "archivePath": "templates/quasar-starter/1.0.0/quasar-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "remix-starter",
+      "version": "1.0.0",
+      "sha256": "170fce1b9f0fd0b01ddea6dee24b57aedc2d06dc4fd921d62c2c01f2fd7cd0e1",
+      "archiveSize": 75397,
+      "archivePath": "templates/remix-starter/1.0.0/remix-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
+      "id": "sveltekit-starter",
+      "version": "1.0.0",
+      "sha256": "f9345abbbf357b6c2a499169ae010d0f1903679bb07a07d39ec0a8fbf6a22e0e",
+      "archiveSize": 15180,
+      "archivePath": "templates/sveltekit-starter/1.0.0/sveltekit-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "webcontainer-api-starter",
+      "version": "1.0.0",
+      "sha256": "74740b3b51f8f92f642789053111393f73427e24f2a8a63ae750d78baae7e29b",
+      "archiveSize": 10932,
+      "archivePath": "templates/webcontainer-api-starter/1.0.0/webcontainer-api-starter.zip",
+      "verificationStatus": "experimental"
+    },
+    {
       "id": "node-blank",
       "version": "1.0.0",
       "sha256": "bd10e226a4135f53022cecf8de531183878aaa44f6ab686ab59ac2ed13e76f24",

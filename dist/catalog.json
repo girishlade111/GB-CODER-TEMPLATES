@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalogVersion": "1.0.0",
   "repository": "girishlade111/GB-CODER-TEMPLATES",
-  "sourceCommitSha": "b1a4705887322961684a25d4942d18bfb2737ea1",
-  "sourceTreeSha": "e2431a6d678f8c22eadde69f3ba20716eb474d1b",
-  "commitSha": "b1a4705887322961684a25d4942d18bfb2737ea1",
-  "templateCount": 34,
+  "sourceCommitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac",
+  "sourceTreeSha": "df4de128e815f8e5daab7e1dcdfb5cc3fb434a6e",
+  "commitSha": "65a58c86988931a56c33b5bb6845c0b9058a0dac",
+  "templateCount": 44,
   "templates": [
     {
       "id": "egg-js",
@@ -1978,6 +1978,750 @@
       "sha256": "1cfa5fb27e324fa2fb7c5ee6a421ffa72e26aab9c6a68be69e3000f5936493c9",
       "archiveSize": 3019,
       "uncompressedSize": 3561,
+      "fileCount": 9
+    },
+    {
+      "id": "astro-minimal",
+      "version": "1.0.0",
+      "aliases": [
+        "astro-min"
+      ],
+      "name": "Astro Minimal",
+      "title": "Astro Minimal Starter",
+      "description": "Minimal Astro 5 workspace with single-page entry, TypeScript strict config, and noop image service.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "astro",
+      "language": "TypeScript",
+      "languageVariant": "Astro + TypeScript",
+      "variants": [
+        "Minimal",
+        "Basics"
+      ],
+      "variantGroup": "astro",
+      "category": "plain",
+      "categories": [
+        "Fullstack",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/pages/index.astro",
+      "dependencies": {
+        "astro": "^5.4.2"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 4321,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "astro",
+      "iconKey": "astro",
+      "badge": "Experimental · WebContainer",
+      "tags": [
+        "astro",
+        "astro-minimal",
+        "minimal",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Runs minimal Astro 5 dev server inside WebContainer on port 4321.",
+      "archivePath": "templates/astro-minimal/1.0.0/astro-minimal.zip",
+      "manifestPath": "templates/astro-minimal/1.0.0/manifest.json",
+      "sha256": "4ba6a14d9e3c110c4c5d0511e1de92ef2500add3c636ff80dc62b73209d879be",
+      "archiveSize": 43896,
+      "uncompressedSize": 198173,
+      "fileCount": 7
+    },
+    {
+      "id": "astro-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "astro",
+        "astro-basics"
+      ],
+      "name": "Astro Basics",
+      "title": "Astro Basics (Islands & SSR)",
+      "description": "Content-first Astro 5 starter with islands architecture, layouts, API JSON endpoint, and zero-JS defaults.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "astro",
+      "language": "TypeScript",
+      "languageVariant": "Astro + TypeScript",
+      "variants": [
+        "Basics",
+        "Minimal"
+      ],
+      "variantGroup": "astro",
+      "category": "plain",
+      "categories": [
+        "Popular",
+        "Fullstack",
+        "Frontend",
+        "Docs/Blogs/Slides"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/pages/index.astro",
+      "dependencies": {
+        "astro": "^5.4.2"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 4321,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "astro",
+      "iconKey": "astro",
+      "badge": "Verified · WebContainer",
+      "tags": [
+        "astro",
+        "astro-basics",
+        "islands",
+        "ssr",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Verified in browser WebContainer: runs Astro 5 dev server on port 4321 with noop image service and /api/health.json endpoint.",
+      "archivePath": "templates/astro-starter/1.0.0/astro-starter.zip",
+      "manifestPath": "templates/astro-starter/1.0.0/manifest.json",
+      "sha256": "85f7fa05ac12d6c3ebaeed82a413b7d4c8055bd2f8c041e71c066920a7c916a7",
+      "archiveSize": 47244,
+      "uncompressedSize": 203311,
+      "fileCount": 13
+    },
+    {
+      "id": "nextjs-genuine-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "nextjs-starter",
+        "nextjs",
+        "nextjs-app-router"
+      ],
+      "name": "Next.js 16 App Router",
+      "title": "Next.js 16 App Router (Node SSR)",
+      "description": "Genuine Next.js 16 App Router starter with React Server Components, Client Hydration, and Route Handlers in WebContainer.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "nextjs",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + App Router",
+      "variants": [
+        "App Router",
+        "Pages Router"
+      ],
+      "variantGroup": "nextjs",
+      "category": "nextjs",
+      "categories": [
+        "Popular",
+        "Fullstack"
+      ],
+      "difficulty": "advanced",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "react",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "app/page.tsx",
+      "dependencies": {
+        "next": "16.4.4",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "@next/swc-wasm-nodejs": "16.4.4"
+      },
+      "devDependencies": {
+        "@types/node": "^22.0.0",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "typescript": "^5.7.0"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 3000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "nextjs",
+      "iconKey": "nextjs",
+      "badge": "Verified · Node SSR",
+      "tags": [
+        "nextjs",
+        "ssr",
+        "app-router",
+        "webcontainer",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Verified in browser WebContainer: runs Next.js 16.4.4 App Router with Webpack, @next/swc-wasm-nodejs, RSC, hydration, and /api/health on port 3000.",
+      "archivePath": "templates/nextjs-genuine-starter/1.0.0/nextjs-genuine-starter.zip",
+      "manifestPath": "templates/nextjs-genuine-starter/1.0.0/manifest.json",
+      "sha256": "c47b3f395568dbe8ea2230d80e5cb665c50aa1d41f1fda9672e96f687913c24e",
+      "archiveSize": 12306,
+      "uncompressedSize": 42550,
+      "fileCount": 12
+    },
+    {
+      "id": "nextjs-pages-router",
+      "version": "1.0.0",
+      "aliases": [
+        "nextjs-pages",
+        "next-pages"
+      ],
+      "name": "Next.js 16 Pages Router",
+      "title": "Next.js 16 Pages Router (SSR & API Routes)",
+      "description": "Genuine Next.js 16 Pages Router starter with getServerSideProps, client navigation, and /api/health endpoint.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "nextjs",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + Pages Router",
+      "variants": [
+        "Pages Router",
+        "App Router"
+      ],
+      "variantGroup": "nextjs",
+      "category": "nextjs",
+      "categories": [
+        "Fullstack"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "react",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "pages/index.tsx",
+      "dependencies": {
+        "next": "16.4.4",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "@next/swc-wasm-nodejs": "16.4.4"
+      },
+      "devDependencies": {
+        "@types/node": "^22.0.0",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "typescript": "^5.7.0"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 3000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "nextjs",
+      "iconKey": "nextjs",
+      "badge": "Experimental · Pages SSR",
+      "tags": [
+        "nextjs",
+        "pages-router",
+        "ssr",
+        "api-routes",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Experimental: runs Next.js 16.4.4 Pages Router with Webpack and @next/swc-wasm-nodejs on port 3000.",
+      "archivePath": "templates/nextjs-pages-router/1.0.0/nextjs-pages-router.zip",
+      "manifestPath": "templates/nextjs-pages-router/1.0.0/manifest.json",
+      "sha256": "c6f3325bcc9660c84031629900875447b5baf6a8bc3211eb24dd56b62176cdd6",
+      "archiveSize": 11406,
+      "uncompressedSize": 39990,
+      "fileCount": 12
+    },
+    {
+      "id": "nuxt-2",
+      "version": "1.0.0",
+      "aliases": [
+        "nuxt2",
+        "nuxt-legacy"
+      ],
+      "name": "Nuxt 2 (Legacy)",
+      "title": "Nuxt 2 Legacy Reference (Edit Only)",
+      "description": "Legacy Nuxt 2 (Vue 2, EOL) template preserved for code inspection and migration to Nuxt 3. Edit-only in GB Coder.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "nuxt",
+      "language": "JavaScript",
+      "languageVariant": "JavaScript + Vue 2 (EOL)",
+      "variants": [
+        "Nuxt 2 (Legacy)",
+        "Nuxt 3"
+      ],
+      "variantGroup": "nuxt",
+      "category": "plain",
+      "categories": [
+        "Fullstack"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "deprecated",
+      "verificationStatus": "unsupported",
+      "runtimeType": "webcontainer",
+      "projectType": "vue",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "pages/index.vue",
+      "dependencies": {
+        "nuxt": "^2.18.1"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": false,
+        "requiresBuildStep": false,
+        "devCommand": null,
+        "buildCommand": null,
+        "testCommand": null,
+        "defaultPort": null,
+        "executionKind": "unsupported",
+        "autoInstall": false,
+        "autoStart": false
+      },
+      "icon": "nuxt",
+      "iconKey": "nuxt",
+      "badge": "Edit Only · Legacy EOL",
+      "tags": [
+        "nuxt",
+        "nuxt2",
+        "legacy",
+        "vue2",
+        "edit-only"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": false,
+      "runtimeNotes": "Nuxt 2 reached End-of-Life (June 2024) and relies on Webpack 4 and Node 14-18/OpenSSL legacy internals incompatible with WebContainer Node v22. Opened in edit-only mode; use Nuxt 3 for live preview.",
+      "archivePath": "templates/nuxt-2/1.0.0/nuxt-2.zip",
+      "manifestPath": "templates/nuxt-2/1.0.0/manifest.json",
+      "sha256": "6de368436afeaa6dc6efd3097a2d6b36f8fc72b00c8be6411e058cf9922a504e",
+      "archiveSize": 146715,
+      "uncompressedSize": 659656,
+      "fileCount": 7
+    },
+    {
+      "id": "nuxt-3",
+      "version": "1.0.0",
+      "aliases": [
+        "nuxt",
+        "nuxt3",
+        "nuxt-starter"
+      ],
+      "name": "Nuxt 3",
+      "title": "Nuxt 3 Fullstack (Vue 3 + Nitro)",
+      "description": "Nuxt 3 fullstack application with Vue 3 file-based pages, SSR, and Nitro server API routes.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "nuxt",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + Vue 3",
+      "variants": [
+        "Nuxt 3",
+        "Nuxt 2 (Legacy)"
+      ],
+      "variantGroup": "nuxt",
+      "category": "plain",
+      "categories": [
+        "Fullstack",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "vue",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "app.vue",
+      "dependencies": {
+        "nuxt": "^3.21.11",
+        "vue": "^3.5.13",
+        "vue-router": "^4.5.0"
+      },
+      "devDependencies": {},
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 3000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "nuxt",
+      "iconKey": "nuxt",
+      "badge": "Experimental · Nuxt SSR",
+      "tags": [
+        "nuxt",
+        "nuxt3",
+        "vue",
+        "nitro",
+        "ssr",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Experimental: runs Nuxt 3.21.x with Nitro dev server on port 3000 inside WebContainer.",
+      "archivePath": "templates/nuxt-3/1.0.0/nuxt-3.zip",
+      "manifestPath": "templates/nuxt-3/1.0.0/manifest.json",
+      "sha256": "70673f513e90a42c32c72fae49fa86a6985d7b5958736683e31e5adc51be9055",
+      "archiveSize": 83330,
+      "uncompressedSize": 364360,
+      "fileCount": 10
+    },
+    {
+      "id": "quasar-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "quasar",
+        "quasar-vite"
+      ],
+      "name": "Quasar Framework",
+      "title": "Quasar Framework v2 (Vue 3 + Vite)",
+      "description": "Quasar v2 SPA/PWA/SSR-ready Vue 3 workspace powered by @quasar/app-vite and Material UI components.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "quasar",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + Vue 3 + Quasar",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "quasar",
+      "category": "vue",
+      "categories": [
+        "Fullstack",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "vue",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/pages/IndexPage.vue",
+      "dependencies": {
+        "@quasar/extras": "^1.17.0",
+        "quasar": "^2.17.7",
+        "vue": "^3.5.13",
+        "vue-router": "^4.5.0"
+      },
+      "devDependencies": {
+        "@quasar/app-vite": "^2.6.2",
+        "typescript": "^5.7.2"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 9000,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "quasar",
+      "iconKey": "quasar",
+      "badge": "Experimental · Quasar Vite",
+      "tags": [
+        "quasar",
+        "vue",
+        "vue3",
+        "vite",
+        "typescript",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Experimental: runs @quasar/app-vite dev server inside WebContainer on port 9000.",
+      "archivePath": "templates/quasar-starter/1.0.0/quasar-starter.zip",
+      "manifestPath": "templates/quasar-starter/1.0.0/manifest.json",
+      "sha256": "0879a3dda808ad51750a00dd7348f8cfd087a7218f0597c6fd693b69ac47d6aa",
+      "archiveSize": 53956,
+      "uncompressedSize": 234491,
+      "fileCount": 13
+    },
+    {
+      "id": "remix-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "remix",
+        "remix-vite"
+      ],
+      "name": "Remix (Vite + SSR)",
+      "title": "Remix Fullstack Web Framework",
+      "description": "Remix v2 with Vite SSR, typed route loaders, resource API route, and nested layouts.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "remix",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + React + Vite",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "remix",
+      "category": "react",
+      "categories": [
+        "Fullstack",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "react",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "app/routes/_index.tsx",
+      "dependencies": {
+        "@remix-run/node": "^2.17.5",
+        "@remix-run/react": "^2.17.5",
+        "@remix-run/serve": "^2.17.5",
+        "isbot": "^5.1.22",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+      },
+      "devDependencies": {
+        "@remix-run/dev": "^2.17.5",
+        "@types/react": "^18.3.12",
+        "@types/react-dom": "^18.3.5",
+        "typescript": "^5.7.2",
+        "vite": "^5.4.14",
+        "vite-tsconfig-paths": "^5.1.4"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 5173,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "remix",
+      "iconKey": "remix",
+      "badge": "Experimental · Remix SSR",
+      "tags": [
+        "remix",
+        "react",
+        "vite",
+        "ssr",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Experimental: runs Remix v2 Vite dev server with Node SSR and resource routes on port 5173.",
+      "archivePath": "templates/remix-starter/1.0.0/remix-starter.zip",
+      "manifestPath": "templates/remix-starter/1.0.0/manifest.json",
+      "sha256": "170fce1b9f0fd0b01ddea6dee24b57aedc2d06dc4fd921d62c2c01f2fd7cd0e1",
+      "archiveSize": 75397,
+      "uncompressedSize": 324889,
+      "fileCount": 10
+    },
+    {
+      "id": "sveltekit-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "sveltekit",
+        "svelte-kit"
+      ],
+      "name": "SvelteKit (Fullstack)",
+      "title": "SvelteKit 2 Fullstack Starter",
+      "description": "SvelteKit 2 + Svelte 5 fullstack app with SSR load functions, file-based routing, and +server.ts API endpoints.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "sveltekit",
+      "language": "TypeScript",
+      "languageVariant": "Svelte 5 + TypeScript",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "sveltekit",
+      "category": "plain",
+      "categories": [
+        "Popular",
+        "Fullstack",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "ready",
+      "verificationStatus": "verified",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/routes/+page.svelte",
+      "dependencies": {},
+      "devDependencies": {
+        "@sveltejs/adapter-auto": "^6.1.1",
+        "@sveltejs/kit": "^2.20.2",
+        "@sveltejs/vite-plugin-svelte": "^4.0.4",
+        "svelte": "^5.19.0",
+        "typescript": "^5.7.2",
+        "vite": "^5.4.14"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 5173,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "sveltekit",
+      "iconKey": "sveltekit",
+      "badge": "Verified · SvelteKit SSR",
+      "tags": [
+        "svelte",
+        "sveltekit",
+        "vite",
+        "ssr",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Verified in browser WebContainer: runs SvelteKit 2 + Svelte 5 SSR (+page.server.ts), +server.ts API routes, and Vite HMR on port 5173.",
+      "archivePath": "templates/sveltekit-starter/1.0.0/sveltekit-starter.zip",
+      "manifestPath": "templates/sveltekit-starter/1.0.0/manifest.json",
+      "sha256": "f9345abbbf357b6c2a499169ae010d0f1903679bb07a07d39ec0a8fbf6a22e0e",
+      "archiveSize": 15180,
+      "uncompressedSize": 54348,
+      "fileCount": 12
+    },
+    {
+      "id": "webcontainer-api-starter",
+      "version": "1.0.0",
+      "aliases": [
+        "webcontainer-api",
+        "webcontainer-starter"
+      ],
+      "name": "WebContainer API",
+      "title": "WebContainer API Developer Starter",
+      "description": "Developer starter for @webcontainer/api with COOP/COEP headers, mount/spawn SDK sample, and honest nested-runtime detection.",
+      "kind": "starter",
+      "domain": "fullstack",
+      "framework": "webcontainer-api",
+      "language": "TypeScript",
+      "languageVariant": "TypeScript + @webcontainer/api",
+      "variants": [
+        "TypeScript"
+      ],
+      "variantGroup": "webcontainer-api",
+      "category": "plain",
+      "categories": [
+        "Fullstack",
+        "Vanilla"
+      ],
+      "difficulty": "advanced",
+      "author": "GB Coder",
+      "license": "MIT",
+      "supportStatus": "experimental",
+      "verificationStatus": "experimental",
+      "runtimeType": "webcontainer",
+      "projectType": "plain",
+      "recommendedEditor": "vscode",
+      "packageManager": "npm",
+      "entry": "src/main.ts",
+      "dependencies": {
+        "@webcontainer/api": "^1.6.4"
+      },
+      "devDependencies": {
+        "typescript": "^5.7.2",
+        "vite": "^5.4.14"
+      },
+      "startupConfig": {
+        "requiresInstall": true,
+        "requiresBuildStep": true,
+        "devCommand": "npm run dev",
+        "buildCommand": "npm run build",
+        "testCommand": null,
+        "defaultPort": 5173,
+        "executionKind": "dev-server",
+        "autoInstall": true,
+        "autoStart": true
+      },
+      "icon": "webcontainer",
+      "iconKey": "webcontainer",
+      "badge": "Experimental · Nested Boot Unsupported",
+      "tags": [
+        "webcontainer",
+        "webcontainer-api",
+        "wasm",
+        "coop",
+        "coep",
+        "fullstack"
+      ],
+      "isOfficial": true,
+      "requiresBuildStep": true,
+      "runtimeNotes": "Experimental: Vite dev server runs in GB Coder, but booting a nested WebContainer inside GB Coder's active WebContainer preview iframe is unsupported. Export and run standalone on a COOP/COEP host (StackBlitz commercial license terms apply for production apps).",
+      "archivePath": "templates/webcontainer-api-starter/1.0.0/webcontainer-api-starter.zip",
+      "manifestPath": "templates/webcontainer-api-starter/1.0.0/manifest.json",
+      "sha256": "74740b3b51f8f92f642789053111393f73427e24f2a8a63ae750d78baae7e29b",
+      "archiveSize": 10932,
+      "uncompressedSize": 39765,
       "fileCount": 9
     },
     {
