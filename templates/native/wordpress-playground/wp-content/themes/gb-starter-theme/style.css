@@ -1,0 +1,52 @@
+/*
+Theme Name: GB Starter Theme
+Description: Minimal starter theme for editing WordPress PHP templates inside GB Coder Playground.
+Version: 1.0.0
+Author: GB Coder
+License: GPL-2.0-or-later
+*/
+
+:root {
+  color-scheme: dark;
+  --bg: #0f1419;
+  --surface: #171e27;
+  --border: #2a3441;
+  --text: #e6edf3;
+  --muted: #93a0ae;
+  --accent: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.wp-shell {
+  max-width: 780px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+}
+.wp-header, .wp-card, .gb-status-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 18px;
+}
+.wp-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 13px;
+}
+a:hover { text-decoration: underline; }
+h1, h2 { margin: 0 0 8px; }
+p { color: var(--muted); line-height: 1.6; }

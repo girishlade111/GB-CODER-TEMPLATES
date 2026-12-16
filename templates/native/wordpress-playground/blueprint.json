@@ -1,0 +1,5 @@
+{
+  "siteTitle": "GB Coder WordPress Playground",
+  "activatePlugin": "gb-starter-plugin/gb-starter-plugin.php",
+  "activateTheme": "gb-starter-theme"
+}

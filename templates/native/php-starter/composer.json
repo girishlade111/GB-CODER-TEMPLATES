@@ -1,0 +1,8 @@
+{
+  "name": "gb-coder/php-starter",
+  "description": "Basic PHP 8.3 WebAssembly starter executed via @php-wasm/web",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.3"
+  }
+}

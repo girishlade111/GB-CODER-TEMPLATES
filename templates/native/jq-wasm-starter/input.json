@@ -1,0 +1,40 @@
+{
+  "environment": "production",
+  "services": [
+    {
+      "name": "auth-api",
+      "region": "us-east",
+      "status": "healthy",
+      "latency_ms": 18.4,
+      "tags": ["auth", "edge"]
+    },
+    {
+      "name": "billing-worker",
+      "region": "us-east",
+      "status": "degraded",
+      "latency_ms": 92.1,
+      "tags": ["payments"]
+    },
+    {
+      "name": "search-index",
+      "region": "eu-west",
+      "status": "healthy",
+      "latency_ms": 24.7,
+      "tags": ["search"]
+    },
+    {
+      "name": "media-cdn",
+      "region": "eu-west",
+      "status": "healthy",
+      "latency_ms": 11.2,
+      "tags": ["cdn", "edge"]
+    },
+    {
+      "name": "telemetry-ingest",
+      "region": "ap-south",
+      "status": "healthy",
+      "latency_ms": 34.9,
+      "tags": ["metrics"]
+    }
+  ]
+}
