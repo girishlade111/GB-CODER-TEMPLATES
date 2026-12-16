@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "python-starter",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/python-starter/1.0.0/python-starter.zip",
+  "sha256": "cc07fe656de9ee23c7fa2d676935fa5164f68fc0d02cad422c9dfc7a409e03b7",
+  "archiveSize": 2631,
+  "uncompressedSize": 3505,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "helpers.py",
+      "size": 368
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "main.py",
+      "size": 672
+    },
+    {
+      "path": "README.md",
+      "size": 930
+    },
+    {
+      "path": "requirements.txt",
+      "size": 124
+    },
+    {
+      "path": "tests/test_main.py",
+      "size": 333
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "7d8c0f7928c499ec61645e7c09563e979de94448"
+}

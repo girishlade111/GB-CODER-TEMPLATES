@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "jq-wasm-starter",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/jq-wasm-starter/1.0.0/jq-wasm-starter.zip",
+  "sha256": "1eaafd23bc1784f85128cbb626f545d8792fbe5e8d3c576f53cbe0da8322c537",
+  "archiveSize": 2229,
+  "uncompressedSize": 3285,
+  "fileCount": 5,
+  "files": [
+    {
+      "path": "examples/recipes.jq",
+      "size": 300
+    },
+    {
+      "path": "filter.jq",
+      "size": 453
+    },
+    {
+      "path": "input.json",
+      "size": 809
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "README.md",
+      "size": 645
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "c9ccefcb2df0113f7e9d149444c5d6e3aa0f0a3d"
+}

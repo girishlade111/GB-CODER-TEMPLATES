@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wordpress-playground",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/wordpress-playground/1.0.0/wordpress-playground.zip",
+  "sha256": "402c8e025302fdf5fab2eb3f002002f836cbfa7b4a46d7afbeb694346864e0fa",
+  "archiveSize": 3880,
+  "uncompressedSize": 5417,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "blueprint.json",
+      "size": 153
+    },
+    {
+      "path": "LICENSE",
+      "size": 286
+    },
+    {
+      "path": "README.md",
+      "size": 1147
+    },
+    {
+      "path": "wp-content/plugins/gb-starter-plugin/gb-starter-plugin.php",
+      "size": 1250
+    },
+    {
+      "path": "wp-content/themes/gb-starter-theme/functions.php",
+      "size": 297
+    },
+    {
+      "path": "wp-content/themes/gb-starter-theme/index.php",
+      "size": 1258
+    },
+    {
+      "path": "wp-content/themes/gb-starter-theme/style.css",
+      "size": 1026
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "9bb29fd6639fe13242a014e8f60542899ab013a7"
+}

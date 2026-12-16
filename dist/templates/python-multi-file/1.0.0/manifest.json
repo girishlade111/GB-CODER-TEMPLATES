@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "python-multi-file",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/python-multi-file/1.0.0/python-multi-file.zip",
+  "sha256": "86722dd9a6d484e5effe64b7b76eb97a2f0d193994a24a25aab5c8008a07fa22",
+  "archiveSize": 2908,
+  "uncompressedSize": 3171,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "data/telemetry.json",
+      "size": 100
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "main.py",
+      "size": 378
+    },
+    {
+      "path": "README.md",
+      "size": 843
+    },
+    {
+      "path": "requirements.txt",
+      "size": 6
+    },
+    {
+      "path": "src/__init__.py",
+      "size": 32
+    },
+    {
+      "path": "src/analytics/__init__.py",
+      "size": 20
+    },
+    {
+      "path": "src/analytics/formatter.py",
+      "size": 225
+    },
+    {
+      "path": "src/analytics/metrics.py",
+      "size": 489
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "200b68c4cd62319b3070b98d970609853c8592bc"
+}

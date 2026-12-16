@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "php-multi-file",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/php-multi-file/1.0.0/php-multi-file.zip",
+  "sha256": "6d6227548530497b8765eb9d11bf4c2496571a41fec055920fe897a3446599e9",
+  "archiveSize": 5959,
+  "uncompressedSize": 11765,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "about.php",
+      "size": 931
+    },
+    {
+      "path": "assets/app.css",
+      "size": 2971
+    },
+    {
+      "path": "includes/layout.php",
+      "size": 846
+    },
+    {
+      "path": "includes/storage.php",
+      "size": 1945
+    },
+    {
+      "path": "index.php",
+      "size": 2419
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "README.md",
+      "size": 731
+    },
+    {
+      "path": "submit.php",
+      "size": 844
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "c73c5c163ba7bd68a89c4cd561017e613ea7f140"
+}

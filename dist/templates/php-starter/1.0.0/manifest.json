@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "php-starter",
+  "version": "1.0.0",
+  "domain": "native",
+  "archivePath": "templates/php-starter/1.0.0/php-starter.zip",
+  "sha256": "bdcaa6aaccae63ea653c7489362fe3fdb014d9a1e45af7331331236ad34917fd",
+  "archiveSize": 3772,
+  "uncompressedSize": 6128,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "composer.json",
+      "size": 177
+    },
+    {
+      "path": "includes/functions.php",
+      "size": 947
+    },
+    {
+      "path": "index.php",
+      "size": 1699
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "public/styles.css",
+      "size": 1672
+    },
+    {
+      "path": "README.md",
+      "size": 555
+    }
+  ],
+  "sourceCommitSha": "621b887dc29ea6ae5fa5fae8e3cb3e4f696fcd3e",
+  "sourceTreeSha": "a179d14ae14de9c055de55f26e77a183f2fc22ec"
+}

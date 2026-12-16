@@ -523,6 +523,54 @@
       "verificationStatus": "unsupported"
     },
     {
+      "id": "jq-wasm-starter",
+      "version": "1.0.0",
+      "sha256": "1eaafd23bc1784f85128cbb626f545d8792fbe5e8d3c576f53cbe0da8322c537",
+      "archiveSize": 2229,
+      "archivePath": "templates/jq-wasm-starter/1.0.0/jq-wasm-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "php-multi-file",
+      "version": "1.0.0",
+      "sha256": "6d6227548530497b8765eb9d11bf4c2496571a41fec055920fe897a3446599e9",
+      "archiveSize": 5959,
+      "archivePath": "templates/php-multi-file/1.0.0/php-multi-file.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "php-starter",
+      "version": "1.0.0",
+      "sha256": "bdcaa6aaccae63ea653c7489362fe3fdb014d9a1e45af7331331236ad34917fd",
+      "archiveSize": 3772,
+      "archivePath": "templates/php-starter/1.0.0/php-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "python-multi-file",
+      "version": "1.0.0",
+      "sha256": "86722dd9a6d484e5effe64b7b76eb97a2f0d193994a24a25aab5c8008a07fa22",
+      "archiveSize": 2908,
+      "archivePath": "templates/python-multi-file/1.0.0/python-multi-file.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "python-starter",
+      "version": "1.0.0",
+      "sha256": "cc07fe656de9ee23c7fa2d676935fa5164f68fc0d02cad422c9dfc7a409e03b7",
+      "archiveSize": 2631,
+      "archivePath": "templates/python-starter/1.0.0/python-starter.zip",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "wordpress-playground",
+      "version": "1.0.0",
+      "sha256": "402c8e025302fdf5fab2eb3f002002f836cbfa7b4a46d7afbeb694346864e0fa",
+      "archiveSize": 3880,
+      "archivePath": "templates/wordpress-playground/1.0.0/wordpress-playground.zip",
+      "verificationStatus": "experimental"
+    },
+    {
       "id": "node-blank",
       "version": "1.0.0",
       "sha256": "bd10e226a4135f53022cecf8de531183878aaa44f6ab686ab59ac2ed13e76f24",
