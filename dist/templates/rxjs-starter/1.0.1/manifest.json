@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "rxjs-starter",
+  "version": "1.0.1",
+  "domain": "vanilla",
+  "archivePath": "templates/rxjs-starter/1.0.1/rxjs-starter.zip",
+  "sha256": "bdea67b23317137855307bd5da40981f6946ce90e38fce2703cb1c61f88b266f",
+  "archiveSize": 9467,
+  "uncompressedSize": 36436,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 667
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 32899
+    },
+    {
+      "path": "package.json",
+      "size": 328
+    },
+    {
+      "path": "README.md",
+      "size": 65
+    },
+    {
+      "path": "src/main.ts",
+      "size": 402
+    },
+    {
+      "path": "src/style.css",
+      "size": 741
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 256
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "c9321531165fa391d5b6e621eff561b4f3c1000d"
+}

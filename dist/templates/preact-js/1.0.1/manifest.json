@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "preact-js",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/preact-js/1.0.1/preact-js.zip",
+  "sha256": "698caa465db9081e3834895de2fdf1f2739f15f4d6f0850ff09a7c6ecbfb3847",
+  "archiveSize": 17452,
+  "uncompressedSize": 70713,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 305
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 67512
+    },
+    {
+      "path": "package.json",
+      "size": 330
+    },
+    {
+      "path": "README.md",
+      "size": 59
+    },
+    {
+      "path": "src/app.jsx",
+      "size": 484
+    },
+    {
+      "path": "src/index.css",
+      "size": 674
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 134
+    },
+    {
+      "path": "vite.config.js",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "d40470e4f244276cf5a55d93d8e9170e783fc5cd"
+}

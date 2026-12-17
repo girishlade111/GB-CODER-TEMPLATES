@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "preact-ts",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/preact-ts/1.0.1/preact-ts.zip",
+  "sha256": "284d8d8d5295c9b9665a4b088ded552f3902f131db2e8e8ddde031a766e4ad7d",
+  "archiveSize": 17883,
+  "uncompressedSize": 71531,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 305
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 67998
+    },
+    {
+      "path": "package.json",
+      "size": 374
+    },
+    {
+      "path": "README.md",
+      "size": 72
+    },
+    {
+      "path": "src/app.tsx",
+      "size": 493
+    },
+    {
+      "path": "src/index.css",
+      "size": 674
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 135
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 265
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 137
+    }
+  ],
+  "sourceCommitSha": "6a068935e7cb86ad6cb2eaa5924a87babacde2f2",
+  "sourceTreeSha": "88fba6e0669b12bf94a5a78da1564b50205fbd55"
+}

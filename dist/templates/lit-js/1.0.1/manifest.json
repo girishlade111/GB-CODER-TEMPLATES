@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "lit-js",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/lit-js/1.0.1/lit-js.zip",
+  "sha256": "2fe016f4a1d1b6c0e952c97d5ac5c5fb4f1ac1cf469d25d2688693c4e82b9dc5",
+  "archiveSize": 9397,
+  "uncompressedSize": 37354,
+  "fileCount": 6,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 586
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 34073
+    },
+    {
+      "path": "package.json",
+      "size": 285
+    },
+    {
+      "path": "README.md",
+      "size": 70
+    },
+    {
+      "path": "src/my-element.js",
+      "size": 1262
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "7b296ef81299b4c04e073bbdc8abfa5c1d45c4b4"
+}

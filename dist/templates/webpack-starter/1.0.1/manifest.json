@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "webpack-starter",
+  "version": "1.0.1",
+  "domain": "vanilla",
+  "archivePath": "templates/webpack-starter/1.0.1/webpack-starter.zip",
+  "sha256": "f5a3ea55f0937c62559bacb1d4a2b9c410beb0db8b6a4043a95023424f571fe2",
+  "archiveSize": 43875,
+  "uncompressedSize": 178924,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 175700
+    },
+    {
+      "path": "package.json",
+      "size": 396
+    },
+    {
+      "path": "README.md",
+      "size": 74
+    },
+    {
+      "path": "src/index.html",
+      "size": 247
+    },
+    {
+      "path": "src/index.js",
+      "size": 476
+    },
+    {
+      "path": "src/style.css",
+      "size": 446
+    },
+    {
+      "path": "webpack.config.js",
+      "size": 507
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "bc01ee82943286e020b81cba4d247e15ac15009e"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "qwik-js",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/qwik-js/1.0.1/qwik-js.zip",
+  "sha256": "4b53c536ca5246f45e3d3e8542815f93adbe423545122295722d6899617f9736",
+  "archiveSize": 9681,
+  "uncompressedSize": 36849,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 303
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 33583
+    },
+    {
+      "path": "package.json",
+      "size": 276
+    },
+    {
+      "path": "README.md",
+      "size": 72
+    },
+    {
+      "path": "src/app.jsx",
+      "size": 498
+    },
+    {
+      "path": "src/index.css",
+      "size": 669
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 185
+    },
+    {
+      "path": "vite.config.js",
+      "size": 185
+    }
+  ],
+  "sourceCommitSha": "6a068935e7cb86ad6cb2eaa5924a87babacde2f2",
+  "sourceTreeSha": "7b5a663966483d6ae185d64a26d073dd44ad83b5"
+}

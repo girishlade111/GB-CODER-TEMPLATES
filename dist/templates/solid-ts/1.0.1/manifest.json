@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "solid-ts",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/solid-ts/1.0.1/solid-ts.zip",
+  "sha256": "8b2d1faff86dc1db77130b3c47b4dcab1c4ce1bd84b1a356c96f9117314e6422",
+  "archiveSize": 16445,
+  "uncompressedSize": 65031,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 308
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 61424
+    },
+    {
+      "path": "package.json",
+      "size": 372
+    },
+    {
+      "path": "README.md",
+      "size": 74
+    },
+    {
+      "path": "src/App.tsx",
+      "size": 517
+    },
+    {
+      "path": "src/index.css",
+      "size": 669
+    },
+    {
+      "path": "src/index.tsx",
+      "size": 178
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 266
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 145
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "692aa6c6be0026102459c565f336372453cb2002"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla-ts",
+  "version": "1.0.1",
+  "domain": "vanilla",
+  "archivePath": "templates/vanilla-ts/1.0.1/vanilla-ts.zip",
+  "sha256": "92b969cfb52cbf37bc5004c77b23bca57e5fb6e440f3bfa093e9924c6053c975",
+  "archiveSize": 9228,
+  "uncompressedSize": 35636,
+  "fileCount": 8,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 303
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 32241
+    },
+    {
+      "path": "package.json",
+      "size": 288
+    },
+    {
+      "path": "README.md",
+      "size": 69
+    },
+    {
+      "path": "src/main.ts",
+      "size": 714
+    },
+    {
+      "path": "src/style.css",
+      "size": 665
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 278
+    }
+  ],
+  "sourceCommitSha": "6a068935e7cb86ad6cb2eaa5924a87babacde2f2",
+  "sourceTreeSha": "7e1fec7023e57c3efdd517c9da701c6b42fda94e"
+}

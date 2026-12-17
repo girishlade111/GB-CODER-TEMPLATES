@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vanilla-js",
+  "version": "1.0.1",
+  "domain": "vanilla",
+  "archivePath": "templates/vanilla-js/1.0.1/vanilla-js.zip",
+  "sha256": "73049dcce8b154e9dea4a57f3f5455082be10c17f7432229261ff44c87a77726",
+  "archiveSize": 8733,
+  "uncompressedSize": 34691,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 303
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 31755
+    },
+    {
+      "path": "package.json",
+      "size": 244
+    },
+    {
+      "path": "README.md",
+      "size": 69
+    },
+    {
+      "path": "src/main.js",
+      "size": 577
+    },
+    {
+      "path": "src/style.css",
+      "size": 665
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "3ea1544f63059dd8e2fecaccb064d15eb3a62b03"
+}

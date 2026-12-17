@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "svelte-ts",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/svelte-ts/1.0.1/svelte-ts.zip",
+  "sha256": "b790c774941d55a09a5ab0736ca94fe1429b46f8ad0dfcf84cd100b3941344a2",
+  "archiveSize": 12619,
+  "uncompressedSize": 47015,
+  "fileCount": 11,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 306
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 43491
+    },
+    {
+      "path": "package.json",
+      "size": 342
+    },
+    {
+      "path": "README.md",
+      "size": 76
+    },
+    {
+      "path": "src/app.css",
+      "size": 669
+    },
+    {
+      "path": "src/App.svelte",
+      "size": 370
+    },
+    {
+      "path": "src/main.ts",
+      "size": 178
+    },
+    {
+      "path": "svelte.config.js",
+      "size": 116
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 239
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 150
+    }
+  ],
+  "sourceCommitSha": "7fece3857adc1df1b496eb01bab22451e83217c4",
+  "sourceTreeSha": "7cc0b0cb701a795e00d9c798b9fa6a775c546b65"
+}

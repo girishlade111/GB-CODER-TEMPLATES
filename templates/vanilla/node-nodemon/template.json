@@ -1,6 +1,6 @@
 {
   "id": "node-nodemon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "aliases": [
     "nodemon",
     "nodejs-nodemon"

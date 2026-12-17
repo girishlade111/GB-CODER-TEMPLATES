@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "ember-js",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/ember-js/1.0.1/ember-js.zip",
+  "sha256": "0ecfea3f0352fc28a19c1030fb3596eea74a0982267bc2abe3748747a23d829d",
+  "archiveSize": 151562,
+  "uncompressedSize": 717759,
+  "fileCount": 9,
+  "files": [
+    {
+      "path": "app/app.js",
+      "size": 201
+    },
+    {
+      "path": "app/index.html",
+      "size": 324
+    },
+    {
+      "path": "app/templates/application.hbs",
+      "size": 200
+    },
+    {
+      "path": "config/environment.js",
+      "size": 180
+    },
+    {
+      "path": "ember-cli-build.js",
+      "size": 184
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 715235
+    },
+    {
+      "path": "package.json",
+      "size": 289
+    },
+    {
+      "path": "README.md",
+      "size": 68
+    }
+  ],
+  "sourceCommitSha": "6a068935e7cb86ad6cb2eaa5924a87babacde2f2",
+  "sourceTreeSha": "445bb1932d51a71b294d038933b75f2169255178"
+}

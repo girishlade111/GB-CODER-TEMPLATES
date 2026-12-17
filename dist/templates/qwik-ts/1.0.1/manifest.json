@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "qwik-ts",
+  "version": "1.0.1",
+  "domain": "frontend",
+  "archivePath": "templates/qwik-ts/1.0.1/qwik-ts.zip",
+  "sha256": "489e96020575513ed2cf6a1b5ba9b1921b83fe63b6c81ebe74094721fe6644cc",
+  "archiveSize": 10140,
+  "uncompressedSize": 37693,
+  "fileCount": 10,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 303
+    },
+    {
+      "path": "LICENSE",
+      "size": 1078
+    },
+    {
+      "path": "package-lock.json",
+      "size": 34069
+    },
+    {
+      "path": "package.json",
+      "size": 320
+    },
+    {
+      "path": "README.md",
+      "size": 72
+    },
+    {
+      "path": "src/app.tsx",
+      "size": 522
+    },
+    {
+      "path": "src/index.css",
+      "size": 669
+    },
+    {
+      "path": "src/main.tsx",
+      "size": 200
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 275
+    },
+    {
+      "path": "vite.config.ts",
+      "size": 185
+    }
+  ],
+  "sourceCommitSha": "6a068935e7cb86ad6cb2eaa5924a87babacde2f2",
+  "sourceTreeSha": "ff4f7b2d0363dffb0b9185f62b71069144d96b4a"
+}
